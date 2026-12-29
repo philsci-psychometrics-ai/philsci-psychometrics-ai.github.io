@@ -59,7 +59,7 @@ A failed replication can mean the finding is false, or that the differences beli
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Hickok** asks what kind of evidence supports the claim that two findings are the same: behavior, parts, geometry or history. A match in behavior is a match in behavior.
 - **Fisher and Scharff** ask whether the name states the level the evidence reaches: a component, a role in a cascade, or an outcome far downstream.
@@ -67,8 +67,23 @@ A failed replication can mean the finding is false, or that the differences beli
 
 The author's paper [Mechanistic Reference](https://zenodo.org/records/21197648) asks this question of neural networks: when does a mechanism term introduced for one model pick out the same thing in another, and which kind of evidence shows it?
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent finding "the stress-response pathway" in a new organism</summary>
+<summary>Mechanistic interpretability: finding a circuit in a larger model</summary>
+
+Researchers describe a circuit, a set of connected components, that a small language model uses to repeat a name from earlier in a sentence. A larger model repeats names equally well, and a few of its components attend to names in the same way. The report says that the larger model has the same circuit.
+
+**Hickok.** The two models match in behavior, and a few components match in what they attend to. Neither match shows that the larger model's components are connected in the same way or do the same work. A difference would have been more informative: if the larger model made errors that the circuit cannot make, the two would not be the same.
+
+**Fisher and Scharff.** "Circuit" names parts and the connections between them. The evidence reaches a role that a few components may play. A report at the level of the evidence would say that the larger model has components that attend to earlier names.
+
+**Yarkoni and Nosek.** A second team switches off those components in the larger model, sees no change, and reports that the original finding failed to replicate. The finding was about the small model and may be correct there. The two models differ in size and training, and the second study shows that those differences may matter, or that other components take over in the larger model.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent finding "the stress-response pathway" in a new organism</summary>
 
 An agent is given gene-expression data from a fungus and asked whether the stress-response pathway characterized in yeast is present. It finds a set of genes whose expression rises under heat, maps them by sequence similarity to the yeast genes, and reports that the fungus has the yeast stress-response pathway.
 
@@ -99,7 +114,13 @@ An agent is given gene-expression data from a fungus and asked whether the stres
 
 ## Limitations
 
-The three ideas here are this page's synthesis of the cases cited; Hickok, Fisher and Scharff, Yarkoni and Nosek supply the cases and do not state the rules. Which identity criteria exist and how they order is open, and the asymmetry applies only where one criterion refines another. The replication literature is from psychology, where the systems compared are human populations; a trained model and a retrained copy are a different kind of pair.
+The three ideas here are this page's synthesis of the cases cited; Hickok, Fisher and Scharff, Yarkoni and Nosek supply the cases and do not state the rules. The asymmetry applies only where one criterion refines another. The replication literature is from psychology, where the systems compared are human populations; a trained model and a retrained copy are a different kind of pair.
+
+## Open question
+
+**Which kinds of sameness are there, and does having one ever guarantee another?** Behavior, parts, structure and history can each match or differ between two systems.
+
+*In interpretability:* two models can use matching components, do the same job or store the same information in similar ways. When does evidence for one of these count as evidence for another?
 
 ## Sources
 

@@ -95,14 +95,29 @@ One reply is to weaken the conclusion: the best of the candidates is accepted as
 
 </details>
 
-## AI for Science
+## Applications
 
 - **The flagpole** asks whether a model predicts from causes or from their consequences. A model that predicts an outcome from a variable the outcome produces is predicting height from shadow.
 - **Breiman** asks how many other models fit about as well. When they disagree about which inputs matter, accuracy does not settle which account of the system is right.
 - **Shmueli** asks for predictive and explanatory quality to be reported separately. A high score on a benchmark says nothing, by itself, about why the outcome happens.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent explaining its own failed runs</summary>
+<summary>Mechanistic interpretability: predicting refusals</summary>
+
+A researcher wants to explain why a language model refuses some requests. A classifier reads the model's internal activity while it writes the first words of its reply, and predicts with 97% accuracy whether the reply is a refusal. The report says that this activity explains the refusals.
+
+**The flagpole.** By the time the model is writing "I can't," the refusal has begun. The activity is partly a consequence of the refusal, as the shadow is a consequence of the pole. Activity recorded before the reply starts could not have been produced by it, though it might still be a sign of the cause and not the cause.
+
+**Breiman.** Classifiers trained on other parts of the model are almost as accurate. Each points to a different place as the source of the refusals, and accuracy does not say which is right.
+
+**Shmueli.** The classifier predicts well enough to count refusals automatically, which is a predictive use. What makes the model refuse is a separate question. Changing one feature of the requests at a time, and seeing which change turns refusals into answers, would address it.
+
+</details>
+
+<details class="worked-example">
+<summary>Agent evaluation: an agent explaining its own failed runs</summary>
 
 An agent reviews 2,000 of its own runs on a coding benchmark to explain why it fails. Failed runs take three times as many steps as successful ones, and the number of steps alone tells successes from failures in held-out runs with 88% accuracy. The agent concludes that long runs cause failure and proposes a limit of 30 steps.
 
@@ -134,6 +149,12 @@ An agent reviews 2,000 of its own runs on a coding benchmark to explain why it f
 ## Limitations
 
 The flagpole shows that causal explanation has a direction; philosophers also recognize explanations that are not causal, such as mathematical ones, which this page does not cover. Breiman's evidence came from the models of 2001, and Shmueli wrote mainly about statistical modeling in the social sciences. Applying any of them to a large trained model is an extension of their arguments, not something they tested.
+
+## Open question
+
+**When several models predict equally well, what makes one of them the explanation?** The flagpole suggests the direction of causation, Occam's razor suggests simplicity, and inference to the best explanation suggests comparing the candidates. Each answer has critics on this page.
+
+*In interpretability:* two accounts of a component's role can predict its activity equally well. What further evidence would show that one of them is right?
 
 ---
 

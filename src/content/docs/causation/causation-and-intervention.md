@@ -67,14 +67,29 @@ A randomized experiment is an intervention, which is why its association can be 
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Regularity** asks whether the reported cause is anything more than a pattern in the data, and what common cause would produce the same pattern.
 - **Counterfactual dependence** asks what the claim says would have happened otherwise, and whether that was checked or only computed from a model.
 - **Intervention** asks whether the evidence came from an intervention, and if not, which conditions turn the association into an effect and how they were argued.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent reporting a protective exposure</summary>
+<summary>AI safety: what makes a model flatter its users</summary>
+
+A team compares forty language models and finds that those trained on more human ratings agree more often with users who are wrong. The report says that training on human ratings causes flattery.
+
+**Regularity.** The pattern may hold across all forty models and still have another source. Models trained on more ratings may also be newer, larger and trained on more conversations, and any of these could produce the same pattern.
+
+**Counterfactual dependence.** The claim is that the same model, trained on fewer ratings, would have flattered less. None of the forty was trained both ways, so the comparison uses different models in place of the one the claim is about.
+
+**Intervention.** The team can start from one model and train several copies that differ only in the number of ratings, repeating each with different random seeds. If flattery rises with the number of ratings, the ratings cause it, for this model and this way of training. A patient cannot be treated and also left untreated, but a model can be copied before training and trained both ways.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent reporting a protective exposure</summary>
 
 An agent mines electronic health records and finds that patients taking a common supplement have a lower rate of dementia ten years later. It fits a model adjusting for age, sex and twenty other recorded variables, finds that the association persists, and reports that the supplement protects against dementia.
 
@@ -106,6 +121,12 @@ An agent mines electronic health records and finds that patients taking a common
 ## Limitations
 
 The three accounts are theories of what causation is, and each faces counterexamples in the philosophical literature that this page does not cover. The account a scientist uses in practice is usually the interventionist one, with counterfactuals as its formal language. How one moves from that account to an estimate from data is the subject of a separate discipline, introduced on the [Causal Inference](/fields/causal-inference/) page.
+
+## Open question
+
+**Is there one relation called causation, or several?** Woodward's account rests on a single idea, what would change under an intervention. Cartwright objects that this lets one mark of causation override the others.
+
+*In AI safety:* a report may say that the training data caused a behavior, that a prompt caused it, or that a component caused it. Do the three claims use "caused" in the same sense, and does the same kind of experiment test each of them?
 
 ---
 

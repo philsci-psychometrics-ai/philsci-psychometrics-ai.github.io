@@ -83,14 +83,29 @@ The Millikan case cuts across both: which data count as noise is itself a decisi
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Bogen and Woodward** ask whether a model has learned the phenomenon or the process that produced the data: the instrument, the site, the way labels were assigned.
 - **Leonelli** asks, when a system reuses a public dataset, whether the data came with what the new question needs to know about how they were made.
 - **The Millikan case** asks, when a system filters or cleans data, whether each exclusion has a reason other than its effect on the result.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent detecting pneumonia from chest X-rays</summary>
+<summary>LLM evaluation: cleaning a medical benchmark</summary>
+
+A benchmark has 1,000 multiple-choice medical questions. An evaluator notices that the five strongest models all miss the same 40, decides that those questions have wrong answer keys, and removes them. Every model's score rises.
+
+**Bogen and Woodward.** A score is a piece of data. It depends on the wording of the questions, the order of the options and the instructions given to the model. The phenomenon of interest is how well the model answers medical questions, which should remain when those details change. If reordering the options moves a score by five points, one score is weak evidence about the phenomenon.
+
+**Leonelli.** The questions were written for student examinations. A user of the benchmark needs to know who wrote them, when, and which guidelines were in force. Some answer keys may have been correct when they were written and be wrong now, and only that record would show it.
+
+**The Millikan case.** The 40 questions were removed because strong models missed them, so the higher scores are partly a product of the removal. Doctors could review those 40 mixed with others, without knowing which ones the models missed. Questions that every model answered "correctly" need the same review, since a wrong key that the models agree with would go unnoticed.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent detecting pneumonia from chest X-rays</summary>
 
 An agent pools chest X-rays from two hospitals and trains a model to detect pneumonia. One hospital treats sicker patients and images many of them with a portable scanner that leaves a visible mark. The model scores well on held-out images from the same two hospitals. The agent then drops a few hundred images as label noise because the model gets them wrong, and the score rises.
 
@@ -122,6 +137,12 @@ An agent pools chest X-rays from two hospitals and trains a model to detect pneu
 ## Limitations
 
 Bogen and Woodward wrote about experimental sciences in which instruments produce data. Many machine learning datasets were collected for other purposes and assembled later, so the line between data and phenomenon has to be drawn for each use. Leonelli's account comes from biological databases curated by specialists, which most training datasets are not.
+
+## Open question
+
+**What decides which variation is noise and which belongs to the phenomenon?** Bogen and Woodward need the distinction, and where the line falls has to be settled for each use.
+
+*In LLM evaluation:* a model's score changes when a question is reworded. Is that noise around the model's ability, or is sensitivity to wording part of the ability being measured?
 
 ## Sources
 

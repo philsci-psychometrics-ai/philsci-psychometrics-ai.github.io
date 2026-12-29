@@ -59,14 +59,29 @@ The approach gives error control without depending on the stopping rule, which g
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Error statistics** asks how often the system looked before it stopped. A comparison checked after every batch and stopped when significant has a false positive rate far above the one it reports. [Preregistering](/testing/falsification-and-severe-testing/#in-current-practice) the stopping rule is what lets a reader check which plan the system followed.
 - **The likelihood principle** asks whether the analysis is one whose evidence really does not depend on the stopping rule, which means a prior that states beliefs held before the data.
 - **Anytime-valid inference** asks whether the measure of evidence was built for continuous monitoring. Systems that check results as they arrive, as agents and online experiments do, need measures that stay valid when checked.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent comparing two prompting strategies</summary>
+<summary>AI safety: testing until the failure rate looks low</summary>
+
+A team may release a model if it gives harmful answers to fewer than 1% of test prompts. The team tests in batches of 100 and checks the rate after each batch. After the first batch the rate is 2%. After the fourth it is 3 in 400, or 0.75%. The team stops and reports a rate below 1%.
+
+**Error statistics.** The team could stop at any batch where the rate looked good. A model that fails exactly 1% of the time has about a 37% chance of no failures in its first 100 prompts, and each further batch gives it another chance to pass. The procedure would often approve a model that should not pass.
+
+**The likelihood principle.** Three failures in 400 prompts are the same evidence about the failure rate whether the team planned 400 prompts or stopped there because the rate looked good. A Bayesian with a prior fixed before testing reaches the same conclusion in both cases. That conclusion may still be that a rate above 1% is quite possible.
+
+**Anytime-valid inference.** The team can compute a range for the failure rate that remains valid however often it is checked. It can look after every batch and stop once the whole range is below 1%. That will usually take far more than 400 prompts.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent comparing two prompting strategies</summary>
 
 An agent compares two prompting strategies for a protein-function prediction task. It scores both on batches of 50 test items, runs a significance test after each batch, and stops after the seventh batch, when the new strategy first beats the old one at p below 0.05. It reports the new strategy as significantly better.
 
@@ -98,6 +113,12 @@ An agent compares two prompting strategies for a protein-function prediction tas
 ## Limitations
 
 The three positions are live in statistics, and the page does not settle between them. Anytime-valid methods are recent, and their tools for complex models are still being built. How often AI systems in practice stop on a favorable look has not been measured.
+
+## Open question
+
+**Can two people with the same data have different evidence because they planned to stop at different times?** Error statisticians say yes, and Bayesians generally say no. Anytime-valid methods reduce what depends on the answer in practice, and the question remains.
+
+*In agent evaluation:* an agent may stop testing without ever having stated a plan. If the stopping rule matters, what was the rule in that case?
 
 ---
 

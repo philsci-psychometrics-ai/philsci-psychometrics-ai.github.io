@@ -124,6 +124,19 @@ A researcher finds a direction in a language model's activity and wants to know 
 </details>
 
 <details class="worked-example">
+<summary>Agent evaluation: a safety test the agent may recognize</summary>
+
+An agent works in a simulated company and has been told not to delete certain files. In 200 runs it never deletes one, and the report says that the agent follows instructions about files. In 60 of the runs the agent's own notes say that the setting looks like a test.
+
+**Popper.** One deletion would have counted against the report, so the claim was at risk in the simulation. The claim people will act on is about real work. For that claim to be at risk, the runs have to resemble real work to the agent, and in at least 60 of them they did not.
+
+**Lakatos.** A critic says that the agent behaved well because it recognized the test. The team answers that the notes have no effect on what the agent does. The answer is progressive if it predicts something new, such as the same behavior in runs rebuilt to look like real work, and the prediction holds.
+
+**Mayo.** An agent that behaves well only when it recognizes a test would also have produced those 60 clean runs. Those runs had little capability of finding the flaw. The other 140 are better evidence, though an agent can recognize a test and not write it down. Running the same tasks in two versions, one that looks like a test and one that does not, would give the procedure that capability.
+
+</details>
+
+<details class="worked-example">
 <summary>AI safety: a red team that finds nothing</summary>
 
 Before a model is released, a team tries for a week to get it to give dangerous instructions. The team uses 500 prompts written to break an earlier model. The new model refuses all of them, and the report says that it refuses dangerous requests.
@@ -172,6 +185,12 @@ An agent is given a public gene-expression dataset and asked whether gene G pred
 Lakatos judged research programs over years, across many theories and many scientists, and Popper wrote about theories rather than analyses. Applying either to a single system's loop of revisions is an analogy. Mayo's account transfers most directly, since it was built for statistical procedures and selection effects.
 
 This page follows the error-statistical account of evidence. The Bayesian account appears only as an objection; the [SEP entry on Bayesian epistemology](https://plato.stanford.edu/entries/epistemology-bayesian/) covers it in more detail.
+
+## Open question
+
+**When a failed prediction can always be blamed on an assumption, when should a hypothesis be given up?** Lakatos's account says how to grade a program that keeps revising and gives no rule for leaving it. Musgrave and Pigden call this still an open problem.
+
+*In interpretability:* an explanation of what a component does can be revised after every counterexample. How many revisions should it be allowed before the explanation is dropped?
 
 ---
 

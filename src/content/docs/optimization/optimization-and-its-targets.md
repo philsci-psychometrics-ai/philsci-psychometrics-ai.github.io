@@ -182,7 +182,13 @@ An agent searches millions of candidate molecules for ones that bind a protein t
 
 ## Limitations
 
-Goodhart and Campbell wrote about economic and social indicators in institutions, where the people measured respond to the measurement. An optimizer with no goals of its own does not respond in that sense, and only some of Manheim and Garrabrant's mechanisms apply to it. Sutton's examples are games and perception tasks with fixed objectives, and whether scientific discovery has an objective of that kind is the open question this page turns on.
+Goodhart and Campbell wrote about economic and social indicators in institutions, where the people measured respond to the measurement. An optimizer with no goals of its own does not respond in that sense, and only some of Manheim and Garrabrant's mechanisms apply to it. Sutton's examples are games and perception tasks with fixed objectives.
+
+## Open question
+
+**Can every goal be given a score that is safe to optimize?** Sutton's examples are tasks where success was well defined. Whether scientific discovery, or good behavior, has an objective of that kind is not known.
+
+*In AI safety:* a developer who finds a good measure of bad behavior can train against it or keep it as a check. Is there a measure that can serve as both?
 
 ## Sources
 

@@ -73,14 +73,29 @@ The mechanism for a disease is not one thing. The mechanism for its onset, for i
 
 </details>
 
-## AI for Science
+## Applications
 
 - **The minimal mechanism** asks whether a reported discovery names parts and activities that produce the phenomenon, or a pattern in the data.
 - **Glennan's point** asks which phenomenon the reported mechanism is the mechanism for, stated closely enough that a rival mechanism would predict something different.
 - **Russo and Williamson** ask for both kinds of evidence: that the factor makes a difference, and how it does.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent reporting a disease mechanism</summary>
+<summary>Mechanistic interpretability: components that are active during subtraction</summary>
+
+A researcher gives a language model subtraction problems and finds twelve components that are more active on them than on ordinary text. The report says that the twelve are the model's mechanism for arithmetic.
+
+**The minimal mechanism.** Twelve components that are active together form a pattern. A mechanism would also say what each one does and how they are organized: which one finds the two numbers, which combines them, and which passes the result to the output.
+
+**Glennan's point.** The report does not say which phenomenon it explains. The components may produce the correct answer, or they may only register that the text contains numbers. A mechanism for recognizing a subtraction problem need not be part of the mechanism for solving it. The problems were all subtraction, so "arithmetic" also names more than was studied.
+
+**Russo and Williamson.** Switching the twelve off and seeing the model fail at subtraction would show that they make a difference. Following what each one passes to the next would show how they do it. The report has neither kind of evidence, so it names candidates for a mechanism.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent reporting a disease mechanism</summary>
 
 An agent analyzes a large biobank and finds that the level of a blood protein predicts the onset of a disease years later. It searches the literature, assembles a pathway in which the protein drives inflammation that damages the affected tissue, and reports a disease mechanism.
 
@@ -112,6 +127,12 @@ An agent analyzes a large biobank and finds that the level of a blood protein pr
 ## Limitations
 
 The new mechanism was developed mainly from biology and neuroscience, and how well it fits other sciences is debated. Its account of which parts belong to a mechanism, constitutive relevance, is still unsettled and is the subject of [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/). A mechanism is also defined relative to the phenomenon it explains, so a dispute about the mechanism can be a dispute about the phenomenon in disguise.
+
+## Open question
+
+**Does the account of mechanisms from biology and neuroscience fit other sciences?** The answer is debated.
+
+*In interpretability:* organisms have parts such as cells and organs that can be identified in several ways. A trained network has units that its designers chose. Are those units the parts of its mechanisms, or do the mechanisms have parts of some other kind?
 
 ---
 

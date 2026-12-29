@@ -67,14 +67,29 @@ Understanding in this sense is relative to the scientists using a model, unlike 
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Epistemic opacity** asks what is known about where the model fails. A model trusted on its track record is trusted on the inputs that made the record; whether a new input is one of those is a separate question.
 - **Verification and validation** ask which data the model was checked against, and whether those data were used in building it. A model validated on held-out data from the training source is validated for that source only.
 - **Understanding** asks whether the people using a model can say what it will do in a new case without running it, and which factors make the difference to its output. A model that can only be run, never anticipated, gives predictions without understanding.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent trusting a structure prediction</summary>
+<summary>Agent evaluation: testing with simulated customers</summary>
+
+A company tests a support agent on 5,000 conversations in which a language model plays the customer. The agent solves the customer's problem in 85% of them, and the report says that it is ready for real customers.
+
+**Epistemic opacity.** No one can trace why the simulated customer says what it says. It has to be checked from outside, by comparing its conversations with recorded ones. A match on ordinary complaints does not show how it behaves as an angry or confused customer.
+
+**Verification and validation.** Verification asks whether the software ran the conversations as designed. Validation asks whether simulated customers act enough like real ones for this purpose. The team adjusted the simulated customer until it resembled 100 recorded conversations. Those 100 were used up by the adjustment, so validation needs others.
+
+**Understanding.** The 85% is a prediction. The team understands the result, in de Regt's sense, if it can say without another 5,000 conversations roughly what would happen if customers were less patient or refunds were no longer allowed.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent trusting a structure prediction</summary>
 
 An agent designing a drug candidate uses a protein structure predictor with a strong benchmark record to model its target, docks candidate molecules into the predicted pocket, and reports the best binder as likely to work.
 
@@ -105,7 +120,13 @@ An agent designing a drug candidate uses a protein structure predictor with a st
 
 ## Limitations
 
-Most of the philosophy of simulation was written for equation-based models in the physical sciences, where the model is built from theory. Agent-based simulations, and trained networks with no theory behind them, fit the account less well, and the SEP entry notes that the epistemology of combining simulation with machine learning has only begun. Whether understanding is a separate goal from explanation is disputed.
+Most of the philosophy of simulation was written for equation-based models in the physical sciences, where the model is built from theory. Agent-based simulations, and trained networks with no theory behind them, fit the account less well, and the SEP entry notes that the epistemology of combining simulation with machine learning has only begun.
+
+## Open question
+
+**Is understanding a separate goal, or is it only knowing the correct explanation?** De Regt holds that it takes a skill that explanations alone do not provide. Khalifa holds that it does not.
+
+*In interpretability:* suppose someone produced a complete and correct description of a large model that no person could follow. Would the model have been understood?
 
 ---
 

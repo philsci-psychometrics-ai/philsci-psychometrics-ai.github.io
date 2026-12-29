@@ -167,14 +167,29 @@ The strongest case is two methods whose biases would push the result in opposite
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Campbell and Fiske** ask whether other benchmarks for the same capability agree with this one, and whether benchmarks for different capabilities can be told apart by their scores.
 - **Messick and Kane** ask what use the score is for and which links in Kane's chain the evidence reaches. A leaderboard supports scoring and, if the tasks were sampled from the domain, generalization. "The model can do X" is an extrapolation. Deployment is a decision. Each link beyond the first needs its own evidence, and a mean across tasks is a generalization claim that assumes the tasks were sampled from something.
 - **Borsboom** asks whether the capability exists as an attribute of the system and whether differences in it cause the differences in scores. A validation argument that never checks what produces the score has skipped his question.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent recommending a model from an aggregate score</summary>
+<summary>Agent evaluation: choosing a coding agent from a benchmark</summary>
+
+A company compares four coding agents on a benchmark of 300 small bug fixes, graded by automated tests. The best agent passes 72%. The company chooses it to maintain its own software.
+
+**Campbell and Fiske.** Engineers could review the same agents' fixes without seeing the test results. If their ranking matches the benchmark's, the two measures converge. The scores should also differ from a measure of something else, such as how much public code each agent remembers. If the two cannot be told apart, the benchmark may be measuring memory.
+
+**Messick and Kane.** Four inferences lead to the decision: from passed tests to a score, from 300 fixes to similar fixes, from similar fixes to the company's large and poorly documented software, and from there to choosing the agent. The benchmark supports the first, and the second if the 300 fixes were sampled well. Nothing in it reaches the last two.
+
+**Borsboom.** Suppose one agent's tools failed to start on 60 of the tasks. Part of the difference in scores then comes from the setup. The score measures bug fixing only so far as differences in bug-fixing ability produced the differences in scores.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: an agent recommending a model from an aggregate score</summary>
 
 An agent evaluates six models on eight benchmarks labeled as scientific capabilities, averages each model's accuracies into one "scientific capability" score, and recommends deploying the top model to triage the incoming literature for a lab.
 
@@ -208,7 +223,13 @@ An agent evaluates six models on eight benchmarks labeled as scientific capabili
 
 ## Limitations
 
-Campbell and Fiske's tests were designed for traits measured by several methods. Messick, Kane and the testing standards wrote about tests given to people, where a use means a decision about a person, such as admission or placement. Borsboom wrote about psychological attributes. Whether an AI system's capability has intended uses in Kane's sense, or is an attribute in Borsboom's, is open. Mari, Wilson and Maul also record that Borsboom's causal definition, this page's third idea, is a minority position in the validity literature.
+Campbell and Fiske's tests were designed for traits measured by several methods. Messick, Kane and the testing standards wrote about tests given to people, where a use means a decision about a person, such as admission or placement. Borsboom wrote about psychological attributes. Mari, Wilson and Maul also record that Borsboom's causal definition, this page's third idea, is a minority position in the validity literature.
+
+## Open question
+
+**Is validity a fact about what causes a score, or a judgment about how well its use is supported?** Borsboom holds the first and Kane works with the second. The testing standards follow the second, and Borsboom's definition remains a minority position.
+
+*In AI evaluation:* one benchmark is used to compare models, to track progress and to decide on releases. Can it be valid at all, or only for one of these uses at a time?
 
 ---
 

@@ -61,14 +61,29 @@ and the guidance asks that "Each biomarker qualification effort should identify 
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Woodward** asks whether a result's conditions are recorded beside it or folded into hedges inside it.
 - **Kane** asks what decision the result is being used for, and what evidence shows that the decision, not just the score, does what it is meant to.
 - **Context of use** asks what use the result was validated for, and whether the decision now resting on it is that use.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent's evaluation used for a deployment decision</summary>
+<summary>Mechanistic interpretability: a finding used as a safeguard</summary>
+
+Researchers find a direction in a language model's internal activity and show that removing it stops the model from insulting users on 500 English test prompts. A product team removes the direction in its own version of the model and drops its other safeguards against insults.
+
+**Woodward.** The paper says that the finding "may not generalize." That sentence gives the product team nothing to check. The model version, the language, the kind of prompts and the strength of the change, listed beside the result, would let the team compare them with its own case.
+
+**Kane.** The finding is that removing the direction changes the model's answers to those prompts. The decision is to rely on the removal alone. The decision needs its own evidence: what else the removal changes, how often insults still occur in use, and what happens when they do.
+
+**Context of use.** The finding was tested as a claim about how one model works. A safeguard is a different use, and so is the same safeguard in the next version of the model.
+
+</details>
+
+<details class="worked-example">
+<summary>Agent evaluation: a simulated lab and a deployment decision</summary>
 
 An agent evaluates three models on a suite of laboratory-automation tasks run in a simulated lab, and a team uses the top score to choose a model to run real instruments.
 
@@ -106,6 +121,12 @@ Six regulated fields tie a result to a stated use and say what happens when the 
 ## Limitations
 
 The regulatory regimes were built for measurements and models with long validation histories, and none was designed for evaluations of general-purpose AI systems. Kane wrote for educational and psychological tests, where decisions are made about people; applying the decision inference to the choice of a model is an extension.
+
+## Open question
+
+**How should the limits of a result be stated when no one knows them all?** Woodward allows the domain to be stated imprecisely. A decision may still need to know whether one particular case falls inside it.
+
+*In AI safety:* a general-purpose model is put to uses that its evaluators did not think of. Can a result about it be licensed for one stated use, as a biomarker is, when the uses cannot be listed in advance?
 
 ---
 

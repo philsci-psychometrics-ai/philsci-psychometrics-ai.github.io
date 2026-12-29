@@ -89,14 +89,29 @@ The entry notes that the values then sit in how the community sets its standards
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Rudner and Hempel** ask what an error would cost in the application, and whether the threshold for accepting a result was set with that in mind.
 - **Douglas** asks where values entered the analysis, and whether any of them did the work of evidence.
 - **Longino** asks who was able to criticize the result before it was used, and whether criticism could change it.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent assessing a drug-safety signal</summary>
+<summary>AI safety: deciding that a model gives no dangerous help</summary>
+
+Before a release, evaluators test whether a model helps people with a dangerous task. Twenty people work with the model and twenty without it. The group with the model does somewhat better, the difference is not statistically significant, and the report says that the model gives no meaningful help.
+
+**Rudner and Hempel.** Two errors are possible: releasing a model that gives dangerous help, and holding back one that does not. A 5% significance level limits false alarms. With forty people, a real difference could easily be missed, and here a miss may be the costlier error. "Not significant" was treated as "safe," and no one weighed the two costs.
+
+**Douglas.** Values also entered when the evaluators scored attempts that were partly successful. Counting them as successes because a missed danger would be serious sets a standard of evidence, which is a legitimate role. Counting them as failures because the release date is close would put a wish in the place of evidence.
+
+**Longino.** The people who built the model also designed the test and scored it. On her account, objectivity requires critics from outside who can see the scoring rules, and whose criticism can change the conclusion.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent assessing a drug-safety signal</summary>
 
 An agent searches a database of adverse-event reports for a signal that a marketed drug causes liver injury. The association it finds does not reach its significance threshold, and it reports no evidence of harm.
 
@@ -127,7 +142,13 @@ An agent searches a database of adverse-event reports for a signal that a market
 
 ## Limitations
 
-The inductive-risk argument applies most clearly where a result is accepted for a decision, such as a drug, a policy or a diagnosis. Longino's conditions describe communities of human inquirers, and whether an AI system's outputs can be part of such a community, or only objects of its criticism, is open.
+The inductive-risk argument applies most clearly where a result is accepted for a decision, such as a drug, a policy or a diagnosis. Longino's conditions describe communities of human inquirers.
+
+## Open question
+
+**Who has to be able to criticize a result before it counts as objective?** Longino's conditions describe communities of people, with equal standing among qualified members.
+
+*In AI evaluation:* AI systems now review papers, code and each other's outputs. Can such a system be a critic in Longino's sense, or can it only be something that critics examine?
 
 ---
 

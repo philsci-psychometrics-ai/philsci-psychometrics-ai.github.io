@@ -55,7 +55,7 @@ Their example is the central dogma, DNA to RNA to protein. Pinned above James Wa
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Phenomenal models** ask whether a model's variables correspond to components of the system or only reproduce its outputs. A foundation model that predicts protein structure, cell state or disease risk is, as reported, a phenomenal model; it becomes a model of a mechanism only where its internal variables are shown to map onto parts and activities.
 - **Sketches and schemas** ask what the arrows in a reported pathway stand for. An agent that assembles a pathway from the literature inherits the literature's filler terms, and a pathway in which every arrow reads "regulates" or "activates" is a sketch.
@@ -78,8 +78,23 @@ Pearl's ladder is the one ML readers know, and he states the limit that the othe
 
 A model fit to observational data, however large, is on the first rung of his ladder, and a phenomenal model is on the first rung of the other three.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent proposing a signaling pathway</summary>
+<summary>Mechanistic interpretability: a diagram of how a model reads reviews</summary>
+
+A language model labels product reviews as positive or negative. A researcher writes a short program that gives the same label on 98% of reviews, and draws it as three boxes: detect opinion words, handle negation, decide. The report says that this is how the model works.
+
+**Phenomenal model.** The program matches the model's inputs and outputs. Nothing yet connects its three steps to parts of the model, so it describes what the model does and not how.
+
+**Sketch.** "Detect," "handle" and "decide" are filler terms. They name activities without saying how any of them is carried out. The diagram becomes a schema when each box can be filled in with components of the model and what they do.
+
+**How-possibly.** A different program, which only compares the number of positive and negative words, might match the model on 95% of reviews, because most reviews are easy. The two programs disagree on a review such as "not bad at all." Testing the model on many such reviews separates them, where ordinary reviews cannot. If the model sides with the first program, the next test is whether changing the component said to handle negation changes the label on those reviews.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent proposing a signaling pathway</summary>
 
 An agent is given single-cell expression data from a tissue before and after a drug. It fits a model that predicts each cell's post-treatment state from its pre-treatment state, then reads the model's largest weights as a pathway: the drug suppresses gene A, which releases gene B, which activates the response. It reports the pathway as the mechanism of the drug's effect.
 
@@ -111,7 +126,13 @@ An agent is given single-cell expression data from a tissue before and after a d
 
 ## Limitations
 
-The sketch–schema and how-possibly–how-actually distinctions are continua, and the entry says the first "is perhaps too dichotomous" for what is always a matter of degree. How much a model must be idealized before it stops being a model of the mechanism has no general answer. Pearl's ladder and the mechanists' ladders were built for different purposes, one for statistical inference about variables and the others for discovery in biology, and the table above aligns them loosely rather than by any formal correspondence.
+The sketch–schema and how-possibly–how-actually distinctions are continua, and the entry says the first "is perhaps too dichotomous" for what is always a matter of degree. Pearl's ladder and the mechanists' ladders were built for different purposes, one for statistical inference about variables and the others for discovery in biology, and the table above aligns them loosely rather than by any formal correspondence.
+
+## Open question
+
+**How much can a model leave out, or get wrong, before it is no longer a model of the mechanism?** Craver and Darden allow false assumptions that make no difference to the model's use. There is no general answer to how far that extends.
+
+*In interpretability:* a simplified copy of a network may reproduce 90% of its behavior. When is the copy a model of how the network works, and what does the missing 10% show?
 
 ---
 

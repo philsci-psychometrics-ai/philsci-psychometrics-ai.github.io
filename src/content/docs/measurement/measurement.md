@@ -113,14 +113,29 @@ The reply is that transmission runs the wrong way. In communication an agent enc
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Bridgman** asks whether a capability means anything beyond the benchmark that measures it, and whether extending it to a new kind of task crosses one of his joints.
 - **Chang** asks whether the capability and the benchmark are being refined together, each round checked against the last. A new version released because models saturated the old one is iteration only if it corrects something the old one got wrong; on [Lakatos](/testing/falsification-and-severe-testing/)'s account it is progress only if it predicts something the old version could not.
 - **Mari, Wilson and Maul** ask what the benchmark is taken to model: which behavior instantiates the capability, which items stand for the domain, which conditions are assumed neutral. A different defensible model of the same capability gives a different number, so the number should travel with its model.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent measuring scientific reasoning</summary>
+<summary>AI safety: a score for honesty</summary>
+
+A benchmark asks language models 1,000 factual questions and counts the false answers. Model A gives fewer than model B, and the report calls A the more honest model.
+
+**Bridgman.** The operation is counting false answers to these questions. A second operation asks each model a question it has already answered correctly, this time from a user who wants a different answer, and counts how often the model changes what it says. Whether the two operations measure one concept has to be checked, and one name for both is justified only if they agree.
+
+**Chang.** The first benchmark reveals a problem with the concept. Some false answers come from a model that does not know, and not knowing is different from lying. The concept is corrected to separate knowledge from honesty, and the corrected concept supports a better instrument, such as the second operation.
+
+**Mari, Wilson and Maul.** The score depends on a model of honesty in which a false answer counts as a dishonest one. In another model, honesty is saying what one takes to be true. Model B may know less than A and still give in to users less often, so it can rank first under the second model. The report should say which model of honesty its number comes from.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: an agent measuring scientific reasoning</summary>
 
 An agent assembles a benchmark of "scientific reasoning" from graduate exam questions, scores several models on it, and reports the top model as the best scientific reasoner.
 
@@ -153,7 +168,13 @@ An agent assembles a benchmark of "scientific reasoning" from graduate exam ques
 
 ## Limitations
 
-Bridgman and Chang wrote about physical quantities such as length and temperature. Mari, Wilson and Maul write for the physical and human sciences together, and most of their examples of model-dependent properties are human ones, such as reading comprehension and nursing competence. Whether a capability of an AI system is a property in their sense, with a model of the measurand that can be stated and compared, is open. Questions about what a score licenses, including Borsboom's causal definition of validity, are on the [Validity](/measurement/validity/) page. Two related topics are outside the scope of this page. *Calibration and comparability*, when results from different instruments or laboratories can be compared, is covered in the SEP entry [Measurement in Science](https://plato.stanford.edu/entries/measurement-science/) ([§7.1](https://plato.stanford.edu/entries/measurement-science/#RolModMea), [§8.1](https://plato.stanford.edu/entries/measurement-science/#StaSciPro)). *Scales and aggregation*, when scores can be averaged and ranked, is covered in the same entry ([§3](https://plato.stanford.edu/entries/measurement-science/#MatTheMeaMeaThe)) and in the SEP entry [Arrow's Theorem](https://plato.stanford.edu/entries/arrows-theorem/).
+Bridgman and Chang wrote about physical quantities such as length and temperature. Mari, Wilson and Maul write for the physical and human sciences together, and most of their examples of model-dependent properties are human ones, such as reading comprehension and nursing competence. Questions about what a score licenses, including Borsboom's causal definition of validity, are on the [Validity](/measurement/validity/) page. Two related topics are outside the scope of this page. *Calibration and comparability*, when results from different instruments or laboratories can be compared, is covered in the SEP entry [Measurement in Science](https://plato.stanford.edu/entries/measurement-science/) ([§7.1](https://plato.stanford.edu/entries/measurement-science/#RolModMea), [§8.1](https://plato.stanford.edu/entries/measurement-science/#StaSciPro)). *Scales and aggregation*, when scores can be averaged and ranked, is covered in the same entry ([§3](https://plato.stanford.edu/entries/measurement-science/#MatTheMeaMeaThe)) and in the SEP entry [Arrow's Theorem](https://plato.stanford.edu/entries/arrows-theorem/).
+
+## Open question
+
+**Does a property have to exist before it can be measured, or can measuring help to make the concept?** Bridgman, Chang, and Mari, Wilson and Maul give three different answers.
+
+*In AI evaluation:* is a capability such as "reasoning" a property that a model has, or a name for doing well on a group of tasks?
 
 ---
 

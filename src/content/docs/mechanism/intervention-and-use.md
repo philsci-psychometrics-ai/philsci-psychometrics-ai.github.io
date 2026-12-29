@@ -137,6 +137,12 @@ Hall drew his distinction for events in general. Applying it to the parts of a s
 
 Which of several parts brought about one particular output is covered in [Actual Causation](/causation/actual-causation/).
 
+## Open question
+
+**How can production be shown, if every intervention tests dependence?** Hall found production easy to recognize and hard to define. Any experiment that changes a part also changes the system whose ordinary working is in question.
+
+*In interpretability:* everything inside a model can be recorded while it runs undisturbed. What in that record would show that a component produced the output, and did not only accompany it?
+
 ---
 
 ## Textbook chapters

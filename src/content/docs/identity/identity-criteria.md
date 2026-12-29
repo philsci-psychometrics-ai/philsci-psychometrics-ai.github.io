@@ -68,14 +68,31 @@ The four programs apply different validators, so on his account cumulative progr
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Feinstein and Sormani** ask, when a label set or a diagnostic threshold is revised, whether the change in the reported rate reflects the cases or the rule, and whether the earlier figures were recomputed under the new rule before being compared.
 - **The four programs** ask, when a model is trained on cases labeled under one rule and evaluated on cases labeled under another, what argument shows the two rules pick out the same cases.
 - **Guerra and Goyal** ask, when two labelers, two taxonomies or two models are compared by an agreement coefficient, for the table behind it: how many cases each accepts alone.
 
+The author's framework [Mechanistic Views](https://mechanistic-views.github.io/mechanistic-views/) applies the same question to neural networks: what a researcher takes a mechanism to be determines when two descriptions pick out the same one.
+
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent pooling cell-type labels from two atlases</summary>
+<summary>Agent evaluation: a stricter rule for a solved task</summary>
+
+A benchmark counts a coding task as solved when the tests pass. A new version also requires that the agent leave unrelated files unchanged. The evaluators apply both rules to the same recorded runs. The share of solved tasks falls from 60% to 45%.
+
+**Feinstein and Sormani.** No run changed. Suppose the runs that moved from solved to failed are worse than the other solved runs and better than the other failed ones. The average quality of the solved runs then rises, and so does the average quality of the failed runs. A comparison of last year's agent under the old rule with this year's under the new one would mix the change in the rule with any change in the agents.
+
+**The four programs.** Passing the tests and being acceptable to an engineer are different ways for two runs to count as the same. Evidence gathered under the first applies to the second only with an argument that the two pick out the same runs.
+
+**Guerra and Goyal.** Two graders judge 1,000 runs and agree on 90% of them. The table shows 50 runs that both call solved, 50 that only the first does, 50 that only the second does, and 850 that neither does. Of the 150 runs that either grader calls solved, they agree on 50. The 90% comes mostly from the failures.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent pooling cell-type labels from two atlases</summary>
 
 An agent is asked how common a rare cell type is across tissues. It pools two single-cell datasets, each annotated by a different laboratory with its own clustering and marker rules, matches the labels by name, and reports a prevalence with a confidence interval.
 
@@ -107,6 +124,12 @@ An agent is asked how common a rare cell type is across tissues. It pools two si
 ## Limitations
 
 The cases are from clinical medicine and psychiatry, where a rule is a published document and the patients it sorts can be recounted; a labeling rule inside a pipeline is often implicit and the cases cannot be re-sorted after the fact. The taxonomy of kinds of rule (symptom set, system dysfunction, position in a covariation space, network state) and the reading of agreement coefficients against the cross-classification table are this page's synthesis of the sources cited, which supply the cases and the counts, not the general rules. [Identity Across Systems](/identity/identity-across-systems/) asks what evidence shows that a name carried to a new system still picks out the same thing.
+
+## Open question
+
+**When two rules sort the same cases differently, is one of them right?** Robins and Guze expected research to converge on one rule. The four programs in psychiatry apply different validators, which makes convergence difficult.
+
+*In agent evaluation:* two failed runs can count as the same failure because they made the same mistake, broke the same rule or caused the same harm. Is one of these groupings the correct one, or does it depend on what the count is for?
 
 ## Sources
 

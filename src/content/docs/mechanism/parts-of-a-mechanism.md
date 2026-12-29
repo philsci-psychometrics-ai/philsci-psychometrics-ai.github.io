@@ -66,16 +66,31 @@ Together the three ideas give four tests, each with a source and a known gap:
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Mutual manipulability** asks for both directions. A component found by a screen that changes the phenotype when knocked out has passed one test; whether the component changes when the phenotype is produced is the other.
 - **The three experiments** ask which one the evidence came from and what that experiment cannot show. A screen is interference; an overexpression study is stimulation; an expression time course is activation. Each has its named failure, and a report that rests on one experiment inherits it.
 - **Distinctions among causes** ask whether the report's criteria are tests of causation or descriptions of a cause. A component that is necessary and nonspecific is a cause of the phenomenon and of much else.
 
-An evidence framework for mechanistic claims about neural networks, [Mechanistic Validity](https://mechanistic-validity.github.io/mechanistic-validity/), grades component claims against necessity, sufficiency, minimality and specificity among its criteria; the four tests above are its philosophical sources.
+The author's evidence framework for mechanistic claims about neural networks, [Mechanistic Validity](https://mechanistic-validity.github.io/mechanistic-validity/), grades component claims against necessity, sufficiency, minimality and specificity, among other criteria, and draws on the four tests above.
+
+The examples are hypothetical.
 
 <details class="worked-example">
-<summary>Illustrative example: an agent reporting a gene as part of a disease mechanism</summary>
+<summary>Mechanistic interpretability: switching off one component at a time</summary>
+
+A language model answers questions about which person in a story did something. A researcher switches off its components one at a time. Without component A, accuracy falls from 95% to 60%. Without B, or without C, it does not change. The report says that A is part of the mechanism and that B and C are not.
+
+**Mutual manipulability.** Changing A changes the behavior, which is one of the two directions. The other is to produce the behavior and watch A: whether its activity changes when the story contains a question about a person, compared with a similar story that does not.
+
+**The three experiments.** Switching a component off is an interference experiment, and redundant parts can hide from it. If B and C do the same job, either one is enough. Switching off both together tests this. If accuracy then falls, B and C matter together, and the report was wrong to exclude them.
+
+**Distinctions among causes.** A may be needed for every task the model performs. Running unrelated tasks without A would show whether it is specific to questions about people. If it is not, A is still a cause of the behavior, though a nonspecific one.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent reporting a gene as part of a disease mechanism</summary>
 
 An agent runs a genome-wide knockout screen in a cell model of a disease and reports that knocking out gene G abolishes the disease phenotype. It also finds, in public expression data, that G is upregulated in patient tissue. It reports G as a component of the disease mechanism.
 
@@ -108,7 +123,13 @@ An agent runs a genome-wide knockout screen in a cell model of a disease and rep
 
 ## Limitations
 
-What makes a part a component of a mechanism, rather than a cause of its behavior, is still open in the philosophy of science. The tests on this page are how the question is approached in practice, not an answer to it. They are also stated for one part at a time. Parts that matter only together, as redundant pairs do, need designs that intervene on several at once. Whether a part is used when the system runs unperturbed is a further question, taken up next.
+The tests on this page describe how membership in a mechanism is approached in practice, not what makes a part a component. They are stated for one part at a time. Parts that matter only together, as redundant pairs do, need designs that intervene on several at once. Whether a part is used when the system runs unperturbed is a further question, taken up next.
+
+## Open question
+
+**What makes a part a component of a mechanism, rather than a cause of its behavior?** Philosophers still disagree, as the exchange between Baumgartner and Gebharter and Craver, Glennan and Povich shows.
+
+*In interpretability:* the output changes when a component is switched off. Is the component part of the circuit, or does the circuit only depend on it? And if two components matter only together, is each of them a part?
 
 ---
 

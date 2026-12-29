@@ -89,14 +89,31 @@ Their method encodes what is known about how two populations differ in a selecti
 
 </details>
 
-## AI for Science
+## Applications
 
 - **External validity** asks whether a result was tested in the population it will be used on, or only in the one that produced it.
 - **Steel** asks how the similarity between a proxy setting and the target is known, and whether the proxy and target were compared at the stages where they are likely to differ.
 - **Cartwright, and Pearl and Bareinboim** ask whether the factor behind a result has a stable capacity or produces its effect only against a particular background, and what differences between the two settings are known and whether they permit the result to be carried over.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent extrapolating from cell lines to patients</summary>
+<summary>AI safety: a training method tested on a small model</summary>
+
+A new training method lowers a small language model's rate of harmful answers from 10% to 1%. The team proposes to use it on a model a hundred times larger, and does not plan to test it there first.
+
+**External validity.** The experiment establishes the effect for the small model and the prompts it was tested on. The larger model is a different population.
+
+**Steel.** The small model was studied because experiments on the large one are expensive. Knowing that the two are alike in the relevant respects would take experiments on the large one. Comparative process tracing would look only where they are likely to differ, for instance at whether the large model, partway through the training, refuses harmful requests in general or only requests worded like the training examples.
+
+**Cartwright.** If the method worked in small models of several sizes, trained on different data, that is some evidence of a stable capacity. If it worked in only one of them, it may depend on something particular to that model.
+
+**Pearl and Bareinboim.** The team would write down how the two models differ and which differences could change the effect. The diagram then shows whether the effect in the large model can be derived from the small-model experiment and what can be observed about the large model, or whether the experiment has to be repeated.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent extrapolating from cell lines to patients</summary>
 
 An agent analyzes a large screen of cancer cell lines and finds that a drug kills cells carrying a particular mutation far more often than cells without it. It reports that patients with the mutation should receive the drug.
 
@@ -130,7 +147,13 @@ An agent analyzes a large screen of cancer cell lines and finds that a drug kill
 
 ## Limitations
 
-These accounts were developed for causal claims about organisms and people: treatments, toxins and exposures. A benchmark score is a measurement over a distribution of tasks, and whether the population and target of a predictive score stand in the relation the causal accounts assume is open. Pearl and Bareinboim's method also requires a causal diagram of how the settings differ, which for many AI applications nobody can write down. All of these accounts also assume that the variables mean the same thing in both settings; whether they do is the question of [Identity Across Systems](/identity/identity-across-systems/).
+These accounts were developed for causal claims about organisms and people: treatments, toxins and exposures. A benchmark score is a measurement over a distribution of tasks. Pearl and Bareinboim's method also requires a causal diagram of how the settings differ, which for many AI applications nobody can write down. All of these accounts also assume that the variables mean the same thing in both settings; whether they do is the question of [Identity Across Systems](/identity/identity-across-systems/).
+
+## Open question
+
+**Does a score carry over to a new setting in the way that a causal effect does?** Cartwright, Steel, and Pearl and Bareinboim wrote about causes and their effects. A score measures performance on a set of tasks.
+
+*In AI evaluation:* what would have to be the same about a benchmark and a workplace for a score on the first to predict performance in the second?
 
 ---
 

@@ -87,15 +87,32 @@ The authors relied on each other for results none of them could check alone. Whe
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Rosenthal** asks how many analyses, runs or configurations were tried and not reported.
 - **Simmons, Nelson and Simonsohn** ask which analysis choices were made after looking at the results.
 - **Kerr** asks whether the reported hypothesis existed before the analysis that supports it.
 - **Gelman and Loken** ask what the system would have done had the data come out differently, which applies even when only one analysis was run.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent benchmarking its own method</summary>
+<summary>Mechanistic interpretability: choosing which components to report</summary>
+
+A researcher looks for the components a language model uses to tell which of two dates is earlier. There are three ways to switch a component off, two ways to score the change and five cutoffs for calling a component important. The report describes one combination, which gives a set of nine components.
+
+**Rosenthal.** The choices allow thirty analyses, and the report does not say how many were run. If the others gave different components, that information is in the file drawer.
+
+**Simmons, Nelson and Simonsohn.** The researcher chose the cutoff after seeing that it gave a set small enough to explain. The choice is reasonable. Its effect on the list of components is not reported.
+
+**Gelman and Loken.** Suppose only one combination was run. Had its nine components made no sense, the researcher would have tried another way of switching components off. The analysis still depended on the data, even though there was only one.
+
+The report could say which components appear under all thirty combinations, and test the set on new questions about dates that played no part in choosing it.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent benchmarking its own method</summary>
 
 An agent develops a new method for predicting protein stability and compares it with three published baselines on five datasets. It reports that its method is best on four of the five.
 
@@ -131,6 +148,12 @@ An agent develops a new method for predicting protein stability and compares it 
 ## Limitations
 
 These accounts come from psychology and the life sciences, where a study is costly and the analyses behind it number in the tens. An AI system can run millions, which makes the file drawer larger and the record of what was tried easier to keep, since every run can be logged. The accounts are also framed in terms of significance tests, and the corrections they suggest do not carry over directly to comparisons of benchmark scores.
+
+## Open question
+
+**Should analyses that were never run count against the analysis reported?** Gelman and Loken argue that they should, since the error rate depends on what the researcher would have done with other data. For a human researcher, that can only be imagined.
+
+*In AI evaluation:* an agent can be run again on altered data to see which analyses it would have chosen. How should the answer change the weight given to its original result?
 
 ---
 
