@@ -314,3 +314,16 @@ claims:
     - exact: The distinction between sketches and schemas is perhaps too dichotomous to accommodate what
         is in fact always a matter of relative completeness and abstraction.
       section: 3.5.1 Completeness
+  chunk_blend:
+    quotes:
+    - exact: an immensely complicated issue that blends perspectival and objective elements
+      section: 5.2 Dividing Mechanisms into Parts
+  chunk_joints:
+    quotes:
+    - exact: one is likely to have difficulty finding economical generalizations to express the composing
+        relations
+      section: 5.2 Dividing Mechanisms into Parts
+  not_localized:
+    quotes:
+    - exact: Mechanisms are not necessarily localized.
+      section: 2.2 What Mechanisms Are Not

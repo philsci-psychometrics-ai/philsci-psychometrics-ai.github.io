@@ -29,7 +29,7 @@ The chapters below can be read in any order. For a particular topic, start here:
 
 - **Benchmarks and leaderboards:** [Measurement](/measurement/measurement/) → [Validity](/measurement/validity/) → [Optimization and Its Targets](/optimization/optimization-and-its-targets/)
 - **Experiments run and reported by an agent:** [Falsification and Severe Testing](/testing/falsification-and-severe-testing/) → [Forking Paths](/forking/forking-paths/) → [Stopping and Evidence](/stopping/stopping-and-evidence/)
-- **How a model works:** [Mechanism](/mechanism/mechanism/) → [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) → [Intervention and Use](/mechanism/intervention-and-use/)
+- **How a model works:** [Mechanism](/mechanism/mechanism/) → [Individuation](/mechanism/individuation/) → [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) → [Intervention and Use](/mechanism/intervention-and-use/)
 - **Why a system did what it did in one case:** [Causation and Intervention](/causation/causation-and-intervention/) → [Actual Causation](/causation/actual-causation/) → [Intervention and Use](/mechanism/intervention-and-use/)
 - **A result carried to a new model or dataset:** [Identity Across Systems](/identity/identity-across-systems/) → [Transfer and Scope](/transfer/transfer-and-scope/) → [Scope and Licensing](/scope/scope-and-licensing/)
 
@@ -61,17 +61,18 @@ The chapters below can be read in any order. For a particular topic, start here:
 |---|---|---|
 | 13 | [Mechanism](/mechanism/mechanism/) | When does a model say how something works, rather than only that it happens? |
 | 14 | [Models of Mechanisms](/mechanism/models-of-mechanisms/) | When does a model of a mechanism describe how it actually works? |
-| 15 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
-| 16 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
+| 15 | [Individuation](/mechanism/individuation/) | How do you choose the parts to study? |
+| 16 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
+| 17 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
 
 **Part 4: Transfer**
 
 | # | Page | The question it asks |
 |---|---|---|
-| 17 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
-| 18 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
-| 19 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
-| 20 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
+| 18 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
+| 19 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
+| 20 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
+| 21 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
 
 **Foundations**
 

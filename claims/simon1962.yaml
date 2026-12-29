@@ -1,0 +1,17 @@
+source:
+  citation: simon1962
+  url: https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf
+  local: sources/simon1962_architecture_of_complexity.pdf
+  extract_cmd: pdftotext {} -
+claims:
+  escape:
+    quotes:
+    - exact: important systems in the world that are complex without being hierarchic, they may to a considerable
+        extent escape our observation and our understanding
+      section: Near decomposability and comprehensibility
+      page: 477
+  weak:
+    quotes:
+    - exact: the interactions among the subsystems are weak, but not negligible
+      section: Nearly decomposable systems
+      page: 474

@@ -1,0 +1,11 @@
+source:
+  citation: sutter2025
+  url: https://arxiv.org/abs/2507.08802
+  local: sources/sutter2025_arxiv_2507.08802.pdf
+  extract_cmd: pdftotext -layout {} -
+claims:
+  vacuity:
+    quotes:
+    - exact: any neural network can be mapped to any algorithm, rendering this unrestricted notion of
+        causal abstraction trivial and uninformative
+      section: Abstract

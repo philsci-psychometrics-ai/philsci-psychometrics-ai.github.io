@@ -1,0 +1,12 @@
+source:
+  citation: sep_levels
+  url: https://plato.stanford.edu/entries/levels-org-biology/
+  local: sources/sep_levels-org-biology.html
+  extract_cmd: textutil -convert txt -stdout {}
+claims:
+  wimsatt_maxima:
+    quotes:
+    - exact: local maxima of regularity and predictability
+      prefix: 'be thought of as '
+      suffix: ' in the phase space'
+      section: 2.3 A local maxima account

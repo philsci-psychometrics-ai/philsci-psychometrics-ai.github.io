@@ -129,6 +129,10 @@
       "title": "Philosophy of Science for Machine Learning Research"
     },
     {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
+    },
+    {
       "slug": "/mechanism/mechanism/",
       "title": "Mechanism"
     }
@@ -187,6 +191,10 @@
     {
       "slug": "/index/",
       "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
     }
   ],
   "/identity/identity-across-systems/": [
@@ -197,6 +205,10 @@
     {
       "slug": "/index/",
       "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
     },
     {
       "slug": "/transfer/transfer-and-scope/",
@@ -253,6 +265,16 @@
     {
       "slug": "/measurement/validity/",
       "title": "Validity"
+    }
+  ],
+  "/mechanism/individuation/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/mechanism/",
+      "title": "Mechanism"
     }
   ],
   "/scope/scope-and-licensing/": [
