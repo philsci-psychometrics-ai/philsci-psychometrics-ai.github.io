@@ -29,7 +29,7 @@ The regularity theory makes causation something that can be read from the data, 
 
 The barometer does not cause the rain on this account: had the barometer been broken, the rain would have come anyway. Lewis had to rule out one tempting line of reasoning: had the barometer not fallen, the pressure would not have dropped, so the rain would not have come. That counterfactual runs backward through the common cause, and if it were allowed, every pair of effects of one cause would depend on each other.
 
-**Woodward (2003) and Pearl (2000): intervention.** The counterfactual account says what a causal claim means without saying how to check one. The manipulability account ties the meaning to a test. Its working form comes from experimental design:
+**Woodward (2003) and Pearl (2000): intervention.** The counterfactual account says what a causal claim means without saying how to check one. The manipulability account ties the meaning to what would change under an intervention. Its working form comes from experimental design:
 
 > The paradigmatic assertion in causal relationships is that manipulation of a cause will result in the manipulation of an effect.
 >
@@ -41,7 +41,7 @@ The philosopher James Woodward and the computer scientist Judea Pearl made the m
 >
 > — [Hitchcock (2018), "Causal Models," SEP, §4.7](https://plato.stanford.edu/entries/causal-models/#Inte)
 
-A randomized experiment is an intervention, which is why its association can be read as an effect. An observational study is not, and its association can be read as an effect only under conditions the data cannot check. The textbook by the epidemiologists Miguel Hernán and James Robins states the consequence:
+In a randomized experiment, chance decides who receives the treatment, so no other cause influences both the treatment and the outcome. That is why its association can be read as an effect. In an observational study something else decides, and the association can be read as an effect only under conditions the data cannot check. The textbook by the epidemiologists Miguel Hernán and James Robins states the consequence:
 
 > We only take our effect estimates as seriously as we take the conditions that are needed to endow them with a causal interpretation
 >

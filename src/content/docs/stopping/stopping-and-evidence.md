@@ -5,7 +5,7 @@ description: "Does the evidence depend on when an experiment stops? Error statis
 
 This page asks one question: **does the evidence depend on when an experiment stops?**
 
-An AI system can check its result after every batch of data, every training step or every evaluation item, and stop as soon as the result looks good. What turns out to matter is not only when it stopped but the plan it was following: two researchers with identical data can hold different evidence because they planned to stop differently. This page covers three positions from statistics:
+An AI system can check its result after every batch of data, every training step or every evaluation item, and stop as soon as the result looks good. Whether that matters is disputed. On one view, two researchers with identical data can hold different evidence because they planned to stop differently. On another, the data are all that count. This page covers three positions from statistics:
 
 1. **Optional stopping: the stopping rule changes the evidence.** A result reached by stopping when it looked good is weaker than the same result from a fixed plan (Mayo, 2018).
 2. **The likelihood principle: only the data observed count.** Two researchers with the same data have the same evidence, whatever each one planned (Birnbaum, 1962).
@@ -72,7 +72,7 @@ The examples are hypothetical.
 
 A team may release a model if it gives harmful answers to fewer than 1% of test prompts. The team tests in batches of 100 and checks the rate after each batch. After the first batch the rate is 2%. After the fourth it is 3 in 400, or 0.75%. The team stops and reports a rate below 1%.
 
-**Error statistics.** The team could stop at any batch where the rate looked good. A model that fails exactly 1% of the time has about a 37% chance of no failures in its first 100 prompts, and each further batch gives it another chance to pass. The procedure would often approve a model that should not pass.
+**Error statistics.** The team could stop at any batch where the rate looked good. A model that fails exactly 1% of the time has about a 37% chance of no failures in its first 100 prompts, and each further batch gives it another chance to pass. The procedure would often approve a model that should not pass. Even with the number fixed in advance, 3 failures in 400 would leave a true rate of about 2% possible.
 
 **The likelihood principle.** Three failures in 400 prompts are the same evidence about the failure rate whether the team planned 400 prompts or stopped there because the rate looked good. A Bayesian with a prior fixed before testing reaches the same conclusion in both cases. That conclusion may still be that a rate above 1% is quite possible.
 

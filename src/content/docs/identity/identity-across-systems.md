@@ -74,7 +74,7 @@ The examples are hypothetical.
 
 Researchers describe a circuit, a set of connected components, that a small language model uses to repeat a name from earlier in a sentence. A larger model repeats names equally well, and a few of its components attend to names in the same way. The report says that the larger model has the same circuit.
 
-**Hickok.** The two models match in behavior, and a few components match in what they attend to. Neither match shows that the larger model's components are connected in the same way or do the same work. A difference would have been more informative: if the larger model made errors that the circuit cannot make, the two would not be the same.
+**Hickok.** The two models match in behavior, and a few components match in what they attend to. Neither match shows that the larger model's components are connected in the same way or do the same work. A difference would be informative only if the conditions matched: the larger model could contain the same circuit and still make other errors, because other components interfere with it.
 
 **Fisher and Scharff.** "Circuit" names parts and the connections between them. The evidence reaches a role that a few components may play. A report at the level of the evidence would say that the larger model has components that attend to earlier names.
 
@@ -87,7 +87,7 @@ Researchers describe a circuit, a set of connected components, that a small lang
 
 An agent is given gene-expression data from a fungus and asked whether the stress-response pathway characterized in yeast is present. It finds a set of genes whose expression rises under heat, maps them by sequence similarity to the yeast genes, and reports that the fungus has the yeast stress-response pathway.
 
-**Hickok.** The expression rise under heat is behavior. It is consistent with the same pathway, with a different pathway producing the same response, and with the same genes wired differently. If the fungal genes had failed to respond, that would have counted against identity at every level; their responding establishes identity at none beyond behavior.
+**Hickok.** The expression rise under heat is behavior. It is consistent with the same pathway, with a different pathway producing the same response, and with the same genes wired differently. If the fungal genes had failed to respond under matching conditions, that would have been evidence against identity; their responding establishes identity at no level beyond behavior.
 
 **Fisher and Scharff.** The report names a pathway. The evidence reaches a set of genes whose expression moves together under one condition, which is a role in a response, not a pathway with known parts and order.
 
@@ -107,14 +107,14 @@ An agent is given gene-expression data from a fungus and asked whether the stres
 
 | Evidence pattern | What it establishes | Statement |
 |---|---|---|
-| A finding in the new system that differs from the old at a coarse level | Non-identity at every finer level | "B differs from A in behavior Y, so the two are not the same mechanism under any finer criterion." |
+| A finding in the new system that differs from the old at a coarse level | Non-identity at every finer level | "Under matched conditions, B differs from A in behavior Y, so the two are not the same under any criterion that requires the same behavior." |
 | A finding in a new system given a name from an old one, on a behavioral match | Role-level identity at most | "In system B a component performs the function the term names in A; parts and structure were not compared." |
 | A replication that fails in a setting the original did not cover | Either a false original or a term that did not carry | "The result did not hold in C; whether C is a replication of A, and in which respects, is stated at R." |
 | A report that states the criterion, the boundary crossed, the instrument and the levels left untested | A locatable claim | "Under criterion K, across boundary Q, measured by M, the term carries; levels L were not assessed." |
 
 ## Limitations
 
-The three ideas here are this page's synthesis of the cases cited; Hickok, Fisher and Scharff, Yarkoni and Nosek supply the cases and do not state the rules. The asymmetry applies only where one criterion refines another. The replication literature is from psychology, where the systems compared are human populations; a trained model and a retrained copy are a different kind of pair.
+The three ideas here are this page's synthesis of the cases cited; Hickok, Fisher and Scharff, Yarkoni and Nosek supply the cases and do not state the rules. The asymmetry applies only where one criterion refines another. For behavior, the comparison also has to be made under matching conditions, since one mechanism can behave differently in different surroundings. The replication literature is from psychology, where the systems compared are human populations; a trained model and a retrained copy are a different kind of pair.
 
 ## Open question
 

@@ -71,7 +71,7 @@ Understanding in this sense is relative to the scientists using a model, unlike 
 
 - **Epistemic opacity** asks what is known about where the model fails. A model trusted on its track record is trusted on the inputs that made the record; whether a new input is one of those is a separate question.
 - **Verification and validation** ask which data the model was checked against, and whether those data were used in building it. A model validated on held-out data from the training source is validated for that source only.
-- **Understanding** asks whether the people using a model can say what it will do in a new case without running it, and which factors make the difference to its output. A model that can only be run, never anticipated, gives predictions without understanding.
+- **Understanding** asks whether the people using a model can say what it will do in a new case without running it, and which factors make the difference to its output. A model that can only be run, never anticipated, does not pass de Regt's test.
 
 The examples are hypothetical.
 

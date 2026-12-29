@@ -70,13 +70,13 @@ Four ladders describe where a reported model sits. They measure different things
 | Completeness | Black box, gray box, glass box | Craver and Darden (2013) | Filling placeholders with known parts and activities |
 | Support | How-possibly, how-plausibly, how-actually | Craver and Darden (2013) | Evidence from conditions under which rival schemas diverge |
 
-Pearl's ladder is the one ML readers know, and he states the limit that the other three restate in their own terms:
+Pearl's ladder is the one ML readers know, and he states its limit:
 
 > Interventional expressions cannot be inferred from passive observations alone, regardless of how big the data.
 >
 > — [Pearl (2019), p. 56](https://ftp.cs.ucla.edu/pub/stat_ser/r481-reprint.pdf)
 
-A model fit to observational data, however large, is on the first rung of his ladder, and a phenomenal model is on the first rung of the other three.
+A model fit to observational data with no causal assumptions, however large, is on the first rung of his ladder.
 
 The examples are hypothetical.
 

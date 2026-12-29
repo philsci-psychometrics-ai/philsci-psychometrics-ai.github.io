@@ -31,13 +31,13 @@ The entry's example is a drug: people may die of side effects if it is wrongly j
 >
 > — [Reiss and Sprenger (2020), "Scientific Objectivity," SEP, §3.2](https://plato.stanford.edu/entries/scientific-objectivity/#AcceScieHypoValuNeut)
 
-Her case was a series of studies of dioxin in rats, where pathologists disagreed over which tissue samples were cancerous and the results had to be extrapolated from high doses to low ones. Douglas distinguishes two roles. Values may not stand in for evidence.
+Her case was a series of studies of dioxin in rats, where pathologists disagreed over which tissue samples were cancerous and the results had to be extrapolated from high doses to low ones. Douglas distinguishes two roles. In the direct role, a value is itself a reason to accept a claim, and at this stage of a study that is not allowed.
 
 > Values should, however, not be “reasons in themselves”, that is, evidence or defeaters for evidence
 >
 > — [Reiss and Sprenger (2020), "Scientific Objectivity," SEP, §3.3](https://plato.stanford.edu/entries/scientific-objectivity/#SciePoliValuFreeIdea)
 
-They may legitimately help in
+In the indirect role, which is legitimate, values are used in
 
 > helping to decide what should count as a sufficient reason for a choice
 >

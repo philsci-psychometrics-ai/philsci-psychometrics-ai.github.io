@@ -19,7 +19,7 @@ Remove a component and the output changes. The sentence that reports this usuall
 >
 > — Hall (2004), p. 225
 
-Production is what runs along a connected process from cause to effect; dependence is what a counterfactual test detects. Hall's argument is that the two come apart in both directions. Where two causes each suffice and one acts first, the first produces the effect, but the effect depends on neither, since the second would have brought it about anyway ([Actual Causation](/causation/actual-causation/) covers such cases, and a further test that holds the second cause fixed). Where a cause works by preventing something that would have prevented the effect, the effect depends on the cause, but the cause produces nothing. A knockout is a counterfactual test. It establishes dependence on the part under the state the knockout imposes. Whether the part produces the effect when the system runs undisturbed is the other relation, and the knockout does not reach it.
+Production is what runs along a connected process from cause to effect; dependence is what a counterfactual test detects. Hall's argument is that the two come apart in both directions. Where two causes each suffice and one acts first, the first produces the effect, but the effect depends on neither, since the second would have brought it about anyway ([Actual Causation](/causation/actual-causation/) covers such cases, and a further test that holds the second cause fixed). Where a cause works by preventing something that would have prevented the effect, the effect depends on the cause, but the cause does not produce it: a guard who stops a vandal from cutting a power line is a reason the lights stay on, and the power station is what lights them. A knockout is a counterfactual test. It establishes dependence on the part under the state the knockout imposes. Whether the part produces the effect when the system runs undisturbed is the other relation, and the knockout does not reach it.
 
 **Waters (2007): potential and actual difference makers.** The philosopher of biology C. Kenneth Waters asked why geneticists call one gene "the" cause of a trait when many genes are needed to produce it. His answer separates two things:
 
@@ -59,7 +59,7 @@ They argue that it is false, and that decodability is a poor guide to what the a
 
 ## Applications
 
-- **Dependence and production** ask what an intervention established. Ablating, knocking out or lesioning a component shows that the output depends on it under the state imposed. A claim that the system uses the component when it runs on its ordinary inputs is a claim about production, and needs evidence from those runs.
+- **Dependence and production** ask what an intervention established. Ablating, knocking out or lesioning a component shows that the output depends on it under the state imposed. A claim that the system uses the component when it runs on its ordinary inputs is a claim about what the component does in those runs, and needs evidence from them.
 - **Actual difference makers** ask which population the claim is about and whether the component varies in it. A component that would change the outcome if edited, and never varies in the data, is a potential difference maker and no part of the explanation of the variation that occurs.
 - **Decodability** asks who the reader is. A probe, a decoder or an explanation written from a component's activity shows that a variable is present there. Whether the system reads it is a separate question with a separate test.
 
@@ -87,7 +87,7 @@ A team trains a probe on a model's internal activity to tell honest answers from
 
 **Dependence and production.** Nothing has been removed or changed inside the model, so neither relation has been tested. If the team erased the direction the probe reads and the model lied as often as before, the deceptive answers would not depend on it. The intact model might still use it, since another part could have taken over after the erasure.
 
-**Actual difference makers.** In the test set, honest and deceptive conversations differ because of an instruction to lie. The probe may be reading the instruction. In deployment no one gives that instruction. Deceptive answers there have some other cause, which the test set did not include.
+**Actual difference makers.** In the test set, honest and deceptive conversations differ because of an instruction to lie. The probe may be reading the instruction. In deployment no one gives that instruction. Deceptive answers there have some other cause, which the test set did not include. They may also be rare. If one answer in a hundred is deceptive, a probe that is right 95% of the time raises about five false alarms for each deceptive answer it catches.
 
 **Decodability.** The probe shows that the two kinds of conversation can be told apart from the model's activity. Whether the model uses that information when it answers is a separate question.
 
@@ -129,7 +129,7 @@ The right report is that the prediction depends on M under ablation, and that dr
 | Ablation or knockout leaves the output unchanged | Not that the component is unused | "Removing C did not change Y; compensation was not excluded." |
 | Component's activity tracks a variable, read by a probe or decoder | The variable is present in the component | "V is decodable from C; whether the system reads V from C is untested." |
 | Changing the component changes the outcome, and some of the differences in the outcome across the population come from differences in the component | An actual difference maker in that population | "In population P, differences in C caused some of the differences in Y." |
-| Component's contribution measured on unperturbed runs | Production, for those runs | "On the inputs tested, C contributes to Y." |
+| Component's contribution measured on unperturbed runs | What the component contributed on those runs, which is evidence about production | "On the inputs tested, C contributes to Y." |
 
 ## Limitations
 

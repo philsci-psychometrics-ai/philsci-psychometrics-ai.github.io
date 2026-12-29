@@ -35,14 +35,14 @@ Activation experiments fail when the part is a by-product of the mechanism, or w
 >
 > — Woodward (2010), introduction
 
-A gene whose knockout affects a trait is a cause of the trait whether or not it is specific to it. Specificity says something further: whether the gene's many states map onto many states of the trait, as DNA sequence maps onto protein sequence, or whether it is one switch among many. A component that is necessary, sufficient and nonspecific is still a component. It is just not the component for this phenomenon in particular.
+A gene whose knockout affects a trait is a cause of the trait whether or not it is specific to it. Specificity says something further: whether the gene's many states map onto many states of the trait, as DNA sequence maps onto protein sequence, or whether it is one switch among many. A nonspecific cause is still a cause of the trait. Biologists also use "specific" in a second sense, for a cause with few effects, and a gene needed for many traits is nonspecific in that sense.
 
 Together the three ideas give four tests, each with a source and a known gap:
 
 | Test | Experiment | Source | What it leaves open |
 |---|---|---|---|
-| Necessity | Interfere with the part; the phenomenon changes | Craver and Darden (2013), interference experiments | Redundant parts and compensation hide a necessary part |
-| Sufficiency | Stimulate the part; the phenomenon appears or changes | Craver and Darden (2013), stimulation experiments | The stimulation may spread to other parts, or the system may compensate for the added load |
+| Necessity | Interfere with the part; the phenomenon is lost. A change short of loss shows that the part makes a difference | Craver and Darden (2013), interference experiments | Redundant parts and compensation hide a necessary part |
+| Sufficiency | Stimulate the part; the phenomenon appears | Craver and Darden (2013), stimulation experiments | The stimulation may spread to other parts, or the system may compensate for the added load |
 | Minimality | The model includes the parts that make a difference and no others | Craver and Kaplan (2020), "all and only the relevant parts" | Relevance is relative to the phenomenon chosen |
 | Specificity | Many states of the part map onto many states of the phenomenon | Woodward (2010) | A nonspecific cause is still a cause |
 
@@ -114,9 +114,9 @@ An agent runs a genome-wide knockout screen in a cell model of a disease and rep
 
 | Evidence pattern | What it establishes | Statement |
 |---|---|---|
-| Knockout or lesion changes the phenomenon | Necessity, in this preparation, absent compensation | "Removing G changed Y; redundancy was not tested." |
+| Knockout or lesion changes the phenomenon | The part makes a difference in this preparation; it is necessary if the phenomenon is lost | "Removing G changed Y; redundancy was not tested." |
 | Knockout or lesion leaves the phenomenon unchanged | Not that the part is irrelevant | "Removing G did not change Y; a role for G masked by compensation is not excluded." |
-| Stimulation produces or changes the phenomenon | Sufficiency, under the imposed state | "Driving G produced Y; whether the imposed state occurs naturally is not shown." |
+| Stimulation produces the phenomenon | Sufficiency, under the imposed state | "Driving G produced Y; whether the imposed state occurs naturally is not shown." |
 | Part changes when the phenomenon is produced | Consistent with membership; also with a by-product | "G changes with Y; whether G contributes to Y is not tested." |
 | Both directions shown, activities matched | Constitutive relevance, on the mutual manipulability account | "Intervening on G changes Y and producing Y changes G." |
 | Part affects many phenomena | A nonspecific cause | "G is necessary for Y and for Z and W; it is not specific to Y." |

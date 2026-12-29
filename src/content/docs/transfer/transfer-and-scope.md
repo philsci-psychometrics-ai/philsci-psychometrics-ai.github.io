@@ -7,13 +7,13 @@ This page asks one question: **when does a result found in one setting hold in a
 
 AI systems for science produce results in one setting that are meant to be used in another: a drug effect found in cell lines and applied to patients, a model validated in one hospital and deployed in a second, a benchmark score read as a capability in the world. This page covers three ideas from the philosophy of science and [causal inference](/fields/causal-inference/) about what stands between a result and the setting it is used in:
 
-1. **External validity: the result holds where it was tested.** A test establishes the effect in the population tested, and nothing beyond it (Campbell, 1957).
+1. **External validity: does the result hold beyond where it was tested?** A test establishes the effect in the population tested. Any claim beyond it needs a further argument (Campbell, 1957).
 2. **The extrapolator's circle: checking that a model resembles its target requires studying the target.** If the target could be investigated that way, there would be no reason to study the model (Steel, 2008).
 3. **Capacities and transportability: transfer is licensed by stable capacities or known differences.** A cause with a capacity continues to contribute to its effect when disturbing factors are present, which gives some reason to expect it to act in a new population (Cartwright, 1989). When the differences between two populations are encoded in a selection diagram, the diagram decides whether the effect in the target can be inferred from the study (Pearl and Bareinboim, 2014).
 
 ## From test population to target
 
-**External validity (Campbell, 1957): the result holds where it was tested.** The social scientist Donald Campbell introduced the term for the reach of an experimental result beyond the population and setting in which it was obtained. A randomized trial is the standard of evidence in medicine, and philosophers of medicine point out how little it establishes about anyone outside it.
+**Campbell (1957): external validity.** The social scientist Donald Campbell introduced the term for the reach of an experimental result beyond the population and setting in which it was obtained. A randomized trial is the standard of evidence in medicine, and philosophers of medicine point out how little it establishes about anyone outside it.
 
 > the RCT can only establish that the treatment is effective in the test population
 >

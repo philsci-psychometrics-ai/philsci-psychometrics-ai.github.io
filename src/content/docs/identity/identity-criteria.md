@@ -87,7 +87,7 @@ A benchmark counts a coding task as solved when the tests pass. A new version al
 
 **The four programs.** Passing the tests and being acceptable to an engineer are different ways for two runs to count as the same. Evidence gathered under the first applies to the second only with an argument that the two pick out the same runs.
 
-**Guerra and Goyal.** Two graders judge 1,000 runs and agree on 90% of them. The table shows 50 runs that both call solved, 50 that only the first does, 50 that only the second does, and 850 that neither does. Of the 150 runs that either grader calls solved, they agree on 50. The 90% comes mostly from the failures.
+**Guerra and Goyal.** On a harder benchmark, two graders judge 1,000 runs and agree on 90% of them. The table shows 50 runs that both call solved, 50 that only the first does, 50 that only the second does, and 850 that neither does. Of the 150 runs that either grader calls solved, they agree on 50. The 90% comes mostly from the failures.
 
 </details>
 

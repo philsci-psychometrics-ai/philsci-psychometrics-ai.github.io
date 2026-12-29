@@ -7,7 +7,7 @@ This page asks one question: **when does a model that predicts well also explain
 
 AI systems for science are judged by how well they predict. This page covers three ideas from the philosophy of science and statistics about what prediction does not show:
 
-1. **Explanatory asymmetry: explanation runs from cause to effect.** An accurate predictor can run backwards, from effect to cause, and explain nothing (Bromberger, 1966).
+1. **Explanatory asymmetry: explanation runs from cause to effect.** An accurate predictor can run backwards, from effect to cause, and explain nothing (Bromberger, 1966; Salmon, 1989).
 2. **The Rashomon effect: many models fit equally well.** Models with the same accuracy can tell different stories about which inputs matter (Breiman, 2001).
 3. **Predictive and explanatory power are separate.** Explanatory power and predictive accuracy are different qualities, and a model has some level of each. The two should be assessed and reported separately (Shmueli, 2010).
 

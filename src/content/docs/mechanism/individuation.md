@@ -15,7 +15,7 @@ Whether a part, once chosen, belongs to a mechanism is the question of [Parts of
 
 ## From wholes to parts
 
-**Simon (1962): near-decomposability.** The social scientist Herbert Simon asked why complex systems can be understood at all. His example is a building divided into rooms, with each room divided into cubicles. The walls between rooms insulate well, and the partitions between cubicles do not. If the cubicles start at different temperatures, those within one room soon even out, while the rooms take days to do the same. Over a few hours, each room can be studied almost as if the others were not there. Simon called a system like this nearly decomposable:
+**Simon (1962): near-decomposability.** The social scientist Herbert Simon asked why complex systems can be understood at all. His example is a building divided into rooms, with each room divided into cubicles. The walls between rooms insulate well, and the partitions between cubicles do not. If the cubicles start at different temperatures, those within one room soon even out, while the rooms take days to do the same. Over a few hours, each room can be studied almost as if the others were not there. Over days the rooms do affect each other, but only through their overall temperatures; which cubicle was the warm one no longer matters. Both facts make the room a good unit. Simon called a system like this nearly decomposable:
 
 > the interactions among the subsystems are weak, but not negligible
 >
@@ -27,7 +27,7 @@ The room is a better unit than the cubicle for this question because of where th
 >
 > — [Simon (1962), p. 477](https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf#page=12)
 
-**Kauffman (1971) to Craver, Tabery and Illari (2024): parts relative to a phenomenon.** The biologist Stuart Kauffman observed that one organism can be divided in different ways for different explanations, and the mechanists built on the point. The heart is a part of the mechanism that circulates blood. For the mechanism that keeps body temperature steady, the relevant part may be the blood vessels near the skin, which belong to the same system divided differently. The philosophers Carl Craver, James Tabery and Phyllis Illari call the division of a mechanism into parts
+**Kauffman (1971) to Craver, Tabery and Illari (2024): parts relative to a phenomenon.** The biologist Stuart Kauffman observed that one organism can be divided in different ways for different explanations, and the mechanists built on the point. The body's blood vessels can be divided by place, into those of the arm, the leg and the head. They can also be divided by job, into vessels that bring blood to the tissues, vessels that exchange with the tissues and vessels that carry blood back. A surgeon explaining a loss of blood needs the first division, and a physiologist explaining how muscles get oxygen needs the second. The philosophers Carl Craver, James Tabery and Phyllis Illari call the division of a mechanism into parts
 
 > an immensely complicated issue that blends perspectival and objective elements
 >
@@ -41,9 +41,9 @@ The perspective is the researcher's: which phenomenon to explain, and which divi
 >
 > — Marr (1982), quoted in [Rescorla (2024), "The Computational Theory of Mind," SEP, §6.2](https://plato.stanford.edu/entries/computational-mind/#FunEva)
 
-A cash register and a person with a pencil can both add. They share a description at the first level and differ at the other two. Each level has its own units: the result to be computed, the steps, the physical pieces. One step may be carried out by many pieces, and one piece may take part in several steps, so a list of physical pieces is not yet a list of steps.
+A cash register and a person with a pencil can both add. They share a description at the first level and differ at the other two. Each level has its own units: the result to be computed, the steps, the physical pieces. Marr was separating kinds of explanation and did not offer a method for choosing parts. The distinction still matters for the choice, because one step may be carried out by many pieces, and one piece may take part in several steps, so a list of physical pieces is not yet a list of steps.
 
-Together, the three ideas say what a choice of parts can be checked against: where the interactions are strong, what is being explained, and which level the claim is about.
+Together, the three ideas say what a choice of parts can be checked against: where the interactions are strong, what is being explained, and which level the claim is about. A choice can also be too easy to confirm. If the pieces may be grouped in any way, and matched to the steps in any way, some match can nearly always be found, so the grouping and the match have to be limited before the test.
 
 <details class="worked-example">
 <summary>Objections and replies</summary>
@@ -92,11 +92,11 @@ The examples are hypothetical.
 
 A language model picks the right verb for a subject that appears much earlier in the sentence. A researcher switches off each of its 144 attention heads, one at a time. No head changes accuracy by more than one percentage point, and the report says that no part of the model is responsible for the behavior.
 
-**Simon.** Heads are units that the model's designers chose. The researcher could switch off pairs of heads and see whether the effect of one depends on whether the other is present. If three heads depend strongly on each other and hardly at all on the rest, the group of three is a better candidate for a part than any one of them.
+**Simon.** Heads are units that the model's designers chose. The researcher could switch off pairs of heads and see whether the effect of one depends on whether the other is present. If three heads depend strongly on each other and hardly at all on the rest, the group of three is a better candidate for a part than any one of them. This is a wider sense of interaction than Simon's: two heads that do the same job depend on each other in this way even if nothing passes between them.
 
 **The mechanists.** The grouping is for this behavior. For copying a name from earlier in the text, the same heads may fall into different groups. A list of "the model's parts," with no behavior named, leaves out half of the claim.
 
-**Marr.** "Find the subject" and "match the verb to it" are steps, and belong to the algorithm. Heads belong to the implementation. The experiment shows that no single head is needed for the behavior. It does not show that the model lacks a step that finds the subject, since several heads could carry out one step between them.
+**Marr.** "Find the subject" and "match the verb to it" are steps, and belong to the algorithm. Heads are units of the architecture, which is closer to the implementation. The experiment shows that no single head is needed for the behavior. It does not show that the model lacks a step that finds the subject, since several heads could carry out one step between them.
 
 The report can say that no single head, switched off alone, changed accuracy by more than one point, and that groups were not tested.
 
@@ -111,7 +111,7 @@ Three agents write software together: one plans, one writes the code and one che
 
 **The mechanists.** The right division depends on the question. To explain wrong plans, the unit may be the exchange between planner and writer. To explain why bad code was accepted, it is the checker. To explain the cost, it may be each call to a model.
 
-**Marr.** "Planner," "writer" and "checker" name steps in how the work is divided. All three may run on the same underlying model. At that level there is one part, and a weakness of that model would appear in all three agents.
+**Marr.** "Planner," "writer" and "checker" name steps in how the work is divided. All three may run on the same underlying model. At that level there are three copies of one model, and a weakness of the model would appear in all three agents.
 
 Running the task with one agent replaced at a time, and with pairs replaced together, would show whether the failure belongs to an agent or to a pair.
 

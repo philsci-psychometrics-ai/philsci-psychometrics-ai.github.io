@@ -158,7 +158,7 @@ An agent searches millions of candidate molecules for ones that bind a protein t
 
 **Extremal Goodhart.** The search reaches molecules unlike any on which the score was checked against laboratory measurements, where its relation to real binding is unknown.
 
-**Adversarial and causal Goodhart.** If the score rewards a feature that is not binding, such as molecular size, a strong optimizer will find molecules that exploit it. No intent is needed; the search finds whatever the score allows.
+**Causal Goodhart.** If the score rewards a feature that is not binding, such as molecular size, a strong optimizer will find large molecules, and the score rises while binding does not. The search has no goals of its own, so the failure is not the adversarial kind.
 
 </details>
 
