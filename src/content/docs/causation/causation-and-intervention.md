@@ -76,6 +76,19 @@ A randomized experiment is an intervention, which is why its association can be 
 The examples are hypothetical.
 
 <details class="worked-example">
+<summary>Machine learning: which change caused the gain</summary>
+
+A team trains a new version of a model with three changes: more data, a longer training run and a filter that removes low-quality text. Accuracy rises by four points, and the report says that the filter caused the gain.
+
+**Regularity.** In the team's earlier projects, filtered data and better models have gone together. The filter was always introduced along with other changes, so the pattern fits those changes equally well.
+
+**Counterfactual dependence.** The claim is that the new version, with the extra data and the longer run but without the filter, would have been less accurate. No one trained that model, so the claim is about a case that was not observed.
+
+**Intervention.** The team can train that model. Two versions that differ only in the filter, each trained with several random seeds, show what the filter does. The result holds with the other two changes in place. Adding the filter to the old version could give a different answer, for instance if filtering helps only when there is enough data left afterward.
+
+</details>
+
+<details class="worked-example">
 <summary>AI safety: what makes a model flatter its users</summary>
 
 A team compares forty language models and finds that those trained on more human ratings agree more often with users who are wrong. The report says that training on human ratings causes flattery.

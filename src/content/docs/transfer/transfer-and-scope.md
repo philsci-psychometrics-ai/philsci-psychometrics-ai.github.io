@@ -98,6 +98,21 @@ Their method encodes what is known about how two populations differ in a selecti
 The examples are hypothetical.
 
 <details class="worked-example">
+<summary>Machine learning: a speech recognizer moved to phone calls</summary>
+
+A new training technique lowers a speech recognizer's error rate from 8% to 5% on recordings of people reading sentences aloud. A company wants to use the technique for its customer phone calls.
+
+**External validity.** The experiment establishes the gain for read sentences. Phone calls have noise, interruptions and unfinished sentences.
+
+**Steel.** Read sentences were used because the correct words are already known, while phone calls have to be written down by hand. Comparative process tracing would look at the stages where the two are likely to differ. If the technique works by helping with rare words, calls and readings may be alike in what matters. If it works by using very clean sound, they are not.
+
+**Cartwright.** A gain that appears across many accents, microphones and model sizes is some evidence of a stable capacity. A gain that appears with one microphone may depend on it.
+
+**Pearl and Bareinboim.** Suppose noise is the only difference that affects the gain. If the team knows how the gain changes with noise, and how noisy the calls are, it can calculate the gain on calls from the experiment on readings. If other differences matter and nothing is known about them, it has to test the technique on calls.
+
+</details>
+
+<details class="worked-example">
 <summary>AI safety: a training method tested on a small model</summary>
 
 A new training method lowers a small language model's rate of harmful answers from 10% to 1%. The team proposes to use it on a model a hundred times larger, and does not plan to test it there first.

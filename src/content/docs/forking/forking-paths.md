@@ -97,6 +97,21 @@ The authors relied on each other for results none of them could check alone. Whe
 The examples are hypothetical.
 
 <details class="worked-example">
+<summary>Machine learning: a new training method compared with an old one</summary>
+
+A researcher proposes a new way to train a model and compares it with the usual way. The new method reaches 84% accuracy and the old one 82%, and the paper says that the new method is better.
+
+**Rosenthal.** The researcher tried twenty settings of the new method and reported the best. The old method was run once, at its usual settings. The new method had twenty chances of a good result and the old one had one, and the paper does not mention the other nineteen.
+
+**Simmons, Nelson and Simonsohn.** Three runs of the new method failed partway through. The researcher left them out after seeing how much they would lower the average. Leaving out failed runs can be reasonable. Deciding it after seeing the effect, and not reporting that effect, is a hidden choice.
+
+**Gelman and Loken.** Suppose the researcher had tried only one setting. The dataset in the paper was chosen after a first dataset showed no difference between the methods. Had the first one shown a gain, the paper would have used it. The comparison depended on the results even though each method was run once.
+
+Giving both methods the same number of settings, and reporting every run, would let a reader judge the two-point difference.
+
+</details>
+
+<details class="worked-example">
 <summary>Mechanistic interpretability: choosing which components to report</summary>
 
 A researcher looks for the components a language model uses to tell which of two dates is earlier. There are three ways to switch a component off, two ways to score the change and five cutoffs for calling a component important. The report describes one combination, which gives a set of nine components.
