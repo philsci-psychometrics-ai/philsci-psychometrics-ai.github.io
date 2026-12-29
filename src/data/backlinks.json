@@ -1,336 +1,8 @@
 {
-  "/data/data-and-phenomena/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    }
-  ],
-  "/measurement/validity/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/cases/health-risk-score/",
-      "title": "A Health Risk Score"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/fields/psychometrics/",
-      "title": "Psychometrics"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/measurement/",
-      "title": "Measurement"
-    },
-    {
-      "slug": "/scope/scope-and-licensing/",
-      "title": "Scope and Licensing"
-    }
-  ],
-  "/optimization/optimization-and-its-targets/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/cases/health-risk-score/",
-      "title": "A Health Risk Score"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/testing/falsification-and-severe-testing/",
-      "title": "Falsification and Severe Testing"
-    }
-  ],
-  "/testing/falsification-and-severe-testing/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/measurement/",
-      "title": "Measurement"
-    },
-    {
-      "slug": "/stopping/stopping-and-evidence/",
-      "title": "Stopping and Evidence"
-    }
-  ],
-  "/forking/forking-paths/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    },
-    {
-      "slug": "/stopping/stopping-and-evidence/",
-      "title": "Stopping and Evidence"
-    },
-    {
-      "slug": "/testing/falsification-and-severe-testing/",
-      "title": "Falsification and Severe Testing"
-    }
-  ],
-  "/explanation/prediction-and-explanation/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    }
-  ],
-  "/mechanism/mechanism/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/fields/causal-inference/",
-      "title": "Causal Inference"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    },
-    {
-      "slug": "/simulation/simulation-and-understanding/",
-      "title": "Simulation and Understanding"
-    }
-  ],
-  "/transfer/transfer-and-scope/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/fields/causal-inference/",
-      "title": "Causal Inference"
-    },
-    {
-      "slug": "/fields/psychometrics/",
-      "title": "Psychometrics"
-    },
-    {
-      "slug": "/identity/identity-across-systems/",
-      "title": "Identity Across Systems"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    },
-    {
-      "slug": "/scope/scope-and-licensing/",
-      "title": "Scope and Licensing"
-    }
-  ],
-  "/values/values-and-evidence/": [
-    {
-      "slug": "/cases/alphafold/",
-      "title": "AlphaFold at CASP14"
-    },
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/health-risk-score/",
-      "title": "A Health Risk Score"
-    },
-    {
-      "slug": "/checklist/",
-      "title": "Checklist"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    }
-  ],
-  "/stopping/stopping-and-evidence/": [
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    }
-  ],
   "/causation/causation-and-intervention/": [
     {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
+      "slug": "/causation/actual-causation/",
+      "title": "Actual Causation"
     },
     {
       "slug": "/fields/causal-inference/",
@@ -338,127 +10,25 @@
     },
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     },
     {
       "slug": "/measurement/validity/",
       "title": "Validity"
-    }
-  ],
-  "/scope/scope-and-licensing/": [
-    {
-      "slug": "/cases/amyloid-surrogate/",
-      "title": "Amyloid as a Surrogate Endpoint"
-    },
-    {
-      "slug": "/cases/covid-imaging/",
-      "title": "COVID-19 Imaging Models"
-    },
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/cases/health-risk-score/",
-      "title": "A Health Risk Score"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    }
-  ],
-  "/mechanism/models-of-mechanisms/": [
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/causation/causation-and-intervention/",
-      "title": "Causation and Intervention"
-    },
-    {
-      "slug": "/fields/causal-inference/",
-      "title": "Causal Inference"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/mechanism/mechanism/",
-      "title": "Mechanism"
-    }
-  ],
-  "/identity/identity-criteria/": [
-    {
-      "slug": "/cases/candidate-genes-depression/",
-      "title": "Candidate Genes for Depression"
-    },
-    {
-      "slug": "/identity/identity-across-systems/",
-      "title": "Identity Across Systems"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    }
-  ],
-  "/measurement/measurement/": [
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/cases/health-risk-score/",
-      "title": "A Health Risk Score"
-    },
-    {
-      "slug": "/fields/psychometrics/",
-      "title": "Psychometrics"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    }
-  ],
-  "/identity/identity-across-systems/": [
-    {
-      "slug": "/cases/google-flu-trends/",
-      "title": "Google Flu Trends"
-    },
-    {
-      "slug": "/identity/identity-criteria/",
-      "title": "Identity Criteria"
-    },
-    {
-      "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
-    },
-    {
-      "slug": "/transfer/transfer-and-scope/",
-      "title": "Transfer and Scope"
     }
   ],
   "/mechanism/intervention-and-use/": [
     {
+      "slug": "/causation/actual-causation/",
+      "title": "Actual Causation"
+    },
+    {
       "slug": "/causation/causation-and-intervention/",
       "title": "Causation and Intervention"
     },
     {
-      "slug": "/fields/causal-inference/",
-      "title": "Causal Inference"
-    },
-    {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     },
     {
       "slug": "/mechanism/mechanism/",
@@ -476,7 +46,7 @@
     },
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     },
     {
       "slug": "/mechanism/models-of-mechanisms/",
@@ -487,6 +57,68 @@
       "title": "Transfer and Scope"
     }
   ],
+  "/mechanism/models-of-mechanisms/": [
+    {
+      "slug": "/causation/causation-and-intervention/",
+      "title": "Causation and Intervention"
+    },
+    {
+      "slug": "/fields/causal-inference/",
+      "title": "Causal Inference"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/mechanism/",
+      "title": "Mechanism"
+    }
+  ],
+  "/transfer/transfer-and-scope/": [
+    {
+      "slug": "/fields/causal-inference/",
+      "title": "Causal Inference"
+    },
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/identity/identity-across-systems/",
+      "title": "Identity Across Systems"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    },
+    {
+      "slug": "/scope/scope-and-licensing/",
+      "title": "Scope and Licensing"
+    }
+  ],
+  "/mechanism/mechanism/": [
+    {
+      "slug": "/fields/causal-inference/",
+      "title": "Causal Inference"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    },
+    {
+      "slug": "/simulation/simulation-and-understanding/",
+      "title": "Simulation and Understanding"
+    }
+  ],
   "/mechanism/parts-of-a-mechanism/": [
     {
       "slug": "/fields/causal-inference/",
@@ -494,23 +126,173 @@
     },
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     },
     {
       "slug": "/mechanism/mechanism/",
       "title": "Mechanism"
     }
   ],
+  "/causation/actual-causation/": [
+    {
+      "slug": "/fields/causal-inference/",
+      "title": "Causal Inference"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/intervention-and-use/",
+      "title": "Intervention and Use"
+    }
+  ],
+  "/measurement/measurement/": [
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    }
+  ],
+  "/measurement/validity/": [
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/scope/scope-and-licensing/",
+      "title": "Scope and Licensing"
+    }
+  ],
+  "/identity/identity-criteria/": [
+    {
+      "slug": "/identity/identity-across-systems/",
+      "title": "Identity Across Systems"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    }
+  ],
+  "/identity/identity-across-systems/": [
+    {
+      "slug": "/identity/identity-criteria/",
+      "title": "Identity Criteria"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/transfer/transfer-and-scope/",
+      "title": "Transfer and Scope"
+    }
+  ],
+  "/optimization/optimization-and-its-targets/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/testing/falsification-and-severe-testing/",
+      "title": "Falsification and Severe Testing"
+    }
+  ],
+  "/testing/falsification-and-severe-testing/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/stopping/stopping-and-evidence/",
+      "title": "Stopping and Evidence"
+    }
+  ],
+  "/forking/forking-paths/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    },
+    {
+      "slug": "/stopping/stopping-and-evidence/",
+      "title": "Stopping and Evidence"
+    },
+    {
+      "slug": "/testing/falsification-and-severe-testing/",
+      "title": "Falsification and Severe Testing"
+    }
+  ],
+  "/stopping/stopping-and-evidence/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    }
+  ],
+  "/scope/scope-and-licensing/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    }
+  ],
+  "/explanation/prediction-and-explanation/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    }
+  ],
+  "/data/data-and-phenomena/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    }
+  ],
   "/simulation/simulation-and-understanding/": [
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
+    }
+  ],
+  "/values/values-and-evidence/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
     }
   ],
   "/fields/psychometrics/": [
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     },
     {
       "slug": "/measurement/measurement/",
@@ -528,7 +310,7 @@
   "/mailto:elliot@elliottower.ai/": [
     {
       "slug": "/index/",
-      "title": "AI for Science × Philosophy of Science"
+      "title": "Philosophy of Science for Machine Learning Research"
     }
   ]
 }

@@ -72,7 +72,7 @@ Together the three ideas give four tests, each with a source and a known gap:
 - **The three experiments** ask which one the evidence came from and what that experiment cannot show. A screen is interference; an overexpression study is stimulation; an expression time course is activation. Each has its named failure, and a report that rests on one experiment inherits it.
 - **Distinctions among causes** ask whether the report's criteria are tests of causation or descriptions of a cause. A component that is necessary and nonspecific is a cause of the phenomenon and of much else.
 
-An evidence framework for mechanistic claims about neural networks, [Mechanistic Validity](https://mechanistic-validity.github.io/), grades component claims against necessity, sufficiency, minimality and specificity among its criteria; the four tests above are its philosophical sources.
+An evidence framework for mechanistic claims about neural networks, [Mechanistic Validity](https://mechanistic-validity.github.io/mechanistic-validity/), grades component claims against necessity, sufficiency, minimality and specificity among its criteria; the four tests above are its philosophical sources.
 
 <details class="worked-example">
 <summary>Illustrative example: an agent reporting a gene as part of a disease mechanism</summary>

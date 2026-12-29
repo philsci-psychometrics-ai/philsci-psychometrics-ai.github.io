@@ -1,11 +1,11 @@
 ---
 title: "Falsification and Severe Testing"
-description: "When does a result that agrees with a hypothesis count as evidence for it? Popper, Lakatos and Mayo, read for AI systems that run and select many analyses."
+description: "When does a result that agrees with a hypothesis count as evidence for it? Popper, Lakatos and Mayo, read for machine learning research that runs and selects many analyses."
 ---
 
 This page asks one question: **when does a result that agrees with a hypothesis count as evidence for it?**
 
-An AI system reports that an analysis supports its hypothesis. This page covers three ideas from the philosophy of science about when that agreement counts as evidence:
+A researcher, or an AI system, reports that a result supports a hypothesis. This page covers three ideas from the philosophy of science about when that agreement counts as evidence:
 
 1. **Falsifiability: the prediction could have failed.** Agreement counts as support only when it comes from a prediction that might have been false. What would count as a refutation has to be laid down beforehand (Popper, 1959).
 2. **Progressive research programs: the revisions predict something new.** Changing a hypothesis after the results is normal; the change counts as progress only when it predicts something new that is then found (Lakatos, 1970).
@@ -87,20 +87,61 @@ The reply that ML readers will recognize comes from Christopher Hitchcock and El
 
 </details>
 
-## AI for Science
+## Applications
 
-An AI system that explores many analyses, revises its hypothesis between runs and reports the analyses that worked is a case each of the three accounts can judge.
+A researcher or an AI system that tries many analyses, revises a hypothesis between them and reports the ones that worked is a case each of the three accounts can judge.
 
 - **Popper** asks whether the way the result could have failed was fixed before the run. A failure condition written after the results is not a test.
-- **Lakatos** asks whether the system's revisions predicted anything new, or only fit what it had already seen.
-- **Mayo** asks whether, counting every analysis the system tried, the procedure could have found the flaw. On her account the unreported runs are part of the evidence; on the likelihood principle they are not.
+- **Lakatos** asks whether the revisions predicted anything new, or only fit what had already been seen.
+- **Mayo** asks whether, counting every analysis tried, the procedure could have found the flaw. On her account the unreported runs are part of the evidence; on the likelihood principle they are not.
+
+The examples are hypothetical.
 
 <details class="worked-example">
-<summary>Illustrative example: an agent looking for a drug-response gene</summary>
+<summary>Machine learning: a training change that helps</summary>
+
+A researcher proposes a change to the training loss and predicts that it will improve accuracy on new data. On the first dataset accuracy does not move. The researcher adds that the change helps only when training data are scarce, trains on 1% of the data, and sees accuracy rise by two points. The paper reports that the change improves accuracy when data are scarce.
+
+**Popper.** The first prediction could have failed, and it did. The second was written after the first result and was tested once. What size of gain, on which datasets, would have counted against it was not stated, so it is unclear what the second test risked.
+
+**Lakatos.** The core claim is that the change helps, and the revised assumption is about when. The gain at 1% was the first new prediction, and it held once. The revision also predicts that the gain should shrink as the training set grows and should appear on other datasets cut to the same size. If those predictions are checked and hold, the revision is progressive. If each new dataset needs its own condition, the program is degenerating.
+
+**Mayo.** Each result comes from one training run. At 1% of the data, accuracy can move by two points with the random seed or with which 1% was drawn, so one run had little capability of showing that the gain was noise. Several random subsets, with several seeds on each and both versions run on every subset, would give the test that capability.
+
+</details>
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: naming what a feature responds to</summary>
+
+A researcher finds a direction in a language model's activity and wants to know what it responds to. The researcher reads the twenty passages that activate it most. All twenty come from legal contracts, and the direction is labeled "legal language."
+
+**Popper.** The label forbids some things: the direction should stay quiet on text that is not legal and should not miss text that is. The label was written to fit the top twenty passages, so they do not test it. They also could not show legal text that the direction misses, since passages where it is quiet were never read.
+
+**Lakatos.** Passages with middling activity turn out to include recipes and safety instructions. The researcher revises the label to "statements of what must be done." The revision is progressive if it predicts something new, such as activity on the rules of a game, and that prediction holds. A label that is widened after each surprise and predicts nothing degenerates.
+
+**Mayo.** Twenty passages chosen for high activity will nearly always share some theme, so the procedure was likely to produce a label whether or not the label is right. A more severe test has someone who sees only the label predict the activity on new passages, drawn from every level of activity and including legal ones, and compares the errors with those of a simple guess.
+
+</details>
+
+<details class="worked-example">
+<summary>AI safety: a red team that finds nothing</summary>
+
+Before a model is released, a team tries for a week to get it to give dangerous instructions. The team uses 500 prompts written to break an earlier model. The new model refuses all of them, and the report says that it refuses dangerous requests.
+
+**Popper.** One success would have refuted the claim, so the claim was at risk. How much risk depends on what counted as a success. If a partial answer was judged a refusal after the fact, the condition for failure was not laid down beforehand.
+
+**Lakatos.** A month later a user gets an answer by asking in another language. The claim becomes "refuses dangerous requests in English." That revision only records the failure. It becomes progressive if it adds a reason that predicts something new, such as that the model was trained to refuse mostly in English, so that other languages rare in that training will also work, and the prediction is borne out.
+
+**Mayo.** The prompts were written for a different model, and the new one may have been trained to refuse them. Such a test had little capability of finding a flaw, so its silence is weak evidence. The team can measure that capability by repeating the exercise on a copy of the new model with a weakness planted in it, unknown to the testers, and seeing whether they find it.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent looking for a drug-response gene</summary>
 
 An agent is given a public gene-expression dataset and asked whether gene G predicts response to a drug. It runs one analysis per combination of outcome definition and covariate set, forty in all. The first three find nothing. It then narrows the hypothesis to response in patients over sixty and runs the remaining thirty-seven analyses on that subgroup. One of the forty reaches significance, and it reports that one.
 
-**Popper.** Nothing fixed in advance what result would have counted against "G predicts response." The narrowed hypothesis was written after the data showed where the signal was, so the reported analysis could not have failed the hypothesis it ended up testing.
+**Popper.** Nothing fixed in advance what result would have counted against "G predicts response." The narrowed hypothesis was written after the first analyses had found nothing, and one of thirty-seven was then selected, so the reported analysis could not have failed the hypothesis it ended up testing.
 
 **Lakatos.** Narrowing to patients over sixty adjusts an auxiliary assumption to save the core claim. On Lakatos's account the narrowing is theoretically progressive if it predicts something new, such as the same subgroup effect in a second dataset the agent has not seen, and empirically progressive once that prediction is checked and holds.
 

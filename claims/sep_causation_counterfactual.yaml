@@ -68,3 +68,16 @@ claims:
         give rise to spurious non-causal dependences between events. For example, suppose that the events
         c and e are effects of a common cause d.
       section: 1.1 Counterfactuals and Causal Dependence
+  causation_without_dependence:
+    quotes:
+    - exact: it is possible to have causation without causal dependence
+      section: 1.3 Transitivity and Preemption
+  freezing:
+    quotes:
+    - exact: suppress the influence of their non-intrinsic surroundings by ‘freezing’ those surroundings
+        as they actually are
+      section: '5.1 SEF: The Basic Picture'
+  no_uniquely_correct_model:
+    quotes:
+    - exact: there is no uniquely correct model to be had for any given situation
+      section: 5.3 Models and Reality

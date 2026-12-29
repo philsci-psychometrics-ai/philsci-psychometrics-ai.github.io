@@ -27,27 +27,28 @@ const CHAPTERS = [
               items: [
                 { label: '7. Prediction and Explanation', link: '/explanation/prediction-and-explanation/' },
                 { label: '8. Causation and Intervention', link: '/causation/causation-and-intervention/' },
-                { label: '9. Data and Phenomena', link: '/data/data-and-phenomena/' },
-                { label: '10. Simulation and Understanding', link: '/simulation/simulation-and-understanding/' },
-                { label: '11. Values and Evidence', link: '/values/values-and-evidence/' },
+                { label: '9. Actual Causation', link: '/causation/actual-causation/' },
+                { label: '10. Data and Phenomena', link: '/data/data-and-phenomena/' },
+                { label: '11. Simulation and Understanding', link: '/simulation/simulation-and-understanding/' },
+                { label: '12. Values and Evidence', link: '/values/values-and-evidence/' },
               ],
             },
             {
               label: 'Part 3: Mechanism',
               items: [
-                { label: '12. Mechanism', link: '/mechanism/mechanism/' },
-                { label: '13. Models of Mechanisms', link: '/mechanism/models-of-mechanisms/' },
-                { label: '14. Parts of a Mechanism', link: '/mechanism/parts-of-a-mechanism/' },
-                { label: '15. Intervention and Use', link: '/mechanism/intervention-and-use/' },
+                { label: '13. Mechanism', link: '/mechanism/mechanism/' },
+                { label: '14. Models of Mechanisms', link: '/mechanism/models-of-mechanisms/' },
+                { label: '15. Parts of a Mechanism', link: '/mechanism/parts-of-a-mechanism/' },
+                { label: '16. Intervention and Use', link: '/mechanism/intervention-and-use/' },
               ],
             },
             {
               label: 'Part 4: Transfer',
               items: [
-                { label: '16. Identity Criteria', link: '/identity/identity-criteria/' },
-                { label: '17. Identity Across Systems', link: '/identity/identity-across-systems/' },
-                { label: '18. Transfer and Scope', link: '/transfer/transfer-and-scope/' },
-                { label: '19. Scope and Licensing', link: '/scope/scope-and-licensing/' },
+                { label: '17. Identity Criteria', link: '/identity/identity-criteria/' },
+                { label: '18. Identity Across Systems', link: '/identity/identity-across-systems/' },
+                { label: '19. Transfer and Scope', link: '/transfer/transfer-and-scope/' },
+                { label: '20. Scope and Licensing', link: '/scope/scope-and-licensing/' },
               ],
             },
           ],
@@ -70,33 +71,34 @@ const FLAT = [
           items: [
             { label: '7. Prediction and Explanation', link: '/explanation/prediction-and-explanation/' },
             { label: '8. Causation and Intervention', link: '/causation/causation-and-intervention/' },
-            { label: '9. Data and Phenomena', link: '/data/data-and-phenomena/' },
-            { label: '10. Simulation and Understanding', link: '/simulation/simulation-and-understanding/' },
-            { label: '11. Values and Evidence', link: '/values/values-and-evidence/' },
+            { label: '9. Actual Causation', link: '/causation/actual-causation/' },
+            { label: '10. Data and Phenomena', link: '/data/data-and-phenomena/' },
+            { label: '11. Simulation and Understanding', link: '/simulation/simulation-and-understanding/' },
+            { label: '12. Values and Evidence', link: '/values/values-and-evidence/' },
           ],
         },
         {
           label: 'Part 3: Mechanism',
           items: [
-            { label: '12. Mechanism', link: '/mechanism/mechanism/' },
-            { label: '13. Models of Mechanisms', link: '/mechanism/models-of-mechanisms/' },
-            { label: '14. Parts of a Mechanism', link: '/mechanism/parts-of-a-mechanism/' },
-            { label: '15. Intervention and Use', link: '/mechanism/intervention-and-use/' },
+            { label: '13. Mechanism', link: '/mechanism/mechanism/' },
+            { label: '14. Models of Mechanisms', link: '/mechanism/models-of-mechanisms/' },
+            { label: '15. Parts of a Mechanism', link: '/mechanism/parts-of-a-mechanism/' },
+            { label: '16. Intervention and Use', link: '/mechanism/intervention-and-use/' },
           ],
         },
         {
           label: 'Part 4: Transfer',
           items: [
-            { label: '16. Identity Criteria', link: '/identity/identity-criteria/' },
-            { label: '17. Identity Across Systems', link: '/identity/identity-across-systems/' },
-            { label: '18. Transfer and Scope', link: '/transfer/transfer-and-scope/' },
-            { label: '19. Scope and Licensing', link: '/scope/scope-and-licensing/' },
+            { label: '17. Identity Criteria', link: '/identity/identity-criteria/' },
+            { label: '18. Identity Across Systems', link: '/identity/identity-across-systems/' },
+            { label: '19. Transfer and Scope', link: '/transfer/transfer-and-scope/' },
+            { label: '20. Scope and Licensing', link: '/scope/scope-and-licensing/' },
           ],
         },
 ];
 
 export default defineConfig({
-  site: 'https://ai4science-philsci.github.io',
+  site: 'https://philsci-ml.github.io',
   base: B,
   markdown: {
     remarkPlugins: [remarkMath, remarkSourceQuotes],
@@ -112,9 +114,9 @@ export default defineConfig({
     },
     starlight({
       plugins: [starlightImageZoom()],
-      title: 'AI for Science × Philosophy of Science',
+      title: 'Philosophy of Science for Machine Learning Research',
       lastUpdated: false,
-      description: 'AI for science through the lens of philosophy of science.',
+      description: 'An open textbook on philosophy of science for machine learning research.',
       customCss: ['./src/styles/custom.css'],
       components: {
         Pagination: './src/components/PageFooter.astro',

@@ -89,3 +89,8 @@ claims:
       section: 3.1 Introduction to SEMs
     - exact: graphically, we can think of the intervention as “breaking the arrows” pointing into Flame.
       section: 3.1 Introduction to SEMs
+  no_analysis_captures_all:
+    quotes:
+    - exact: none of the analyses of actual causation developed so far perfectly captures our pre-theoretic
+        intuitions in every case
+      section: 3.3 Actual Causation

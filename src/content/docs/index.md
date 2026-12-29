@@ -1,25 +1,27 @@
 ---
-title: AI for Science × Philosophy of Science
-description: AI for science through the lens of philosophy of science.
+title: Philosophy of Science for Machine Learning Research
+description: An open textbook on philosophy of science for machine learning research.
 head:
   - tag: title
-    content: AI for Science × Philosophy of Science
+    content: Philosophy of Science for Machine Learning Research
 ---
+
+Machine learning research is an empirical science: it runs experiments and draws conclusions from them. This textbook applies the philosophy of science to that work.
 
 ### How do we learn about the world from data and experiments?
 
 Between data and a scientific conclusion sit four questions, each worked out by different fields:
 
-- **Evidence** *(statistics, psychometrics)*: could the test have failed, and does the score measure what it is named for?
+- **Evidence** *(philosophy of science, statistics, psychometrics)*: could the test have failed, and does the score measure what it is named for?
 - **Explanation** *(philosophy of science)*: why does the outcome occur, beyond predicting it?
 - **Mechanism** *(philosophy of science, causal inference)*: what parts and activities produce it?
 - **Transfer** *(causal inference)*: when does a finding in one system or setting hold in another?
 
-No single textbook covers all four questions; answering them requires methods spread across many fields. Current research in machine learning and AI for science often spans all four questions. Testing applies to every experiment. AI evaluations commonly address **evidence**: measurement and validity, whereas mechanistic interpretability commonly addresses **mechanism** and **explanation**. **Transfer** is less often tested.
+No single textbook covers all four questions; answering them requires methods spread across many fields. Current research in machine learning often spans all four questions. Testing applies to every experiment. AI evaluations commonly address **evidence**: measurement and validity, whereas mechanistic interpretability commonly addresses **mechanism** and **explanation**. **Transfer** is less often tested.
 
 AI systems are now used throughout the scientific research process, from proposing hypotheses to interpreting results. This makes research methodology increasingly important.
 
-This site's chapters quote the Stanford Encyclopedia of Philosophy extensively, applying its concepts toward machine learning and AI for science research. Together, the chapters unify the fields above into a common vocabulary for empirical research methodology.
+This site's chapters quote the Stanford Encyclopedia of Philosophy extensively, applying its concepts to machine learning research. Each chapter works through its ideas with examples from the fields they fit: science, machine learning, agent evaluation, LLM evaluation, mechanistic interpretability and AI safety. Together, the chapters unify the fields above into a common vocabulary for empirical research methodology.
 
 **Reading paths**
 
@@ -28,6 +30,7 @@ The chapters below can be read in any order. For a particular topic, start here:
 - **Benchmarks and leaderboards:** [Measurement](/measurement/measurement/) → [Validity](/measurement/validity/) → [Optimization and Its Targets](/optimization/optimization-and-its-targets/)
 - **Experiments run and reported by an agent:** [Falsification and Severe Testing](/testing/falsification-and-severe-testing/) → [Forking Paths](/forking/forking-paths/) → [Stopping and Evidence](/stopping/stopping-and-evidence/)
 - **How a model works:** [Mechanism](/mechanism/mechanism/) → [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) → [Intervention and Use](/mechanism/intervention-and-use/)
+- **Why a system did what it did in one case:** [Causation and Intervention](/causation/causation-and-intervention/) → [Actual Causation](/causation/actual-causation/) → [Intervention and Use](/mechanism/intervention-and-use/)
 - **A result carried to a new model or dataset:** [Identity Across Systems](/identity/identity-across-systems/) → [Transfer and Scope](/transfer/transfer-and-scope/) → [Scope and Licensing](/scope/scope-and-licensing/)
 
 **Part 1: Evidence**
@@ -47,27 +50,28 @@ The chapters below can be read in any order. For a particular topic, start here:
 |---|---|---|
 | 7 | [Prediction and Explanation](/explanation/prediction-and-explanation/) | When does a model that predicts well also explain what it predicts? |
 | 8 | [Causation and Intervention](/causation/causation-and-intervention/) | When does a difference in the data show that one thing causes another? |
-| 9 | [Data and Phenomena](/data/data-and-phenomena/) | When does a fit to the data tell you something about the world? |
-| 10 | [Simulation and Understanding](/simulation/simulation-and-understanding/) | Can a model nobody can follow still give understanding? |
-| 11 | [Values and Evidence](/values/values-and-evidence/) | Who decides when the evidence is enough? |
+| 9 | [Actual Causation](/causation/actual-causation/) | Which of several possible causes brought about this outcome? |
+| 10 | [Data and Phenomena](/data/data-and-phenomena/) | When does a fit to the data tell you something about the world? |
+| 11 | [Simulation and Understanding](/simulation/simulation-and-understanding/) | Can a model nobody can follow still give understanding? |
+| 12 | [Values and Evidence](/values/values-and-evidence/) | Who decides when the evidence is enough? |
 
 **Part 3: Mechanism**
 
 | # | Page | The question it asks |
 |---|---|---|
-| 12 | [Mechanism](/mechanism/mechanism/) | When does a model say how something works, rather than only that it happens? |
-| 13 | [Models of Mechanisms](/mechanism/models-of-mechanisms/) | When does a model of a mechanism describe how it actually works? |
-| 14 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
-| 15 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
+| 13 | [Mechanism](/mechanism/mechanism/) | When does a model say how something works, rather than only that it happens? |
+| 14 | [Models of Mechanisms](/mechanism/models-of-mechanisms/) | When does a model of a mechanism describe how it actually works? |
+| 15 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
+| 16 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
 
 **Part 4: Transfer**
 
 | # | Page | The question it asks |
 |---|---|---|
-| 16 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
-| 17 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
-| 18 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
-| 19 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
+| 17 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
+| 18 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
+| 19 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
+| 20 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
 
 **Foundations**
 

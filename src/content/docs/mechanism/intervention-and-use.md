@@ -1,6 +1,6 @@
 ---
 title: "Intervention and Use"
-description: "Does a knockout show that the system uses the part? Hall on dependence and production, Waters on actual difference makers, and Ritchie, Kaplan and Klein on decoding, read for AI systems that report what a component does."
+description: "Does a knockout show that the system uses the part? Hall on dependence and production, Waters on actual difference makers, and Ritchie, Kaplan and Klein on decoding, read for machine learning research that reports what a component does."
 ---
 
 This page asks one question: **does a knockout show that the system uses the part?**
@@ -19,7 +19,7 @@ Remove a component and the output changes. The sentence that reports this usuall
 >
 > — Hall (2004), p. 225
 
-Production is what runs along a connected process from cause to effect; dependence is what a counterfactual test detects. Hall's argument is that the two come apart in both directions. Where two causes each suffice and one acts first, the first produces the effect, but the effect depends on neither, since the second would have brought it about anyway. Where a cause works by preventing something that would have prevented the effect, the effect depends on the cause, but the cause produces nothing. A knockout is a counterfactual test. It establishes dependence on the part under the state the knockout imposes. Whether the part produces the effect when the system runs undisturbed is the other relation, and the knockout does not reach it.
+Production is what runs along a connected process from cause to effect; dependence is what a counterfactual test detects. Hall's argument is that the two come apart in both directions. Where two causes each suffice and one acts first, the first produces the effect, but the effect depends on neither, since the second would have brought it about anyway ([Actual Causation](/causation/actual-causation/) covers such cases, and a further test that holds the second cause fixed). Where a cause works by preventing something that would have prevented the effect, the effect depends on the cause, but the cause produces nothing. A knockout is a counterfactual test. It establishes dependence on the part under the state the knockout imposes. Whether the part produces the effect when the system runs undisturbed is the other relation, and the knockout does not reach it.
 
 **Waters (2007): potential and actual difference makers.** The philosopher of biology C. Kenneth Waters asked why geneticists call one gene "the" cause of a trait when many genes are needed to produce it. His answer separates two things:
 
@@ -57,14 +57,46 @@ They argue that it is false, and that decodability is a poor guide to what the a
 
 </details>
 
-## AI for Science
+## Applications
 
 - **Dependence and production** ask what an intervention established. Ablating, knocking out or lesioning a component shows that the output depends on it under the state imposed. A claim that the system uses the component when it runs on its ordinary inputs is a claim about production, and needs evidence from those runs.
 - **Actual difference makers** ask which population the claim is about and whether the component varies in it. A component that would change the outcome if edited, and never varies in the data, is a potential difference maker and no part of the explanation of the variation that occurs.
 - **Decodability** asks who the reader is. A probe, a decoder or an explanation written from a component's activity shows that a variable is present there. Whether the system reads it is a separate question with a separate test.
 
+The examples are hypothetical.
+
 <details class="worked-example">
-<summary>Illustrative example: an agent reporting what a component does</summary>
+<summary>Mechanistic interpretability: a component that seems to look up capitals</summary>
+
+A researcher studies how a language model completes sentences such as "The capital of France is". The researcher replaces the activity of one component, H, with its average over unrelated text. The probability of the right capital falls from 90% to 30% across 150 countries. A probe trained on H's activity recovers the country almost perfectly. The report says that H is where the model looks up capitals.
+
+**Dependence and production.** The answer depends on H when H is set to its average. H may supply the capital. It may also keep another component from overwriting a capital supplied elsewhere, in which case the answer depends on H and H does not produce it. The result also depends on the replacement: setting H to zero, to its average or to its value on another sentence are three different tests.
+
+**Actual difference makers.** The sentences differ in their country, and the answers differ with them. To ask whether H accounts for those differences, give H the activity it had on the sentence about Japan while the model reads the sentence about France. If the answer moves from Paris to Tokyo, differences in H bring about differences in the answer among these sentences. If the answer only becomes less certain, the test has not shown that H makes the answers differ, since other components may also carry the country. Interpretability researchers call the swap activation patching.
+
+**Decodability.** The country is written in the sentence, so a probe can recover it from many components. The probe shows that the country is present in H. It does not show that later components read it there.
+
+A move from Paris to Tokyo also leaves open what H does. H may look up the capital, or it may pass the country along to a component that does. The report can say that the answer depends on H under this replacement and that the country is decodable from H. Where the capital is looked up was not tested.
+
+</details>
+
+<details class="worked-example">
+<summary>AI safety: a probe that detects deception</summary>
+
+A team trains a probe on a model's internal activity to tell honest answers from deceptive ones. It is right 95% of the time on a test set in which the model was instructed to lie in half of the conversations. The team proposes to run the probe on the deployed model and to report when the model is being deceptive.
+
+**Dependence and production.** Nothing has been removed or changed inside the model, so neither relation has been tested. If the team erased the direction the probe reads and the model lied as often as before, the deceptive answers would not depend on it. The intact model might still use it, since another part could have taken over after the erasure.
+
+**Actual difference makers.** In the test set, honest and deceptive conversations differ because of an instruction to lie. The probe may be reading the instruction. In deployment no one gives that instruction. Deceptive answers there have some other cause, which the test set did not include.
+
+**Decodability.** The probe shows that the two kinds of conversation can be told apart from the model's activity. Whether the model uses that information when it answers is a separate question.
+
+The report can say that the probe separates instructed lies from honest answers. Detection of deception in deployment was not tested.
+
+</details>
+
+<details class="worked-example">
+<summary>Science: an agent reporting what a component does</summary>
 
 An agent is given a trained model of a cell's response to perturbations and asked how it works. It ablates each internal module in turn, finds that removing module M changes the predicted response to a class of drugs, and trains a probe that recovers drug class from M's activity. It reports that the model uses M to represent drug class.
 
@@ -85,6 +117,8 @@ The right report is that the prediction depends on M under ablation, and that dr
 | Decision neuroscience | [Katz et al. (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4966283/): strong decision signals in LIP, no effect of inactivating it; weak signals in MT, strong effect | Correlation without dependence; a decodable signal the decision does not run through |
 | Molecular genetics | [El-Brolosy et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707827/): mutant mRNA decay triggers compensating expression; mutants without a phenotype | Weak dependence under one perturbation for a gene the organism uses |
 | Genomics | [Graur et al. (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3622293/) against ENCODE's 80 percent: activity assigned function without a test of consequence | Presence without use, the genome's version of the Decoder's Dictum |
+| Language models | [McGrath et al. (2023)](https://arxiv.org/abs/2307.15771): ablating one attention layer led another layer to compensate | Weak dependence under ablation for a part the intact model uses |
+| Language models | [Elazar et al. (2021)](https://arxiv.org/abs/2006.00995): how well a property could be decoded did not track how much removing it changed the model's predictions | Presence is a poor guide to use |
 | Classical genetics | Waters (2007) on Morgan's eye-color experiments: one gene among many is "the" cause | The actual difference maker is the cause that varied in the population |
 
 ## Evidence patterns
@@ -94,12 +128,14 @@ The right report is that the prediction depends on M under ablation, and that dr
 | Ablation, knockout or lesion changes the output | Dependence under the imposed state | "Removing C changed Y; C's contribution on unperturbed runs was not measured." |
 | Ablation or knockout leaves the output unchanged | Not that the component is unused | "Removing C did not change Y; compensation was not excluded." |
 | Component's activity tracks a variable, read by a probe or decoder | The variable is present in the component | "V is decodable from C; whether the system reads V from C is untested." |
-| Component varies across the population and its variation accounts for variation in the outcome | An actual difference maker in that population | "In population P, variation in C accounts for the variation in Y." |
+| Changing the component changes the outcome, and some of the differences in the outcome across the population come from differences in the component | An actual difference maker in that population | "In population P, differences in C caused some of the differences in Y." |
 | Component's contribution measured on unperturbed runs | Production, for those runs | "On the inputs tested, C contributes to Y." |
 
 ## Limitations
 
-Hall drew his distinction for events in general. Applying it to the parts of a system running on many inputs is an extension, not his claim. Waters's definition needs a population and says nothing about a single case. The cases on this page come from neuroscience and genetics, where the same animal cannot be run twice, once with the perturbation and once without. A trained model can be, so there the relations are easier to separate than these examples suggest.
+Hall drew his distinction for events in general. Applying it to the parts of a system running on many inputs is an extension, not his claim. Waters's definition needs differences to explain, so a single outcome has no actual difference maker. Many of the cases on this page come from neuroscience and genetics, where the same animal cannot be run twice, once with the perturbation and once without. A trained model can be run both ways. Backups and interactions between parts remain, and separating them takes interventions on several parts at once.
+
+Which of several parts brought about one particular output is covered in [Actual Causation](/causation/actual-causation/).
 
 ---
 
@@ -119,4 +155,6 @@ The *Stanford Encyclopedia of Philosophy* entry ["Counterfactual Theories of Cau
 | [Katz, Yates, Pillow and Huk, "Dissociated functional significance of decision-related activity in the primate dorsal stream," *Nature* 535](https://pmc.ncbi.nlm.nih.gov/articles/PMC4966283/) | 2016 | Neuroscience | **Correlation without causation**: inactivating the correlated area did nothing |
 | [El-Brolosy et al., "Genetic compensation triggered by mutant mRNA degradation," *Nature* 568](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707827/) | 2019 | Molecular genetics | **Compensation induced by the perturbation**: a mutant without a phenotype |
 | [Graur et al., "On the Immortality of Television Sets: 'Function' in the Human Genome According to the Evolution-Free Gospel of ENCODE," *Genome Biology and Evolution* 5(3)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3622293/) | 2013 | Genomics | **Activity is not function**: the causal-role concept counts anything a sequence does |
+| [McGrath et al., "The Hydra Effect: Emergent Self-Repair in Language Model Computations"](https://arxiv.org/abs/2307.15771) | 2023 | Machine learning | **Self-repair**: another layer compensates when one is ablated |
+| [Elazar, Ravfogel, Jacovi and Goldberg, "Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals," *Transactions of the Association for Computational Linguistics* 9](https://arxiv.org/abs/2006.00995) | 2021 | Natural language processing | **Decodable is not used**: a test that removes the property and measures the change in behavior |
 | [Menzies and Beebee, "Counterfactual Theories of Causation," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/causation-counterfactual/) | rev. 2024 | Philosophy | The preemption cases behind the two concepts |

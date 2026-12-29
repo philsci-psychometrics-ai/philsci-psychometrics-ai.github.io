@@ -65,6 +65,8 @@ A failed replication can mean the finding is false, or that the differences beli
 - **Fisher and Scharff** ask whether the name states the level the evidence reaches: a component, a role in a cascade, or an outcome far downstream.
 - **Yarkoni and Nosek** ask, when a result does not reproduce in a new setting, whether the two settings were ever believed to be the same in the respects that matter, and on what grounds.
 
+The author's paper [Mechanistic Reference](https://zenodo.org/records/21197648) asks this question of neural networks: when does a mechanism term introduced for one model pick out the same thing in another, and which kind of evidence shows it?
+
 <details class="worked-example">
 <summary>Illustrative example: an agent finding "the stress-response pathway" in a new organism</summary>
 

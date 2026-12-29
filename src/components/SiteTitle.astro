@@ -1,5 +1,5 @@
 ---
-// Starlight's SiteTitle, unchanged except that phones show "AI for Science × PhilSci"
+// Starlight's SiteTitle, unchanged except that phones show "PhilSci for ML Research"
 // in place of the full title. Styles are Starlight's own.
 import { logos } from 'virtual:starlight/user-images';
 import config from 'virtual:starlight/user-config';
@@ -32,7 +32,7 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 	<span class:list={['title-long', { 'sr-only': config.logo?.replacesTitle }]} translate="no">
 		{siteTitle}
 	</span>
-	<span class="title-short" translate="no">AI for Science × PhilSci</span>
+	<span class="title-short" translate="no">PhilSci for ML Research</span>
 </a>
 
 <style>
