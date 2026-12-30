@@ -1,7 +1,7 @@
 {
-  "name": "ai4science-philsci",
+  "name": "philsci-empirical-ai",
   "version": "1.0.0",
-  "description": "AI for Science × Philosophy of Science",
+  "description": "Philosophy of Science for Machine Learning Research",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

@@ -1,0 +1,11 @@
+source:
+  citation: boyd1991
+  url: https://www.jstor.org/stable/4320174
+  local: sources/boyd_1991_realism_antifoundationalism_natural_kinds.pdf
+  extract_cmd: pdftotext {} -
+claims:
+  indeterminacy:
+    quotes:
+    - exact: the indeterminacy in extension of these natural definitions could not be remedied without
+        rendering the definitions unnatural in the sense of being scientifically misleading
+      page: 142

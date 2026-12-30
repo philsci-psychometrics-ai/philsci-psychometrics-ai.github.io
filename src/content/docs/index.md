@@ -98,29 +98,30 @@ The chapters cover the standard positions in each debate, but do not constitute 
 
 **Sources and quotations**
 
-Quotations are verified against their source text using the [`citations`](https://reproducible.science/tools/citations/) CLI tool, visible in the repository's [claims folder](https://github.com/ai4science-philsci/ai4science-philsci.github.io/tree/main/claims).
+Quotations are verified against their source text using the [`citations`](https://reproducible.science/tools/citations/) CLI tool, visible in the repository's claims folder.
 
 **Use of AI tools**
 
 Claude Code (Anthropic) was used for assembling sources, extracting quotations and drafting text. Perplexity (Perplexity AI) was used for literature search and review of drafts. The author wrote, edited and revised the text and takes full responsibility for the work.
 
+**Origin**
+
+This textbook is adapted from [*AI for Science × Philosophy of Science*](https://ai4science-philsci.github.io) (2026) for AI safety, LLM evaluation and mechanistic interpretability, including additional chapters on categories, names, individuation and actual causation.
+
 **Citation**
 
-Tower, E. (2026). *AI for Science × Philosophy of Science*. Zenodo. https://zenodo.org/records/24118272
+Tower, E. (2027). *Philosophy of Science for Machine Learning Research*.
 
 ```bibtex
-@book{tower2026ai4sciphilsci,
+@book{tower2027philsciml,
   author    = {Tower, Elliot},
-  title     = {{AI} for Science $\times$ Philosophy of Science},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24118272},
-  url       = {https://ai4science-philsci.github.io}
+  title     = {Philosophy of Science for Machine Learning Research},
+  year      = {2027}
 }
 ```
 
 **License**
 
-The text is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), and the site's code under the [MIT License](https://github.com/ai4science-philsci/ai4science-philsci.github.io/blob/main/LICENSE-CODE). Quoted passages remain under their authors' copyright.
+The text is licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), and the site's code under the MIT License. Quoted passages remain under their authors' copyright.
 
 **Contact:** [elliot@elliottower.ai](mailto:elliot@elliottower.ai)
