@@ -1,0 +1,10 @@
+source:
+  citation: nobel2020
+  url: https://www.nobelprize.org/prizes/medicine/2020/press-release/
+  local: sources/nobel_2020_medicine_press_release.html
+  extract_cmd: textutil -convert txt -stdout {}
+claims:
+  remained:
+    quotes:
+    - exact: the majority of blood-borne hepatitis cases remained unexplained
+      section: Summary

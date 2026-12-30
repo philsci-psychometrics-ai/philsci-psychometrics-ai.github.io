@@ -1,0 +1,15 @@
+source:
+  citation: birdtobin2022
+  url: https://plato.stanford.edu/entries/natural-kinds/
+  local: sources/sep_natural-kinds.html
+  extract_cmd: textutil -convert txt -stdout {}
+claims:
+  emotion:
+    quotes:
+    - exact: do not correspond to genuine natural kinds, and should therefore be eliminated from scientific
+        vocabulary
+      section: '2.3'
+  pluralism:
+    quotes:
+    - exact: There are equally legitimate, objectively grounded ways of classifying natural kinds.
+      section: 1.1.3

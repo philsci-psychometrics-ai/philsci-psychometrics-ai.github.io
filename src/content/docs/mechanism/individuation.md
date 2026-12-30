@@ -154,7 +154,7 @@ Simon wrote about systems in general, and expected near-decomposability mainly i
 
 ## Open question
 
-**Does a system have a best division into parts, or only divisions that are better or worse for a purpose?** Simon's account suggests that some systems divide themselves. The mechanists hold that the choice of phenomenon always enters.
+**Does a system have a best division into parts, or only divisions that are better or worse for a purpose?** Simon's account suggests that some systems divide themselves. The mechanists hold that the choice of phenomenon always enters. To ask what the parts of a system are is already to assume that it has parts, an assumption of the kind the philosopher P. F. Strawson studied ([Names and Descriptions](/names/names-and-descriptions/)).
 
 *In interpretability:* a network can be divided into the units its designers chose or into features that a second model learns from its activity. What evidence would show that one of these divisions is the better one, and could a trained network have no good division at all?
 

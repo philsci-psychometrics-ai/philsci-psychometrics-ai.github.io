@@ -1,0 +1,16 @@
+source:
+  citation: frege1892
+  url: https://en.wikisource.org/wiki/On_Sense_and_Reference
+  local: sources/frege_1892_on_sense_and_reference_black.html
+  extract_cmd: textutil -convert txt -stdout {}
+claims:
+  telescope:
+    quotes:
+    - exact: The optical image in the telescope is indeed one-sided and dependent upon the standpoint
+        of observation; but it is still objective, inasmuch as it can be used by several observers.
+      section: Sense, reference and idea
+  presupposition:
+    quotes:
+    - exact: If anything is asserted there is always an obvious presupposition that the simple or compound
+        proper names used have reference.
+      section: Kepler example

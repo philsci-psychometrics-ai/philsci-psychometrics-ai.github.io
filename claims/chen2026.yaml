@@ -1,0 +1,10 @@
+source:
+  citation: chen2026
+  url: https://arxiv.org/pdf/2605.12671
+  local: sources/chen2026_arxiv_2605.12671.pdf
+  extract_cmd: pdftotext {} -
+claims:
+  overlap:
+    quotes:
+    - exact: is only 4.1%, which is close to the overlap
+      section: '3.1'

@@ -1,4 +1,84 @@
 {
+  "/names/names-and-descriptions/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
+    },
+    {
+      "slug": "/mechanism/parts-of-a-mechanism/",
+      "title": "Parts of a Mechanism"
+    }
+  ],
+  "/mechanism/individuation/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/mechanism/",
+      "title": "Mechanism"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
+    }
+  ],
+  "/identity/identity-criteria/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/identity/identity-across-systems/",
+      "title": "Identity Across Systems"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
+    }
+  ],
+  "/measurement/validity/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science for Machine Learning Research"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/scope/scope-and-licensing/",
+      "title": "Scope and Licensing"
+    }
+  ],
   "/causation/causation-and-intervention/": [
     {
       "slug": "/causation/actual-causation/",
@@ -37,6 +117,10 @@
     {
       "slug": "/mechanism/parts-of-a-mechanism/",
       "title": "Parts of a Mechanism"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
     }
   ],
   "/fields/causal-inference/": [
@@ -149,6 +233,10 @@
     {
       "slug": "/mechanism/intervention-and-use/",
       "title": "Intervention and Use"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
     }
   ],
   "/measurement/measurement/": [
@@ -165,38 +253,6 @@
       "title": "Validity"
     }
   ],
-  "/measurement/validity/": [
-    {
-      "slug": "/fields/psychometrics/",
-      "title": "Psychometrics"
-    },
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/measurement/measurement/",
-      "title": "Measurement"
-    },
-    {
-      "slug": "/scope/scope-and-licensing/",
-      "title": "Scope and Licensing"
-    }
-  ],
-  "/identity/identity-criteria/": [
-    {
-      "slug": "/identity/identity-across-systems/",
-      "title": "Identity Across Systems"
-    },
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/mechanism/individuation/",
-      "title": "Individuation"
-    }
-  ],
   "/identity/identity-across-systems/": [
     {
       "slug": "/identity/identity-criteria/",
@@ -209,6 +265,10 @@
     {
       "slug": "/mechanism/individuation/",
       "title": "Individuation"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
     },
     {
       "slug": "/transfer/transfer-and-scope/",
@@ -267,14 +327,14 @@
       "title": "Validity"
     }
   ],
-  "/mechanism/individuation/": [
+  "/categories/fuzzy-categories-and-splitting/": [
     {
       "slug": "/index/",
       "title": "Philosophy of Science for Machine Learning Research"
     },
     {
-      "slug": "/mechanism/mechanism/",
-      "title": "Mechanism"
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
     }
   ],
   "/scope/scope-and-licensing/": [

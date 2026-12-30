@@ -1,0 +1,14 @@
+source:
+  citation: russell1905
+  url: https://en.wikisource.org/wiki/On_Denoting
+  local: sources/russell_1905_on_denoting.html
+  extract_cmd: textutil -convert txt -stdout {}
+claims:
+  uniqueness:
+    quotes:
+    - exact: Now the, when it is strictly used, involves uniqueness
+      section: Phrases containing the
+  wig:
+    quotes:
+    - exact: Hegelians, who love a synthesis, will probably conclude that he wears a wig.
+      section: Puzzle 2

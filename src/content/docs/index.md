@@ -10,14 +10,15 @@ Machine learning research is an empirical science: it runs experiments and draws
 
 ### How do we learn about the world from data and experiments?
 
-Between data and a scientific conclusion sit four questions, each worked out by different fields:
+Between data and a scientific conclusion sit five questions, each worked out by different fields:
 
 - **Evidence** *(philosophy of science, statistics, psychometrics)*: could the test have failed, and does the score measure what it is named for?
 - **Explanation** *(philosophy of science)*: why does the outcome occur, beyond predicting it?
+- **Objects of Study** *(philosophy of science and language, medicine)*: what is being studied, and when do two studies study the same thing?
 - **Mechanism** *(philosophy of science, causal inference)*: what parts and activities produce it?
 - **Transfer** *(causal inference)*: when does a finding in one system or setting hold in another?
 
-No single textbook covers all four questions; answering them requires methods spread across many fields. Current research in machine learning often spans all four questions. Testing applies to every experiment. AI evaluations commonly address **evidence**: measurement and validity, whereas mechanistic interpretability commonly addresses **mechanism** and **explanation**. **Transfer** is less often tested.
+No single textbook covers all five questions; answering them requires methods spread across many fields. Current research in machine learning often spans several of them. Testing applies to every experiment. AI evaluations commonly address **evidence**: measurement and validity, whereas mechanistic interpretability commonly addresses **mechanism** and **explanation**. **Transfer** is less often tested.
 
 AI systems are now used throughout the scientific research process, from proposing hypotheses to interpreting results. This makes research methodology increasingly important.
 
@@ -29,8 +30,9 @@ The chapters below can be read in any order. For a particular topic, start here:
 
 - **Benchmarks and leaderboards:** [Measurement](/measurement/measurement/) → [Validity](/measurement/validity/) → [Optimization and Its Targets](/optimization/optimization-and-its-targets/)
 - **Experiments run and reported by an agent:** [Falsification and Severe Testing](/testing/falsification-and-severe-testing/) → [Forking Paths](/forking/forking-paths/) → [Stopping and Evidence](/stopping/stopping-and-evidence/)
-- **How a model works:** [Mechanism](/mechanism/mechanism/) → [Individuation](/mechanism/individuation/) → [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) → [Intervention and Use](/mechanism/intervention-and-use/)
+- **How a model works:** [Individuation](/mechanism/individuation/) → [Mechanism](/mechanism/mechanism/) → [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) → [Intervention and Use](/mechanism/intervention-and-use/)
 - **Why a system did what it did in one case:** [Causation and Intervention](/causation/causation-and-intervention/) → [Actual Causation](/causation/actual-causation/) → [Intervention and Use](/mechanism/intervention-and-use/)
+- **Whether two studies found the same thing:** [Fuzzy Categories and Splitting](/categories/fuzzy-categories-and-splitting/) → [Names and Descriptions](/names/names-and-descriptions/) → [Identity Criteria](/identity/identity-criteria/)
 - **A result carried to a new model or dataset:** [Identity Across Systems](/identity/identity-across-systems/) → [Transfer and Scope](/transfer/transfer-and-scope/) → [Scope and Licensing](/scope/scope-and-licensing/)
 
 **Part 1: Evidence**
@@ -55,24 +57,31 @@ The chapters below can be read in any order. For a particular topic, start here:
 | 11 | [Simulation and Understanding](/simulation/simulation-and-understanding/) | Can a model nobody can follow still give understanding? |
 | 12 | [Values and Evidence](/values/values-and-evidence/) | Who decides when the evidence is enough? |
 
-**Part 3: Mechanism**
+**Part 3: Objects of Study**
 
 | # | Page | The question it asks |
 |---|---|---|
-| 13 | [Mechanism](/mechanism/mechanism/) | When does a model say how something works, rather than only that it happens? |
-| 14 | [Models of Mechanisms](/mechanism/models-of-mechanisms/) | When does a model of a mechanism describe how it actually works? |
-| 15 | [Individuation](/mechanism/individuation/) | How do you choose the parts to study? |
-| 16 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
-| 17 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
+| 13 | [Fuzzy Categories and Splitting](/categories/fuzzy-categories-and-splitting/) | Should we study a fuzzy category as a whole, or split it? |
+| 14 | [Names and Descriptions](/names/names-and-descriptions/) | When do two results that share a name support each other? |
+| 15 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
+| 16 | [Individuation](/mechanism/individuation/) | How do you choose the parts to study? |
 
-**Part 4: Transfer**
+**Part 4: Mechanism**
 
 | # | Page | The question it asks |
 |---|---|---|
-| 18 | [Identity Criteria](/identity/identity-criteria/) | What changes when the rule for counting two cases as the same changes? |
-| 19 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
-| 20 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
-| 21 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
+| 17 | [Mechanism](/mechanism/mechanism/) | When does a model say how something works, rather than only that it happens? |
+| 18 | [Models of Mechanisms](/mechanism/models-of-mechanisms/) | When does a model of a mechanism describe how it actually works? |
+| 19 | [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/) | How do you tell whether a part belongs to the mechanism? |
+| 20 | [Intervention and Use](/mechanism/intervention-and-use/) | Does a knockout show that the system uses the part? |
+
+**Part 5: Transfer**
+
+| # | Page | The question it asks |
+|---|---|---|
+| 21 | [Identity Across Systems](/identity/identity-across-systems/) | What evidence shows that a name used in a new system picks out the same thing? |
+| 22 | [Transfer and Scope](/transfer/transfer-and-scope/) | When does a result found in one setting hold in another? |
+| 23 | [Scope and Licensing](/scope/scope-and-licensing/) | What is a result's scope, and what decisions does it license? |
 
 **Foundations**
 
