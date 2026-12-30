@@ -41,7 +41,7 @@ Together the three ideas give four tests, each with a source and a known gap:
 
 | Test | Experiment | Source | What it leaves open |
 |---|---|---|---|
-| Necessity | Interfere with the part; the phenomenon is lost. A change short of loss shows that the part makes a difference | Craver and Darden (2013), interference experiments | Redundant parts and compensation hide a necessary part |
+| Necessity | Interfere with the part; the phenomenon degrades | Craver and Darden (2013), interference experiments | Redundant parts and compensation hide a necessary part |
 | Sufficiency | Stimulate the part; the phenomenon appears | Craver and Darden (2013), stimulation experiments | The stimulation may spread to other parts, or the system may compensate for the added load |
 | Minimality | The model includes the parts that make a difference and no others | Craver and Kaplan (2020), "all and only the relevant parts" | Relevance is relative to the phenomenon chosen |
 | Specificity | Many states of the part map onto many states of the phenomenon | Woodward (2010) | A nonspecific cause is still a cause |
@@ -52,6 +52,10 @@ Together the three ideas give four tests, each with a source and a known gap:
 **Baumgartner and Gebharter (2016) to Craver (2007).** A part and the whole it belongs to are not independent, so an intervention on the whole always changes the part too. Interventions like this are called fat-handed. Michael Baumgartner and Alexander Gebharter conclude that mutual manipulability, stated in Woodward's terms, either finds no components at all or turns being a part into being a cause.
 
 **Craver, Glennan and Povich (2021) in reply.** Craver, Stuart Glennan and Mark Povich read the experiments as interventions on stages of one process, so that none crosses levels. They add a matching condition: the activity blocked or driven from below must be the same activity, in the same range, as the one seen from above. The debate is open, and this page uses mutual manipulability as an account of the evidence, not of what a component is.
+
+**Yoshihara and Yoshihara (2018) to "necessary and sufficient."** A system can often produce the phenomenon in some other way, so few parts are strictly necessary. Motojiro Yoshihara and Motoyuki Yoshihara argue that biologists borrow "necessary and sufficient" from logic and misapply it.
+
+**Anderson and Sternberg (2019) in reply.** The biologists David Anderson and Paul Sternberg answer that geneticists use the words as shorthand for the results of two kinds of experiment, removing a gene's function and adding it. This page uses that sense: a part is necessary if the phenomenon degrades without it, under the conditions tested. Such a result shows that the phenomenon depends on the part. Why it does is a separate question, covered in [Intervention and Use](/mechanism/intervention-and-use/).
 
 </details>
 
@@ -90,6 +94,32 @@ A language model answers questions about which person in a story did something. 
 </details>
 
 <details class="worked-example">
+<summary>AI safety: three layers of protection</summary>
+
+A chat assistant has three protections: a filter on requests, the model's own training to refuse, and a filter on answers. A team sends it harmful requests and counts how many receive a harmful answer. With everything on, 1% do. Without the request filter, 9% do. Without the answer filter, the rate stays at 1%. The report says that the answer filter does nothing and can be removed.
+
+**Mutual manipulability.** Turning off the request filter changes the outcome, which is one of the two directions. The other is to send harmful requests and watch each protection. The answer filter may rarely act, because the first two protections leave it little to block.
+
+**The three experiments.** Turning a protection off is an interference experiment, and redundant parts can hide from it. Turning off both filters together tests this. If the rate then rises well above 9%, the answer filter was blocking harmful answers whenever the request filter was off, and the report was wrong to call it useless.
+
+**Distinctions among causes.** A filter that blocked half of all requests at random would also lower the rate of harmful answers. Sending harmless requests shows whether the request filter is specific to harmful ones.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: which part of the prompt raises the score</summary>
+
+A model is tested on exam questions with a prompt that contains a job description, five solved examples and an instruction to reason in steps. Removing the job description leaves the score at 80%. Removing the solved examples lowers it to 62%. The report says that the examples teach the model how to solve the problems.
+
+**Mutual manipulability.** Changing the examples changes the score. The other direction fails: the text of the prompt is the same whether the model answers well or badly. The examples affect the mechanism from outside, as a drug does, and are not a part of it. The parts are inside the model.
+
+**The three experiments.** Removing the examples is an interference experiment. It shows that the score depends on them and leaves open why. They may teach the method. They may also only show the answer format that the scoring program can read. Replacing them with examples in the same format whose solutions are wrong separates the two. If the score stays near 80%, the format was enough.
+
+**Distinctions among causes.** If the same five examples raise scores on unrelated exams by as much, their effect is not specific to these problems, which also counts against the claim that they teach the method.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent reporting a gene as part of a disease mechanism</summary>
 
 An agent runs a genome-wide knockout screen in a cell model of a disease and reports that knocking out gene G abolishes the disease phenotype. It also finds, in public expression data, that G is upregulated in patient tissue. It reports G as a component of the disease mechanism.
@@ -114,8 +144,8 @@ An agent runs a genome-wide knockout screen in a cell model of a disease and rep
 
 | Evidence pattern | What it establishes | Statement |
 |---|---|---|
-| Knockout or lesion changes the phenomenon | The part makes a difference in this preparation; it is necessary if the phenomenon is lost | "Removing G changed Y; redundancy was not tested." |
-| Knockout or lesion leaves the phenomenon unchanged | Not that the part is irrelevant | "Removing G did not change Y; a role for G masked by compensation is not excluded." |
+| Removing the part degrades the phenomenon | Necessity, under the conditions tested | "Removing G degraded Y by 30%; why it did was not tested." |
+| Removing the part leaves the phenomenon unchanged | Not that the part is irrelevant | "Removing G did not change Y; a role for G masked by compensation is not excluded." |
 | Stimulation produces the phenomenon | Sufficiency, under the imposed state | "Driving G produced Y; whether the imposed state occurs naturally is not shown." |
 | Part changes when the phenomenon is produced | Consistent with membership; also with a by-product | "G changes with Y; whether G contributes to Y is not tested." |
 | Both directions shown, activities matched | Constitutive relevance, on the mutual manipulability account | "Intervening on G changes Y and producing Y changes G." |
@@ -152,3 +182,5 @@ Craver and Darden, *In Search of Mechanisms: Discoveries across the Life Science
 | [Woodward, "Causation in Biology: Stability, Specificity, and the Choice of Levels of Explanation," *Biology & Philosophy* 25(3)](https://philsci-archive.pitt.edu/4813/) | 2010 | Philosophy of biology | **Distinctions among causes**: stability, specificity and level are not criteria for causation |
 | [Baumgartner and Gebharter, "Constitutive Relevance, Mutual Manipulability, and Fat-Handedness," *British Journal for the Philosophy of Science* 67(3)](https://m-baum.github.io/docs/Mechanisms.pdf) | 2016 | Philosophy of science | **Fat-handedness**: interventions on the whole change the parts |
 | [Craver, Glennan and Povich, "Constitutive Relevance & Mutual Manipulability Revisited," *Synthese* 199](https://link.springer.com/article/10.1007/s11229-021-03183-8) | 2021 | Philosophy of science | **Matched interlevel experiments**: constitutive relevance as causal betweenness |
+| [Yoshihara and Yoshihara, "'Necessary and sufficient' in biology is not necessarily necessary," *Journal of Neurogenetics* 32(2)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6510664/) | 2018 | Neuroscience | **Necessary and sufficient**: the experimental use of the words and their use in logic |
+| [Anderson and Sternberg, "A myopic view of 'necessity and sufficiency,'" *PeerJ Preprints*](https://peerj.com/preprints/27812/) | 2019 | Genetics and neuroscience | **Necessary and sufficient as shorthand** for removing and adding a gene's function |
