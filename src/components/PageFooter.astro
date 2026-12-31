@@ -3,3 +3,16 @@ import Default from '@astrojs/starlight/components/Pagination.astro';
 ---
 
 <Default><slot /></Default>
+
+<script>
+  // A link to an example box (#dead-salmon) opens the box as well as scrolling to it.
+  function openLinkedBox() {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const box = target?.closest('details');
+    if (!box) return;
+    box.open = true;
+    box.scrollIntoView();
+  }
+  openLinkedBox();
+  window.addEventListener('hashchange', openLinkedBox);
+</script>

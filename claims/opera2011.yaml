@@ -1,0 +1,10 @@
+source:
+  citation: opera2011
+  url: https://arxiv.org/abs/1109.4897v2
+  local: sources/opera2011.txt
+claims:
+  unknown_effects:
+    quotes:
+    - exact: the potentially great impact of the result motivates the continuation of our studies in order
+        to investigate possible still unknown systematic effects
+      section: Conclusions

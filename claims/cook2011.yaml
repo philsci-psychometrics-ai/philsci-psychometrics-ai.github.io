@@ -1,0 +1,9 @@
+source:
+  citation: cook2011
+  url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023610
+  local: sources/cook_2011_plain.txt
+claims:
+  no_way_to_test:
+    quotes:
+    - exact: in the absence of non-seasonal flu outbreaks, there was no way to test this hypothesis
+      section: Introduction

@@ -1,0 +1,19 @@
+{
+  "name": "philsci-psychometrics-ai",
+  "description": "Philosophy of science and psychometrics for AI evaluation, AI safety and interpretability: the full text of the open textbook, with a skill that finds the relevant chapter for a research question.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Elliot Tower"
+  },
+  "homepage": "https://philsci-psychometrics-ai.github.io",
+  "repository": "https://github.com/philsci-psychometrics-ai/philsci-psychometrics-ai.github.io",
+  "license": "MIT AND CC-BY-NC-ND-4.0",
+  "keywords": [
+    "philosophy of science",
+    "psychometrics",
+    "AI evaluation",
+    "AI safety",
+    "interpretability",
+    "research methods"
+  ]
+}

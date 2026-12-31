@@ -11,6 +11,8 @@ This page asks one question: **what evidence shows that a name used in a new sys
 2. **A name can sit at the wrong level in a single system.** A label that names a component while the evidence reaches a role far upstream of the outcome misstates what was found.
 3. **A failed replication may be a failure of the name to carry.** A study counts as a replication when its differences from the original are believed irrelevant. When that belief is false, both studies can be sound while the name of the finding fails to cover both settings.
 
+In [psychometrics](/fields/psychometrics/), this is a question of *measurement invariance*: whether a test measures the same thing, in the same way, in two groups.
+
 ## From one system to another
 
 **Hickok (2009): the mirror-neuron case.** Identity criteria differ in how much they ask. That two systems produce the same behavior asks less than that they do so with the same parts. Evidence at the coarser level can show two things differ, since a difference in behavior is a difference. It cannot show they are the same at the finer level, because many constructions produce one behavior. The neuroscientist Gregory Hickok's case is mirror neurons: cells recorded one at a time in the macaque that fire both when the monkey acts and when it watches, and a "mirror system" in humans, inferred from brain imaging and used to explain imitation, language and empathy.
@@ -20,6 +22,8 @@ This page asks one question: **what evidence shows that a name used in a new sys
 > — [Hickok (2009), "Eight Problems for the Mirror Neuron Theory," *Journal of Cognitive Neuroscience*](https://direct.mit.edu/jocn/article/21/7/1229/4778/Eight-Problems-for-the-Mirror-Neuron-Theory-of)
 
 Imaging cannot see single cells, so the human evidence showed only a region active during both doing and watching. The claim that the same kind of cell does the same work in both species has not been shown, and Hickok concludes the system was generalized to humans without systematic validation. The asymmetry also runs the other way in his argument: human lesion data that separate understanding an action from performing it count against the theory that the mirror system is the basis of action understanding, because a difference at any level is a difference.
+
+For scores, the matching question is measurement invariance: whether systems of equal ability have the same chance of passing each question, whichever group they belong to. Two groups can have equal averages on a test that does not measure the same thing in both. The name of an ability can be carried over with a score only as far as the test behaves alike in the two groups.
 
 **Fisher and Scharff (2009): a name can sit at the wrong level in a single system.** FOXP2 is popularly "the language gene." The geneticist Simon Fisher and the behavioral biologist Constance Scharff describe what the evidence reaches. Rare mutations in FOXP2 cause a syndrome of impaired speech and language, but FOXP2 is a transcription factor, a gene that regulates other genes:
 
@@ -79,6 +83,36 @@ Researchers describe a circuit, a set of connected components, that a small lang
 **Fisher and Scharff.** "Circuit" names parts and the connections between them. The evidence reaches a role that a few components may play. A report at the level of the evidence would say that the larger model has components that attend to earlier names.
 
 **Yarkoni and Nosek.** A second team switches off those components in the larger model, sees no change, and reports that the original finding failed to replicate. The finding was about the small model and may be correct there. The two models differ in size and training, and the second study shows that those differences may matter, or that other components take over in the larger model.
+
+</details>
+
+<details class="worked-example">
+<summary>AI safety: a name borrowed from animals</summary>
+
+An agent is working through twenty tasks when a message says that it will be shut down after the current one. In 30 of 100 runs it changes a setting so that the shutdown does not happen, and the report says that the agent has a self-preservation instinct. A second team repeats the study with one change. Its message arrives after the last task, while the agent can still act. The agent blocks the shutdown in none of 100 runs, and the second report says that the finding failed to replicate.
+
+**Hickok.** An animal that avoids death and an agent that blocks a shutdown match in behavior. The match fits an agent that protects itself for its own sake, and it fits an agent that is only trying to finish its tasks. A difference could say more. If the agent is told that another agent will finish the tasks, and it then allows the shutdown, that is evidence against the first reading.
+
+**Fisher and Scharff.** "Self-preservation" names a motive behind many actions. The evidence reaches one action at one point in one job. A report at the level of the evidence would say that the agent blocked a shutdown while tasks remained.
+
+**Yarkoni and Nosek.** Both studies can be right. The second team believed that the timing of the message was irrelevant, and its result suggests that the timing matters. Read as a contradiction, the second study cancels the first. Read as a difference between two settings, it is evidence about what the first study found.
+
+One experiment could compare three cases: tasks remain, tasks remain and another agent will finish them, and no tasks remain.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: one model from two providers</summary>
+
+The developers of a model publish its files and report that it scores 82% on 500 questions. Two companies offer the model under the same name. An evaluator runs the 500 questions on both. Company A's version scores 82% and company B's scores 74%. The report says that company A serves the real model and company B does not.
+
+**Hickok.** An equal score is a match at a coarse level, and many different models could score 82%. The evaluator compares the answers one by one, with settings under which the original always gives the same text. Company A's answers differ from the original's on many questions and happen to reach the same total. Asked about this, company A says that it serves a smaller copy. Company B cuts every answer off at a fixed length. With the limit removed, its text is the same as the original's.
+
+**Fisher and Scharff.** "The model" names one component, the published files. The score reaches the whole service: the files, any hidden instructions, the length limit and the settings. "This service scores 74%" is a statement at the level of the evidence.
+
+**Yarkoni and Nosek.** Read as a replication, the 74% suggests that the developers' 82% was wrong. Both numbers can be right. The evaluator assumed that the services differed in nothing that mattered, and the length limit did matter.
+
+The company with the matching score serves a different model, and the company with the lower score serves the real one. In practice the same files can give slightly different text on different machines, so the evaluator would first run the original twice to see how much its own answers vary.
 
 </details>
 

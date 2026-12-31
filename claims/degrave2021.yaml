@@ -1,0 +1,10 @@
+source:
+  citation: degrave2021
+  url: https://www.nature.com/articles/s42256-021-00338-7
+  local: sources/degrave_2021_plain.txt
+claims:
+  minority:
+    quotes:
+    - exact: only a minority of our models’ performance is attributable to monitoring for genuine COVID-19
+        pathology
+      section: Results

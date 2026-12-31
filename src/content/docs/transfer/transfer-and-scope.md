@@ -11,6 +11,8 @@ AI systems for science produce results in one setting that are meant to be used 
 2. **The extrapolator's circle: checking that a model resembles its target requires studying the target.** If the target could be investigated that way, there would be no reason to study the model (Steel, 2008).
 3. **Capacities and transportability: transfer is licensed by stable capacities or known differences.** A cause with a capacity continues to contribute to its effect when disturbing factors are present, which gives some reason to expect it to act in a new population (Cartwright, 1989). When the differences between two populations are encoded in a selection diagram, the diagram decides whether the effect in the target can be inferred from the study (Pearl and Bareinboim, 2014).
 
+In [psychometrics](/fields/psychometrics/) and psychology, this is a question of *external validity*: whether a result holds beyond the population and setting that produced it.
+
 ## From test population to target
 
 **Campbell (1957): external validity.** The social scientist Donald Campbell introduced the term for the reach of an experimental result beyond the population and setting in which it was obtained. A randomized trial is the standard of evidence in medicine, and philosophers of medicine point out how little it establishes about anyone outside it.
@@ -61,6 +63,8 @@ Their method encodes what is known about how two populations differ in a selecti
 >
 > — [Pearl and Bareinboim (2014), p. 1](https://arxiv.org/pdf/1503.01603#page=1)
 
+**When a score falls in a new setting.** The ability may be lower there, or the test may work differently there. Suppose a model's score falls from 80% to 65% when a benchmark is translated. Analysis of differential item functioning asks which questions are harder than the overall difference predicts, and those can be checked for a bad translation ([AERA, APA and NCME, 2014, p. 51](https://www.testingstandards.net/open-access-files.html)). A question that stands out is not always a faulty one, and the analysis cannot reveal a flaw that makes every question harder by the same amount.
+
 <details class="worked-example">
 <summary>Objections and replies</summary>
 
@@ -95,7 +99,24 @@ Their method encodes what is known about how two populations differ in a selecti
 - **Steel** asks how the similarity between a proxy setting and the target is known, and whether the proxy and target were compared at the stages where they are likely to differ.
 - **Cartwright, and Pearl and Bareinboim** ask whether the factor behind a result has a stable capacity or produces its effect only against a particular background, and what differences between the two settings are known and whether they permit the result to be carried over.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: a circuit found on one kind of sentence</summary>
+
+Researchers study how a language model decides who receives something. They use 1,000 sentences built on one pattern: "When Anna and Ben went to the shop, Ben gave a book to." They find a small circuit of connected components that, working alone, does 90% as well as the whole model. The report describes how the model keeps track of who receives what.
+
+**Campbell.** The result holds for sentences with this pattern. The report's claim is about a much larger set, which includes news stories, dialogue and names that are introduced several lines earlier.
+
+**Steel.** One way to argue for the larger claim is to say that the pattern resembles ordinary text in the ways that matter. Finding out which ways matter requires studying how the model handles ordinary text, which the pattern was chosen to avoid.
+
+**Cartwright, Pearl and Bareinboim.** The circuit may do the same work elsewhere, with other components helping or interfering. The researchers can list what differs: the length of the text, the distance between the names, and whether a name is repeated. Changing one of these at a time would show where the circuit stops being enough.
+
+On sentences taken from novels, the circuit alone does 45% as well as the whole model. The finding about the pattern still stands. Describing it as a circuit for sentences of this kind would state what was shown.
+
+**In published work.** [Wang and colleagues (2022)](https://arxiv.org/abs/2211.00593) described a circuit for sentences like these. [Nainani and colleagues (2024)](https://arxiv.org/abs/2411.16105) tested it on variants of the pattern and found that, unlike the circuit in this example, it carried over well.
+
+</details>
 
 <details class="worked-example">
 <summary>Machine learning: a speech recognizer moved to phone calls</summary>
@@ -128,6 +149,40 @@ A new training method lowers a small language model's rate of harmful answers fr
 </details>
 
 <details class="worked-example">
+<summary>Agent evaluation: every task starts with a clean folder</summary>
+
+An office agent completes 90% of 400 benchmark tasks. A company checks that the tasks are of the same kind as its own, and they are, so its report expects 90%. In the benchmark, every task starts with a fresh copy of the files. At the company, the agent will do twenty tasks a day in one shared folder.
+
+**External validity.** The benchmark tested tasks that begin in a clean folder. After the first task of the day, the company's tasks may no longer begin in one.
+
+**Steel.** Comparative process tracing looks at the stages where the two settings are likely to differ. The tasks, the tools and the agent are the same. What differs is what the previous task left behind. The benchmark's own recordings can show it. Comparing the folder before and after each run reveals that in 5% of runs the agent damaged a file that had nothing to do with the task. No one had noticed, because the grader checks only the answer.
+
+**Cartwright.** Success stayed near 90% across many kinds of task, which is some evidence of a stable capacity. The state of the folder never varied, so the benchmark gives no evidence that the capacity survives a damaged one.
+
+**Pearl and Bareinboim.** If each run has a 5% chance of leaving damage, independently of the others, and no one repairs it, the chance that the folder is still intact after twenty tasks is 36%. To calculate the company's success rate, the team also needs to know how the agent does when it starts in a damaged folder.
+
+The tasks can be the same and the result can still fail to carry over. Running the 400 tasks many times, in shuffled chains of twenty without a reset, and comparing success by position in the chain would supply what is missing.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: a prompt that helped the old model</summary>
+
+A company finds that adding "work through the problem in steps" raises model A's score from 70% to 78%. It is moving to model B, and its report expects the same eight points. Without the instruction, model A writes out steps in 10% of its answers. With it, model A does so in 90%.
+
+**External validity.** The instruction was worth eight points to model A on these problems. Model B is a different population.
+
+**Steel.** Checking everything about model B would mean repeating the study on it. Comparative process tracing asks at which stage the two models are likely to differ. One such stage is whether they write out steps without being asked. The company reads 100 of model B's ordinary answers, and 95 already contain steps.
+
+**Cartwright.** Writing out steps may have a stable capacity to help both models. The instruction can still add little to model B, because the steps are already there. A result of no gain would not show that steps are useless to model B.
+
+**Pearl and Bareinboim.** With two assumptions the gain can be calculated. Suppose that the instruction works only by producing steps, and that steps help both models equally. In model A the instruction added steps to 80% of the answers and eight points to the score, which is one point for every 10%. In model B it can add steps to only about 5%, so the gain would be about half a point.
+
+The capacity can carry over while most of the gain does not, because model B already writes the steps. Asking model B to answer without steps would test the second assumption. If steps help both models equally, its score should drop by nine or ten points.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent extrapolating from cell lines to patients</summary>
 
 An agent analyzes a large screen of cancer cell lines and finds that a drug kills cells carrying a particular mutation far more often than cells without it. It reports that patients with the mutation should receive the drug.
@@ -139,6 +194,25 @@ An agent analyzes a large screen of cancer cell lines and finds that a drug kill
 **Cartwright.** If the mutation confers sensitivity as a capacity, the effect should persist across the many genetic backgrounds in the screen. If it appears only in lines of one tissue type, it may depend on that background.
 
 **Pearl and Bareinboim.** A selection diagram would mark where cell lines and patients differ, for instance in metabolism and tumor environment. It then says whether the effect in patients can be computed from the screen together with observational patient data, or cannot be obtained without a trial.
+
+</details>
+
+<details class="worked-example">
+<summary>History of science: Google Flu Trends and a new virus</summary>
+
+In 2008 Google launched Google Flu Trends, which estimated how much flu there was in the United States from what people searched for. Its estimates followed the official figures closely, with a correlation of 0.91 from 2003 to early 2009. Then a new flu virus, H1N1, arrived in the spring of 2009. In its first wave the correlation fell to 0.29. Every year used to build the model had been a year of ordinary seasonal flu, so nobody knew whether it would work for any other kind. As the later evaluation put it,
+
+> in the absence of non-seasonal flu outbreaks, there was no way to test this hypothesis
+>
+> — [Cook, Conrad, Fowlkes and Mohebbi (2011), "Assessing Google Flu Trends Performance in the United States during the 2009 Influenza Virus A (H1N1) Pandemic," *PLoS ONE*](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023610)
+
+**Campbell.** The model had been checked on a flu season that was held out while it was built, and its estimates were accurate. That season was still seasonal flu. The check showed that the model worked for another year of the same kind.
+
+**Steel.** Testing whether searches would follow a new virus required the official figures for that virus, and the purpose of the searches was to estimate those figures before they were available.
+
+**Cartwright, Pearl and Bareinboim.** The model relied on a link between being ill and searching for certain words. About 42% of its searches were about complications such as pneumonia, and during the outbreak people searched for those less than before. The virus also came in spring and summer. Listing what might differ in a new outbreak, such as the season, the symptoms and the words people search for, would have shown which parts of the model were at risk.
+
+An updated model followed the first wave closely, with a correlation of 0.95. It had been built using data from those same months, so the figure shows a good fit and does not show that the new model would carry over to the next new virus.
 
 </details>
 
@@ -154,7 +228,7 @@ An agent analyzes a large screen of cancer cell lines and finds that a drug kill
 
 | Evidence pattern | What it establishes | Statement |
 |---|---|---|
-| Result tested on a random held-out split of the same population | Validity in the study population | "The result holds in P; no claim is made about other populations." |
+| Result tested on a random held-out split of the same population | Performance in the study population | "The result holds in P; no claim is made about other populations." |
 | Target differs from the study population on factors known to matter, not measured | Transfer not tested | "Q differs from P in A and B; whether the result holds in Q has not been tested." |
 | Result held across many backgrounds in the study population | Some support for a stable capacity | "The effect held across the N backgrounds tested." |
 | Result measured again in the target | Transfer tested, for that target | "In Q, the effect was X, against Y in P." |
@@ -193,3 +267,4 @@ Hernán and Robins, *Causal Inference: What If* (Chapman & Hall/CRC, 2020), writ
 | [Steel, *Across the Boundaries: Extrapolation in Biology and Social Science*, Oxford University Press](https://academic.oup.com/book/5931) | 2008 | Philosophy of science | Original account of the extrapolator's circle and comparative process tracing. DOI [10.1093/acprof:oso/9780195331448.001.0001](https://academic.oup.com/book/5931) |
 | [Cartwright, *Nature's Capacities and Their Measurement*, Oxford University Press](https://academic.oup.com/book/27760) | 1989 | Philosophy of science | Original account of causal capacities. DOI [10.1093/0198235070.001.0001](https://academic.oup.com/book/27760) |
 | [Campbell, "Factors Relevant to the Validity of Experiments in Social Settings," *Psychological Bulletin* 54](https://psycnet.apa.org/doi/10.1037/h0040950) | 1957 | Psychology | Original statement of external validity as the generalizability of an effect to other populations and settings. DOI [10.1037/h0040950](https://psycnet.apa.org/doi/10.1037/h0040950) |
+| [Cook, Conrad, Fowlkes and Mohebbi, "Assessing Google Flu Trends Performance in the United States during the 2009 Influenza Virus A (H1N1) Pandemic," *PLoS ONE* 6(8)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023610) | 2011 | Epidemiology | **A new setting**: a model built on seasonal flu, tested by a pandemic |

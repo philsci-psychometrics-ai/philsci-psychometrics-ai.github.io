@@ -1,0 +1,9 @@
+source:
+  citation: jonas_kording2017
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268
+  local: sources/jonas_kording2017.txt
+claims:
+  dk:
+    quotes:
+    - exact: perhaps there is a Donkey Kong transistor or a Space Invaders transistor
+      section: text

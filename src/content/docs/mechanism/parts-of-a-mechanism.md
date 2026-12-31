@@ -11,6 +11,8 @@ A knockout changes the phenotype. A stimulated region produces the behavior. A g
 2. **Three interlevel experiments: interference, stimulation and activation each fail in known ways.** Interference and stimulation experiments act on the part, and activation experiments produce the phenomenon and watch the part. Known failures include redundancy or compensation for interference, spread to other parts or compensation for stimulation, and by-products for activation (Craver and Darden, 2013).
 3. **Criteria for causation are distinctions among causes.** On the minimal notion, X causes Y if, in some background circumstances, an intervention on X alone would change Y or its probability (Woodward, 2010). Stability, specificity and the choice of level distinguish among causal relationships, and a relationship can lack them and still be causal.
 
+The closest idea in [psychometrics](/fields/psychometrics/) is *discriminant evidence*: whether removing a part changes this behavior in particular, or lowers every score.
+
 ## From a knockout to a component
 
 **Craver (2007): mutual manipulability.** The philosopher of neuroscience Carl Craver asked what makes a part constitutively relevant, a part of the mechanism rather than merely inside the system. His answer was built from laboratory practice:
@@ -19,7 +21,7 @@ A knockout changes the phenotype. A stimulated region produces the behavior. A g
 >
 > — [Craver, Tabery and Illari (2024), "Mechanisms in Science," SEP, §3.4.2](https://plato.stanford.edu/entries/science-mechanisms/#ConsReleMutuMani)
 
-A part belongs to the mechanism when it sits inside the system, when changing the part changes the phenomenon, and when producing the phenomenon changes the part. The two interventions run in opposite directions, and both are needed. Both must also be about the same part. When one study changes a part and another study observes a part with the same name, that the two are one part has to be shown ([Names and Descriptions](/names/names-and-descriptions/)). The usual example is the worm *C. elegans*, which backs away when its head is tapped. A touch neuron that passes would do two things: silencing it would stop the reversal, and tapping the head would make it fire. A drug that stops the reversal passes only the first: it changes the phenomenon from outside and is not a component. Craver offered the condition as sufficient only, and some parts that clearly belong fail it.
+A part belongs to the mechanism when it sits inside the system, when changing the part changes the phenomenon, and when producing the phenomenon changes the part. The two interventions run in opposite directions, both are needed, and both must be about the same part. When one study changes a part and another study observes a part with the same name, that the two are one part has to be shown ([Names and Descriptions](/names/names-and-descriptions/)). The usual example is the worm *C. elegans*, which backs away when its head is tapped. A touch neuron that passes would do two things: silencing it would stop the reversal, and tapping the head would make it fire. A drug that stops the reversal passes only the first: it changes the phenomenon from outside and is not a component. Craver offered the condition as sufficient only, and some parts that clearly belong fail it.
 
 **Craver and Darden (2013): three interlevel experiments.** Craver and Lindley Darden describe the experiments that test the two directions. Interference experiments remove or block the part and watch the whole: lesions, knockouts, antagonists. Stimulation experiments drive the part and watch the whole: electrical stimulation, overexpression. Activation experiments run the other way: produce the phenomenon and watch whether the part changes. Each has a known way of failing. For the first:
 
@@ -45,6 +47,8 @@ Together the three ideas give four tests, each with a source and a known gap:
 | Sufficiency | Stimulate the part; the phenomenon appears | Craver and Darden (2013), stimulation experiments | The stimulation may spread to other parts, or the system may compensate for the added load |
 | Minimality | The model includes the parts that make a difference and no others | Craver and Kaplan (2020), "all and only the relevant parts" | Relevance is relative to the phenomenon chosen |
 | Specificity | Many states of the part map onto many states of the phenomenon | Woodward (2010) | A nonspecific cause is still a cause |
+
+In AI research, all four tests are usually read through a score. If removing a component lowers accuracy, the behavior may have failed, or something else that the score needs may have failed, such as following the answer format. An unrelated task in the same format separates the two.
 
 <details class="worked-example">
 <summary>Objections and replies</summary>
@@ -78,7 +82,7 @@ Together the three ideas give four tests, each with a source and a known gap:
 
 The author's evidence framework for mechanistic claims about neural networks, [Mechanistic Validity](https://mechanistic-validity.github.io/mechanistic-validity/), grades component claims against necessity, sufficiency, minimality and specificity, among other criteria, and draws on the four tests above.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: switching off one component at a time</summary>
@@ -129,6 +133,25 @@ An agent runs a genome-wide knockout screen in a cell model of a disease and rep
 **The three experiments.** The screen is an interference experiment and carries its caveats. No stimulation experiment was run, so whether G is sufficient is open. The expression data stand in for an activation experiment, with the by-product worry attached.
 
 **Distinctions among causes.** Knocking out G abolishes the phenotype, so G is necessary for it in this cell model. The screen does not say whether G is specific to this phenotype or necessary for the cell to do anything at all, and a gene whose loss kills the cell abolishes every phenotype. The report should say which.
+
+</details>
+
+<details class="worked-example">
+<summary>History of science: a memory with no single place</summary>
+
+In the 1920s the psychologist Karl Lashley tried to find where in the brain a rat keeps what it has learned. He trained rats to run a maze, removed parts of the cortex and tested the rats again. Small removals had little or no lasting effect. Larger ones damaged the habit, and the damage depended on how much cortex was removed and not on where. In the case of the maze, he reported,
+
+> equal amounts of destruction produce equal amounts of loss, regardless of locus within the cortex
+>
+> — [Lashley (1930), "Basic Neural Mechanisms in Behavior," *Psychological Review*](https://www.yorku.ca/pclassic/Lashley/neural.htm)
+
+**Mutual manipulability.** Removing enough of any part of the cortex changed the behavior, so by this half of the test every part belongs to the mechanism. The result does not say what each part contributes. Removing the visual area disrupted the maze habit even in rats that had been blind while they learned it, so that area was contributing something other than sight.
+
+**The three experiments.** Interference alone left two explanations open, and Lashley named both. The cells that store the habit may be scattered evenly through the cortex, or there may be no special cells for it at all. Removing tissue has the same effect in both cases.
+
+**Distinctions among causes.** Lashley also trained rats to tell a bright light from a dim one. That habit was lost when one area, the visual cortex, was removed, and survived the removal of any other. The same method found a specific part for one task and none for the other, so the result for the maze was not simply a failure of the method.
+
+A team that removes the components of a model one at a time, and finds that no single part matters more than another, is in a similar position. Repeating the test on a second task shows whether the method can find a specific part when there is one.
 
 </details>
 
@@ -184,3 +207,4 @@ Craver and Darden, *In Search of Mechanisms: Discoveries across the Life Science
 | [Craver, Glennan and Povich, "Constitutive Relevance & Mutual Manipulability Revisited," *Synthese* 199](https://link.springer.com/article/10.1007/s11229-021-03183-8) | 2021 | Philosophy of science | **Matched interlevel experiments**: constitutive relevance as causal betweenness |
 | [Yoshihara and Yoshihara, "'Necessary and sufficient' in biology is not necessarily necessary," *Journal of Neurogenetics* 32(2)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6510664/) | 2018 | Neuroscience | **Necessary and sufficient**: the experimental use of the words and their use in logic |
 | [Anderson and Sternberg, "A myopic view of 'necessity and sufficiency,'" *PeerJ Preprints*](https://peerj.com/preprints/27812/) | 2019 | Genetics and neuroscience | **Necessary and sufficient as shorthand** for removing and adding a gene's function |
+| [Lashley, "Basic Neural Mechanisms in Behavior," *Psychological Review* 37](https://www.yorku.ca/pclassic/Lashley/neural.htm) | 1930 | Psychology | **Amount and location**: a maze habit that depended on how much cortex was removed, and a visual habit that depended on where |

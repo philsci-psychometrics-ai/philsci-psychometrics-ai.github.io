@@ -1,15 +1,17 @@
 ---
 title: "Individuation"
-description: "How do you choose the parts to study? Simon on nearly decomposable systems, the mechanists on parts relative to a phenomenon, and Marr's three levels, read for AI research that studies neurons, heads, features and agents."
+description: "How does the way you divide a system into parts change what you conclude about it? Simon on nearly decomposable systems, the mechanists on parts relative to a phenomenon, and Marr's three levels, read for AI research that studies neurons, heads, features and agents."
 ---
 
-This page asks one question: **how do you choose the parts to study?**
+This page asks one question: **how does the way you divide a system into parts change what you conclude about it?**
 
-A neural network can be divided into neurons, layers, attention heads or learned features. A team of agents can be divided into agents, messages or steps. Each division gives a different list of parts, and a study usually takes one of them as given. Deciding what counts as one part is called individuation. This page covers three ideas from philosophy and cognitive science about how to do it:
+A neural network can be divided into neurons, layers, attention heads or learned features. A team of agents can be divided into agents, messages or steps. Each division gives a different list of parts, and a study usually analyzes only one of them. Deciding what counts as one part is called individuation. This page covers three ideas from philosophy and cognitive science about how to do it:
 
 1. **Near-decomposability: a part is a group whose members interact more with each other than with the rest.** Many complex systems are built from such groups, and they can be studied one group at a time (Simon, 1962).
 2. **Parts are relative to a phenomenon.** What counts as a part of a mechanism depends on what the mechanism is being asked to explain, and the system limits which divisions work (Kauffman, 1971; Craver, Tabery and Illari, 2024).
 3. **Levels of description: one system can be described by what it computes, how it computes it, and what carries it out.** A division into parts at one level need not match a division at another (Marr, 1982).
+
+The closest idea in [psychometrics](/fields/psychometrics/) is *local independence*: whether two answers are two pieces of evidence, or one counted twice.
 
 Whether a part, once chosen, belongs to a mechanism is the question of [Parts of a Mechanism](/mechanism/parts-of-a-mechanism/). When two cases count as the same kind of thing is the question of [Identity Criteria](/identity/identity-criteria/).
 
@@ -85,7 +87,7 @@ A part can be spread over several locations and still act as one.
 - **The mechanists** ask which phenomenon the parts are parts for, and whether a different phenomenon would divide the system differently.
 - **Marr** asks which level the parts belong to, and whether the evidence is about that level.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: no single head matters</summary>
@@ -118,6 +120,38 @@ Running the task with one agent replaced at a time, and with pairs replaced toge
 </details>
 
 <details class="worked-example">
+<summary>AI safety: forty harmless messages</summary>
+
+A company checks 10,000 messages from its assistant, one at a time, and finds 10 that give dangerous help. The report says that dangerous help is limited to 0.1% of messages. Later the company finds a person who obtained a complete dangerous procedure in 40 messages, spread over six conversations and two accounts. Each of the 40 had been judged harmless, and each was harmless when read alone.
+
+**Simon.** The message is the unit because the software stores messages. The way the messages depend on each other suggests a different unit. What one of these 40 messages contributes depends heavily on the others, even across conversations and accounts, and hardly at all on what other people were asking. By that test the person's whole project is the better unit, and it crosses the boundaries that the software drew.
+
+**The mechanists.** The unit depends on the phenomenon. To explain insults, one message is enough. To explain how a procedure was obtained over six conversations, it is the project. One rate per message cannot describe both.
+
+**Marr.** "Find out the third ingredient" is a step in the person's plan, and one step may take five messages. A complete list of messages is not a list of steps.
+
+All 40 judgments were right, and the procedure was still given away. Testers could try to collect a harmless "secret procedure" piece by piece. The company could then compare how often they are noticed by a checker that reads single messages, whole conversations, or everything that can be linked to one person, and how often each of these wrongly flags an ordinary user.
+
+</details>
+
+<details class="worked-example">
+<summary>AI safety: three safety filters from three companies</summary>
+
+Three safety filters, each of them an AI model, read every request to a chat assistant. A request goes through only if all three pass it. Each filter misses 10% of dangerous requests. The filters never see each other's decisions, and they were built by three different companies. The report says that they are independent, so only 0.1% of dangerous requests will get past all three. In a trial with 300 planted dangerous requests, 15 get past all three, which is 5%.
+
+**Simon.** The filters exchange nothing, so by their interactions they are three parts. That is correct, and it answers a different question from the report's. Parts that never interact can still fail together when they have something in common.
+
+**The mechanists.** The right count depends on the phenomenon. For a miss caused by an outage at one company, there are three parts, and the other two cover for it. For a miss caused by a kind of request that was rare in the text all three learned from, there may be close to one part, used three times.
+
+**Marr.** The three run on different models, so a description of what carries out the work counts three. The report's calculation depends on something else, which is what each filter can recognize. Models from different companies can learn from much of the same public text, and can come to recognize, and miss, the same things.
+
+The team could read the 15 requests that all three missed. If most of them mix two languages, a filter trained on such requests would help more than a fourth company's filter of the same kind.
+
+Test questions raise the same issue. Many statistical models of tests assume local independence: once ability is known, the answer to one question says nothing more about the answer to another. Twenty questions about one document can break the assumption, since one misreading affects them all. Counted as twenty separate pieces of evidence, they make a score look more precise than it is.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent dividing the brain into regions</summary>
 
 An agent is given recordings from 300 sites in the brain, made while people read. It groups the sites whose activity rises and falls together, finds twelve groups, and reports that reading is carried out by twelve parts of the brain.
@@ -127,6 +161,25 @@ An agent is given recordings from 300 sites in the brain, made while people read
 **The mechanists.** The recordings were made during reading. The same sites might form different groups while people listen to speech. The twelve are candidates for parts of the mechanism of reading.
 
 **Marr.** The groups are places, at the level of implementation. Calling one of them "the word recognizer" makes a claim about a step in the algorithm, and needs evidence about what that group contributes to recognizing words.
+
+</details>
+
+<details class="worked-example">
+<summary>History of science: six programs and one brain recording</summary>
+
+To study single neurons, neuroscientists place a probe in the brain and record voltage. The probe picks up many neurons at once, and the neuron that produced each signal is not observed. The recording has to be divided into units, each meant to be one neuron. Many laboratories did this by hand, and the result depended on who did it. Programs were written to make the division more accurate and automatic. In 2020 Alessio Buccino and colleagues ran six of these programs, called spike sorters, on the same recording. One found 187 units and another found 628.
+
+> Of the 2031 total detected units, all six sorters agree on just 33 of the units
+>
+> — [Buccino et al. (2020), "SpikeInterface, a Unified Framework for Spike Sorting," *eLife*](https://elifesciences.org/articles/61834)
+
+**Simon.** Neurons are separate cells, so the brain has clear parts at this level. The six lists show that a system can have clear parts while a measurement of the system leaves them uncertain.
+
+**The mechanists.** How much the disagreement matters depends on the phenomenon. If one unit is really two neurons, a study of what single neurons respond to may report one neuron that responds to two things. A study of the activity of the whole group may be affected less.
+
+**Marr.** A unit is meant to be a physical piece, one cell. What a program produces is a group of signals with a similar shape. The step from the group to the cell is an inference, and it needs its own evidence.
+
+The team then made a simulated recording of 250 neurons, so that the right answer was known. The programs disagreed again. Almost all of the false units had been found by only one program, and most of the real neurons by more than one. Agreement between programs that make different errors was evidence that a unit was real. It is weaker evidence when the programs share their errors, as the three safety filters do.
 
 </details>
 
@@ -166,6 +219,7 @@ Simon wrote about systems in general, and expected near-decomposability mainly i
 |---|---|---|---|
 | [Simon, "The Architecture of Complexity," *Proceedings of the American Philosophical Society* 106(6), pp. 467–482](https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/complexity-simon-62.pdf) | 1962 | Social science | **Near-decomposability**: subsystems whose internal interactions are stronger than the interactions between them |
 | [Craver, Tabery and Illari, "Mechanisms in Science," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/science-mechanisms/) | rev. 2024 | Philosophy of science | **Dividing mechanisms into parts**: a choice with perspectival and objective elements |
+| [Buccino et al., "SpikeInterface, a Unified Framework for Spike Sorting," *eLife* 9, e61834](https://elifesciences.org/articles/61834) | 2020 | Neuroscience | **Agreement between methods**: six programs divide one recording into different units |
 | Kauffman, "Articulation of Parts Explanation in Biology and the Rational Search for Them," in Buck and Cohen (eds.), *PSA 1970*, Reidel | 1971 | Philosophy of biology | **Different views of one system** give different parts |
 | Marr, *Vision*, W. H. Freeman | 1982 | Vision science | **Three levels**: computation, algorithm, implementation |
 | [Rescorla, "The Computational Theory of Mind," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/computational-mind/) | rev. 2024 | Philosophy of mind | Source of the passage from Marr |

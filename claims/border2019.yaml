@@ -1,0 +1,10 @@
+source:
+  citation: border2019
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6548317/
+  local: sources/border_2019_plain.txt
+claims:
+  set_no_better:
+    quotes:
+    - exact: As a set, depression candidate genes were no more associated with depression phenotypes than
+        noncandidate genes
+      section: Abstract

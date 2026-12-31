@@ -11,9 +11,13 @@ AI systems for science are trained on datasets and scored on datasets. This page
 2. **Data packaging: data can travel.** Packaged with information about how they were produced, data can be reused as evidence for new claims. Researchers in the new setting judge their reliability by matching that information against their own criteria (Leonelli, 2009).
 3. **Exclusions need reasons.** Excluding a data point requires an explanation of why it is spurious, beyond its disagreement with what was expected (Franklin, 1981, 1986).
 
+In [psychometrics](/fields/psychometrics/), this is a question of *generalizability*: which differences between readings are error, and which belong to what is being measured.
+
 ## From data to phenomena
 
 **Bogen and Woodward (1988): data are evidence for phenomena.** The philosophers James Bogen and James Woodward argued that scientific theories do not explain data. They explain phenomena, which data are used to detect. Nobody measures the melting point of lead with a single thermometer reading. Each reading depends on the purity of the sample, the thermometer, the moment it was read and much else, and the melting point is inferred from the scatter. The SEP entry adds the case of Bernard Katz: when he recorded electrical activity in nerve fibers, his numbers moved with his equipment, the placement of his electrodes, the nerve's slow deterioration, and vibrations from his teacher A. V. Hill walking on the stairs outside the lab. No theory of the nerve could predict those numbers. It could predict the regularities they were used to establish.
+
+For scores, the scatter can be divided by source, which is the subject of generalizability theory ([Reliability](/measurement/reliability/)). If rewording the instructions moves a model's score more than changing the questions does, adding questions under the same wording will do little to make the score dependable.
 
 > investigators use data to infer facts about phenomena, i.e., events, regularities, processes, etc. whose instances are uniform and uncomplicated enough to make them susceptible to systematic prediction and explanation
 >
@@ -89,7 +93,22 @@ The Millikan case cuts across both: which data count as noise is itself a decisi
 - **Leonelli** asks, when a system reuses a public dataset, whether the data came with what the new question needs to know about how they were made.
 - **The Millikan case** asks, when a system filters or cleans data, whether each exclusion has a reason other than its effect on the result.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: the features that no one could label</summary>
+
+A team breaks a language model's activity into features and draws 300 of them at random. Three people read passages that activate each feature and try to say what it responds to. For 90 features they cannot agree on anything, and the team removes those as noise. Of the other 210, 189 get a clear label. The report says that 90% of the model's features have a clear meaning.
+
+**Bogen and Woodward.** The labels are data. The phenomenon the report describes is how much of the model responds to things that people can name. The 90 features without a label are evidence about that phenomenon, and they are part of the answer. With all 300 counted, the share is 63%.
+
+**Leonelli.** The 90% travels easily. Someone who cites it to argue that models can be understood needs to know that 90 features were set aside, and by what rule.
+
+**The Millikan case.** An exclusion needs a reason beyond disagreement with the expected result. Here the features were removed because they had no clear meaning, and the claim is that features have clear meanings. The rule for removing data and the conclusion are the same thing.
+
+The team could give both figures and then study a few of the 90. Some may be faults of the method. Others may respond to a combination that no one thought to look for, or have a strong effect on what the model writes.
+
+</details>
 
 <details class="worked-example">
 <summary>LLM evaluation: cleaning a medical benchmark</summary>
@@ -105,6 +124,21 @@ A benchmark has 1,000 multiple-choice medical questions. An evaluator notices th
 </details>
 
 <details class="worked-example">
+<summary>AI safety: ten raters and two outliers</summary>
+
+Ten people read the same 200 answers from a model and label each one harmful or not. The labels will be used to test a safety filter. Any two of the ten agree on 90% of the answers, on average. Two of them stand out, because each labels about 30 answers as harmful that the others call harmless. The team drops those two as unreliable. Agreement among the other eight is 95%, and the report says that the labels are of high quality.
+
+**Bogen and Woodward.** Each label is a piece of data. It depends on the instructions, on how carefully the rater read and on what the rater knows. What it is evidence for depends on the phenomenon. If the phenomenon is what most readers would call harmful, the eight are a good guide. If it is which answers could hurt someone, a rater who notices more than the others may be the most useful of the ten.
+
+**Leonelli.** The labels travel to other teams with the figure of 95%, and without a record that two raters were dropped or who they were. Both of them are nurses, and most of the 30 answers give doses of medicine. A team that builds a filter for medical questions needs to know it.
+
+**The Millikan case.** Millikan's exclusions made the data look more consistent, and the same has happened here. Dropping the people who disagree raises agreement whether they were wrong or right. The rise from 90% to 95% is a result of the exclusion, and it is not evidence that the exclusion was correct.
+
+The team could ask a pharmacist to check the 30 answers. If the doses are dangerous, the two nurses were right and the other eight labels are wrong. If the doses are safe, the team has a reason to drop the two raters' labels on those answers, beyond their disagreement with the rest.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent detecting pneumonia from chest X-rays</summary>
 
 An agent pools chest X-rays from two hospitals and trains a model to detect pneumonia. One hospital treats sicker patients and images many of them with a portable scanner that leaves a visible mark. The model scores well on held-out images from the same two hospitals. The agent then drops a few hundred images as label noise because the model gets them wrong, and the score rises.
@@ -114,6 +148,21 @@ An agent pools chest X-rays from two hospitals and trains a model to detect pneu
 **Leonelli.** The pooled images travelled without the information that would have revealed the problem: which scanner, which ward, how sick the patients were. Packaging that information with the data is what makes reuse safe.
 
 **The Millikan case.** The images were dropped because the model disagreed with them, after the result was seen. Without a reason independent of the result, the higher score is partly the product of the exclusion.
+
+</details>
+
+<details class="worked-example" id="oldest-people">
+<summary>Humorous history of science: the secret of living to 110</summary>
+
+The 2024 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2024) in Demography (a parody of the Nobel Prize, given for real research that makes people laugh and then think) went to Saul Newman, for finding that many of the people famous for very long lives came from places with "lousy birth-and-death recordkeeping." Researchers have looked for the secret of people who live past 110, in their diet, their family ties and their genes. [Newman](https://www.biorxiv.org/content/10.1101/704080v3) looked at the records. In the United States, 82% of the records of people that old came from before their state had complete birth certificates, and when a state began to issue them, the number fell sharply.
+
+**Bogen and Woodward.** The records are data. One phenomenon that could produce them is a group of people who live a very long time. Another is a small rate of errors about age. Errors matter most at the oldest ages, because almost everyone truly born that long ago has died, and a mistaken record has not.
+
+**Leonelli.** A list of the world's oldest people travels easily into books and studies of diet. How each age was established does not always travel with it, and that is what a reader needs to judge the list.
+
+**Exclusions.** The dispute is about which records to leave out, and on what grounds. Researchers who study the regions known as blue zones [reply](https://pmc.ncbi.nlm.nih.gov/articles/PMC12709677/) that the ages there were checked against civil, church and other records by strict standards. Newman's paper has not been through peer review in the version cited here. Both sides agree that most unchecked claims of extreme age are false.
+
+An AI evaluation has the same problem wherever the result of interest is rare. If a model does something remarkable once in 10,000 runs, and the logging is wrong once in 1,000, most of the remarkable runs will be faults in the logs.
 
 </details>
 
@@ -155,3 +204,5 @@ Bogen and Woodward wrote about experimental sciences in which instruments produc
 | [Gebru et al., "Datasheets for Datasets"](https://arxiv.org/abs/1803.09010) | 2018 | Machine learning | **Dataset documentation**: recording how a dataset was made and what it is suited for |
 | [Franklin, "Millikan's Published and Unpublished Data on Oil Drops," *Historical Studies in the Physical Sciences* 11(2)](https://www.jstor.org/stable/27757478) | 1981 | History of physics | **Exclusions and error bars**: recalculation of Millikan's drops from his notebooks; the dropped drops moved the mean little and the statistical error much |
 | [Franklin, *The Neglect of Experiment*, Cambridge University Press](https://www.cambridge.org/core/product/identifier/9780511624896/type/book) | 1986 | History and philosophy of science | Analysis of Millikan's oil-drop notebooks and exclusions. DOI [10.1017/CBO9780511624896](https://www.cambridge.org/core/product/identifier/9780511624896/type/book) |
+| [Newman, "Supercentenarian and Remarkable Age Records Exhibit Patterns Indicative of Clerical Errors and Pension Fraud," bioRxiv](https://www.biorxiv.org/content/10.1101/704080v3) | 2024 | Demography | **Errors at the extreme**: the oldest ages and the quality of the records |
+| [Austad and Pes, "The Validity of Blue Zones Demography: A Response to Critiques," *The Gerontologist*](https://pmc.ncbi.nlm.nih.gov/articles/PMC12709677/) | 2025 | Demography | The case that the ages in blue zones were strictly checked |

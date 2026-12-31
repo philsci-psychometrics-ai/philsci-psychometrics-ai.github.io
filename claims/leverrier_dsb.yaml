@@ -1,0 +1,9 @@
+source:
+  citation: leverrier_dsb
+  url: https://mathshistory.st-andrews.ac.uk/DSB/Le_Verrier.pdf
+  local: sources/leverrier_dsb.txt
+claims:
+  exists:
+    quotes:
+    - exact: The Planet whose position you indicated really exists
+      section: Neptune

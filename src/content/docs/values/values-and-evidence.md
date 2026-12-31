@@ -11,6 +11,8 @@ AI systems for science do more than gather evidence. They report that a compound
 2. **The direct and indirect roles of values: values set the standard, not the answer.** Values may decide how much evidence is enough; they may not stand in for evidence (Douglas, 2000, 2009).
 3. **Transformative criticism: objectivity is a property of a community.** A method of inquiry is objective to the degree that it permits criticism that can transform scientific practice (Longino, 1990).
 
+In [psychometrics](/fields/psychometrics/), this is a question of *standard setting*: where to put the line between pass and fail, given what each mistake costs.
+
 ## From error costs to criticism
 
 **Rudner (1953) and Hempel (1965): inductive risk.** The philosopher of science Richard Rudner argued that scientists, as scientists, accept and reject hypotheses, and that no hypothesis is ever certain. Whether to accept one therefore depends on what a mistake would cost. The decision is
@@ -95,7 +97,26 @@ The entry notes that the values then sit in how the community sets its standards
 - **Douglas** asks where values entered the analysis, and whether any of them did the work of evidence.
 - **Longino** asks who was able to criticize the result before it was used, and whether criticism could change it.
 
-The examples are hypothetical.
+In testing, the point on a scale that separates pass from fail is called a cut score, and choosing it is called standard setting. Mistakes are most likely for those whose true scores are close to the cut ([AERA, APA and NCME, 2014, p. 40](https://www.testingstandards.net/open-access-files.html)). A report that a model passed can say what the cut score was, who chose it and why, and how often a repeat of the test would give the same decision.
+
+The examples are hypothetical, except the one from television.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: no sign of a hidden goal</summary>
+
+Before a model is released, an interpretability team spends two weeks looking inside it for signs that it is pursuing a goal it does not disclose. Three methods find nothing. The report says that there is no evidence of a hidden goal, and the company treats the question as settled.
+
+**Rudner and Hempel.** Two errors are possible: raising an alarm about a model that has no hidden goal, and releasing one that has. If the second would do more harm, more evidence is needed before the search can stop. The team had tried the same methods on five practice models that were given a hidden goal on purpose, and found it in three. A search that misses two in five is weak support for a costly decision.
+
+**Douglas.** The cost of a miss is a proper reason to ask for more evidence. The release date is not a reason to read the evidence as stronger than it is. Two weeks may have been all the time there was, and the report can say so.
+
+**Longino.** The team works for the company that built the model, and chose the methods and the practice models. Criticism that could change the conclusion would have to come from people with access to the model, other methods and no part in the release.
+
+The report could say what was found in terms a reader can use: "Three methods found no hidden goal. On practice models the same methods found three of five." Who decides whether that is enough is then a separate and visible question.
+
+**In published work.** [Marks and colleagues (2025)](https://arxiv.org/abs/2503.10965) trained a model to have a hidden goal and asked four teams to find it. Three of the four did.
+
+</details>
 
 <details class="worked-example">
 <summary>AI safety: deciding that a model gives no dangerous help</summary>
@@ -111,6 +132,21 @@ Before a release, evaluators test whether a model helps people with a dangerous 
 </details>
 
 <details class="worked-example">
+<summary>Agent evaluation: does asking a question count as failing?</summary>
+
+Two office agents are each given the same 100 tasks, some of them unclear. Agent A completes 62, stops to ask the user a question on 25 and does the wrong thing on 13. Agent B never asks. It completes 74 and does the wrong thing on 26. The benchmark counts a question as a failure, and the report says that agent B is better, 74 to 62.
+
+**Rudner and Hempel.** Whether to accept that agent B is better depends on what each kind of error costs. The scoring rule makes a question as costly as a wrong action. Where a wrong action is a payment to the wrong person, few users would agree. Agent B does the wrong thing twice as often as agent A, and the score does not show it. The report does not defend that trade, which is built into the scoring rule.
+
+**Douglas.** The rule can be defended. If the agent works overnight, with no one to answer, a question is of little use. That is a value setting the standard, which is a legitimate role. Suppose the team says that agent A "would have got those 25 wrong anyway," because it wants an agent that works alone. Then a preference has taken the place of evidence, since no one answered the questions to find out.
+
+**Longino.** The people affected by the rule are those who would be interrupted and those who would correct the wrong actions. To criticize it they need to see all three counts, and they need a way to have the rule changed. A published score of 62 does not show them what there is to criticize.
+
+The value judgment here was made before any evidence was weighed, in the choice of what counts as a failure. Answering agent A's 25 questions and letting it finish would show what they were worth. If 20 of those tasks then succeed, agent A completes 82.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent assessing a drug-safety signal</summary>
 
 An agent searches a database of adverse-event reports for a signal that a marketed drug causes liver injury. The association it finds does not reach its significance threshold, and it reports no evidence of harm.
@@ -120,6 +156,21 @@ An agent searches a database of adverse-event reports for a signal that a market
 **Douglas.** Values also entered earlier: which reports were coded as liver injury, how duplicate reports were handled, which comparison drugs were used. Choosing a stricter standard of evidence because missed harms are serious is the legitimate role. Treating the manufacturer's interest in the drug as a reason to discount the reports would be the illegitimate one.
 
 **Longino.** If the analysis is checked only by the system that ran it, no one outside could criticize the coding or the threshold. Pharmacologists, regulators and clinicians reviewing the analysis, with the means to change its conclusion, are what her account requires.
+
+</details>
+
+<details class="worked-example" id="science-is-a-liar">
+<summary>Humorous pop culture: science is a liar sometimes (pessimistic induction)</summary>
+
+In the [same episode](/causation/actual-causation/#cereal-defense) of [*It's Always Sunny in Philadelphia*](https://www.imdb.com/title/tt2501838/) as the trial over the cereal, Mac sets out to show that believing in evolution is no better than believing in the saints. He makes two arguments.
+
+The first is that "science is a liar sometimes." Aristotle was the smartest man on the planet, and he was wrong. Galileo corrected him and was wrong about the tides. Newton was a genius and tried to turn metal into gold. Mac concludes that the scientists of today are not to be trusted either. Philosophers call this kind of argument the [pessimistic induction](https://plato.stanford.edu/entries/scientific-realism/#PessIndu).
+
+The second is better. Dennis says that there are fossil records. Mac asks whether Dennis has seen them, or gone through the data himself. He has not. He is taking the word of people he has never met, Mac points out, as Mac does with the saints. Dennis has no answer, and two of the others are no longer sure about evolution.
+
+Mac is right on both counts, up to a point. Scientists have often been wrong, and nearly everyone who believes them is relying on trust. What he leaves out is how the mistakes on his list came to light. Other scientists found them, in public, with evidence that anyone trained to do so could check. On Longino's account that is where the objectivity of science comes from. It does not require that scientists be right, or that Dennis dig up a dinosaur. It requires that criticism be possible, and that it can change what people believe.
+
+The same question can be put to an AI system that gives an answer with sources. Hardly anyone will check them all. What matters is whether they could be checked, whether anyone does, and whether a mistake that is found gets corrected.
 
 </details>
 

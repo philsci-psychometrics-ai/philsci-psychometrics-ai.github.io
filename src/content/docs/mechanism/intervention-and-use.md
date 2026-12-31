@@ -1,15 +1,17 @@
 ---
 title: "Intervention and Use"
-description: "Does a knockout show that the system uses the part? Hall on dependence and production, Waters on actual difference makers, and Ritchie, Kaplan and Klein on decoding, read for machine learning research that reports what a component does."
+description: "Does removing a part show that the system uses it? Hall on dependence and production, Waters on actual difference makers, and Ritchie, Kaplan and Klein on decoding, read for machine learning research that reports what a component does."
 ---
 
-This page asks one question: **does a knockout show that the system uses the part?**
+This page asks one question: **does removing a part show that the system uses it?**
 
 Remove a component and the output changes. The sentence that reports this usually says more: that the system relies on the component when it runs on its own. The two can come apart, and the gap between them has a philosophy. This page covers three ideas from the philosophy of science that mark it:
 
 1. **Dependence and production: needing a part and being brought about by it are different relations.** That the effect would not have happened without the part is one relation; that the part brought the effect about is another (Hall, 2004).
 2. **Potential and actual difference makers: what could change the outcome is not always what does.** A part that would change the outcome if you changed it is one thing; a part whose variation accounts for the variation that actually occurs is another (Waters, 2007).
 3. **The decoder's dictum is false: decodable is not used.** That you can read a variable off a part's activity does not show that anything downstream reads it (Ritchie, Kaplan and Klein, 2019).
+
+The closest idea in [psychometrics](/fields/psychometrics/) is *the causal account of validity*: whether the thing a measure is named for produces the result, or only goes with it.
 
 ## From a knockout to a role
 
@@ -63,7 +65,7 @@ They argue that it is false, and that decodability is a poor guide to what the a
 - **Actual difference makers** ask which population the claim is about and whether the component varies in it. A component that would change the outcome if edited, and never varies in the data, is a potential difference maker and no part of the explanation of the variation that occurs.
 - **Decodability** asks who the reader is. A probe, a decoder or an explanation written from a component's activity shows that a variable is present there. Whether the system reads it is a separate question with a separate test.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: a component that seems to look up capitals</summary>
@@ -89,9 +91,41 @@ A team trains a probe on a model's internal activity to tell honest answers from
 
 **Actual difference makers.** In the test set, honest and deceptive conversations differ because of an instruction to lie. The probe may be reading the instruction. In deployment no one gives that instruction. Deceptive answers there have some other cause, which the test set did not include. They may also be rare. If one answer in a hundred is deceptive, a probe that is right 95% of the time raises about five false alarms for each deceptive answer it catches.
 
+A probe is a test, and this evidence is a comparison of known groups. The psychologists Lee Cronbach and Paul Meehl accepted such comparisons as evidence, and warned that too close a match with the groups suggests the test is partly invalid, because it is meant to measure something other than membership of the group ([1955](https://psychclassics.yorku.ca/Cronbach/construct.htm)). A probe that separates instructed lies almost perfectly may be reading the instruction.
+
 **Decodability.** The probe shows that the two kinds of conversation can be told apart from the model's activity. Whether the model uses that information when it answers is a separate question.
 
 The report can say that the probe separates instructed lies from honest answers. Detection of deception in deployment was not tested.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: does the assistant use its sources?</summary>
+
+An assistant is given a web page with each of 500 questions, and it answers with a link to the page. In 96% of cases an evaluator can find the answer on the page. The team then removes the pages, and 80% of the answers stay the same. Half of the team says that the 96% shows that the assistant uses its sources. The other half says that the 80% shows that it mostly does not.
+
+**Dependence and production.** Removing the page tests dependence, and 80% of the answers do not depend on it. The assistant may also know those answers from training. When the page is there, the answer may still come from the page, with memory ready to supply it otherwise. The second half of the team has not shown that the pages go unused.
+
+**Actual difference makers.** This idea asks what differed among the cases that actually occurred, and whether it accounts for the differences in the answers. On the 400 questions whose answers did not change, the page and the assistant's memory seem to agree, so those questions cannot show which one the answers follow. In questions about recent events, pages say things that the assistant could not have learned. Differences between pages may account for differences between answers there.
+
+**Decodability.** The 96% shows that a reader can find the answer on the page, and the reader is the evaluator. A link that was added after the answer was written would pass the same check.
+
+Both halves of the team measured correctly and concluded too much. The next test leaves the page in place and changes one fact on it, such as a date. If the answer gives the new date, the assistant took it from the page.
+
+</details>
+
+<details class="worked-example">
+<summary>Agent evaluation: the agent's notes to itself</summary>
+
+An agent writes a plan in a notes file and reads the file before every step. With the file it completes 70% of long tasks. When the file is emptied halfway through, it completes 40%. A person who reads the notes can say what the agent will do next 95% of the time. The report says that the agent follows its plan, and that good planning is why it succeeds.
+
+**Dependence and production.** Success depends on the file. The file may help without guiding anything. A list of finished steps would keep the agent from doing them twice, as Hall's guard keeps the lights on by stopping a vandal. The agent would be choosing its steps in some other way.
+
+**Actual difference makers.** This idea asks what differed among the runs that actually took place. Every ordinary run has a notes file, so having one cannot explain why 70% succeed and 30% fail. What the files say does differ. To test whether that matters, the team can rerun a task that the agent failed, several times with its own plan and several times with the plan from a successful run.
+
+**Decodability.** The evaluator can read the next step in the notes. The agent also has a record of everything it has done, and it may choose its next step from that record.
+
+Having notes can be needed for success and still explain none of the difference between success and failure. Two tests would help. One replaces the notes with a bare list of finished steps. The other changes one line of the plan to a different, equally sensible step, and watches which step the agent takes.
 
 </details>
 
@@ -107,6 +141,29 @@ An agent is given a trained model of a cell's response to perturbations and aske
 **Decodability.** The probe shows that drug class is present in M's activity. That the rest of the model reads it from M is the claim, and the probe is the agent's reader, not the model's.
 
 The right report is that the prediction depends on M under ablation, and that drug class is decodable from M; whether the model uses M for drug class on its ordinary inputs was not tested.
+
+</details>
+
+<details class="worked-example" id="donkey-kong">
+<summary>Humorous history of science: the Donkey Kong transistor</summary>
+
+In an old joke, a scientist gives a frog treats until it learns to jump whenever someone shouts "Jump!" Then the scientist removes the frog's legs and shouts again. The frog does not move, and the scientist writes down that a frog without legs is deaf. In 2017 Eric Jonas and Konrad Kording made the same kind of mistake on purpose. They took a computer chip whose workings are completely known, the one in an early video game console, and studied it as neuroscientists study a brain. In a simulation they removed its 3,510 transistors one at a time and checked whether three games would still start. Some transistors stopped one game and not the other two, so by the usual reasoning
+
+> perhaps there is a Donkey Kong transistor or a Space Invaders transistor
+>
+> — [Jonas and Kording (2017), "Could a Neuroscientist Understand a Microprocessor?," *PLoS Computational Biology*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268)
+
+There is not. Each transistor does a small part of some simple operation, such as adding two numbers, and the games use those operations differently.
+
+**Dependence and production.** The game did depend on the transistor, as the jump depended on the legs. That says the game would not start without it. It does not say what the transistor contributes, and "it produces Donkey Kong" is the wrong answer.
+
+**Difference makers.** Removing one of these transistors would make a difference to the game. In a working chip none of them is ever missing, so they do not account for why one game is on the screen and not another. The cartridge does.
+
+**Decodability.** The authors also tried methods that read information from the chip's activity. They found patterns, some of them real, and the patterns did not show how the chip works.
+
+They had a predecessor. In ["Can a Biologist Fix a Radio?"](https://www.cmu.edu/biolphys/deserno/pdf/can_a_biologist_fix_a_radio.pdf) (2002), the biologist Yuri Lazebnik imagined his colleagues pulling parts out of a radio to see which ones stop the music. One team finds a long metal rod and names it the Most Important Component. A rival team finds another part and names it the Really Important Component. They argue until someone finds the switch between the two, which becomes the Undoubtedly Most Important Component. A reader who knows radios can work out that they have found the antennas for two kinds of station.
+
+Switching off the parts of a language model one at a time is the same experiment. When a part turns out to matter for one task, the next question is what it does on all the others.
 
 </details>
 
@@ -164,3 +221,5 @@ The *Stanford Encyclopedia of Philosophy* entry ["Counterfactual Theories of Cau
 | [McGrath et al., "The Hydra Effect: Emergent Self-Repair in Language Model Computations"](https://arxiv.org/abs/2307.15771) | 2023 | Machine learning | **Self-repair**: another layer compensates when one is ablated |
 | [Elazar, Ravfogel, Jacovi and Goldberg, "Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals," *Transactions of the Association for Computational Linguistics* 9](https://arxiv.org/abs/2006.00995) | 2021 | Natural language processing | **Decodable is not used**: a test that removes the property and measures the change in behavior |
 | [Menzies and Beebee, "Counterfactual Theories of Causation," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/causation-counterfactual/) | rev. 2024 | Philosophy | The preemption cases behind the two concepts |
+| [Jonas and Kording, "Could a Neuroscientist Understand a Microprocessor?," *PLoS Computational Biology* 13(1)](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268) | 2017 | Neuroscience | **Methods tested on a known system**: removing parts of a chip finds dependence and not function |
+| [Lazebnik, "Can a Biologist Fix a Radio? Or, What I Learned While Studying Apoptosis," *Cancer Cell* 2(3); reprinted 2004](https://www.cmu.edu/biolphys/deserno/pdf/can_a_biologist_fix_a_radio.pdf) | 2002 | Biology | **An essential part is not yet an explanation**: a satire of removing components |

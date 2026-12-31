@@ -1,0 +1,10 @@
+source:
+  citation: beal2006
+  url: https://liaolab.com/wp-content/uploads/2020/10/2006Beal_etal.pdf
+  local: sources/beal2006.txt
+claims:
+  dead_fish:
+    quotes:
+    - exact: a body can follow at a distance or even catch up to another upstream body without expending
+        any energy of its own
+      section: text

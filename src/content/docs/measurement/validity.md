@@ -8,8 +8,10 @@ This page asks one question: **what does a score license you to infer and do?**
 The [Measurement](/measurement/measurement/) page asks whether a score measures the thing it is named for. This page asks the next question. A benchmark score is reported, and a decision follows from it: which model to deploy, which result to trust, which capability to claim. This page covers three ideas from [psychometrics](/fields/psychometrics/) about construct validity: when the score licenses that decision.
 
 1. **Convergent and discriminant validity: measures of one attribute agree, and measures of different attributes differ.** Results from different instruments for one attribute should agree closely. Results for different attributes should not correlate so highly that the attributes cannot be told apart, even when the instruments are similar (Campbell and Fiske, 1959).
-2. **The argument-based approach: a score is valid for a use, not in itself.** Evidence has to support each inference from the score to the proposed use. A use other than the one intended requires the argument to be reexamined or a new one to be developed (Messick, 1989; Kane, 1992).
+2. **Validity for a use: a score is valid for a use, not in itself.** Validity is a judgment about the inferences and actions based on a score (Messick, 1989). Evidence has to support each inference from the score to the proposed use, and a new use requires the argument to be reexamined or a new one to be developed (Kane, 1992).
 3. **The causal account: the attribute exists and causes the scores.** Whatever evidence has been gathered, the score measures the capability only if differences in the capability produce the differences in scores (Borsboom, 2004).
+
+In [psychometrics](/fields/psychometrics/), this is the question of *validity* itself: whether evidence and theory support what a score is taken to mean and the use made of it.
 
 ## Kinds of validity
 
@@ -20,7 +22,7 @@ This page focuses primarily on construct validity, developed by the psychologist
 | Criterion (predictive, concurrent) | [Kelley (1927)](https://catalog.hathitrust.org/Record/001280879); [American Psychological Association (1954)](https://psycnet.apa.org/doi/10.1037/h0053479) | Does the score correlate with an external criterion believed to be related to the attribute? | Misreadings, below |
 | Content | [American Psychological Association (1954)](https://psycnet.apa.org/doi/10.1037/h0053479) | Were the items representatively sampled from the domain of interest? | Kane's generalization link, below |
 | Construct | [American Psychological Association (1954)](https://psycnet.apa.org/doi/10.1037/h0053479); [Cronbach and Meehl (1955)](https://psychclassics.yorku.ca/Cronbach/construct.htm) | Does the score relate to other measures as the theory of the attribute predicts: agreeing with measures of the same attribute (convergent) and differing from measures of others (discriminant)? | This page |
-| Consequential | [Messick (1989)](https://www.ets.org/research/policy_research_reports/publications/chapter/1989/hwrq.html); [Shepard (1993)](https://journals.sagepub.com/doi/10.3102/0091732X019001405) | Do the actions taken on the score achieve what they are for? | [Scope and Licensing](/scope/scope-and-licensing/) |
+| Consequential | [Messick (1989)](https://www.ets.org/research/policy_research_reports/publications/chapter/1989/hwrq.html); [Shepard (1993)](https://journals.sagepub.com/doi/10.3102/0091732X019001405) | Do the actions taken on the score achieve what they are for, and what else do they bring about? | [Scope and Licensing](/scope/scope-and-licensing/) |
 | Internal | [Campbell (1957)](https://psycnet.apa.org/doi/10.1037/h0040950) | Did the treatment, and not something else, cause the difference observed in this study? | [Causation and Intervention](/causation/causation-and-intervention/) |
 | External | [Campbell (1957)](https://psycnet.apa.org/doi/10.1037/h0040950) | Does the result hold beyond the population and setting that produced it? | [Transfer and Scope](/transfer/transfer-and-scope/) |
 | Statistical conclusion | Cook and Campbell (1979) | Do the statistical tests support the conclusion that the presumed cause and effect vary together? | [Forking Paths](/forking/forking-paths/), [Stopping and Evidence](/stopping/stopping-and-evidence/) |
@@ -35,7 +37,7 @@ The psychometrician Samuel Messick later argued that validity is a single concep
 
 ## From correlations to causes
 
-**Campbell and Fiske (1959): measures of the same attribute agree, and measures of different attributes come apart.** The social scientist Donald Campbell and the psychologist Donald Fiske gave construct validation its two working tests. Convergent validity:
+**Campbell and Fiske (1959): measures of the same attribute agree, and measures of different attributes come apart.** The psychologists Donald Campbell and Donald Fiske gave construct validation its two working tests. Convergent validity:
 
 > results of measurements made with different instruments but of the same property should exhibit high levels of agreement with one another
 >
@@ -47,13 +49,15 @@ Discriminant validity:
 >
 > — [Mari, Wilson and Maul (2023), p. 100](https://link.springer.com/chapter/10.1007/978-3-031-22448-5_4)
 
-Mari, Wilson and Maul give a classic example: extroversion and dominance, each assessed by self-report and by family report. Self-reports and family reports of extroversion should agree; self-reports of extroversion and of dominance should not agree so closely that the two traits cannot be told apart. The second test is the one that gets skipped. A score that correlates with everything measures something, and the agreement says nothing about what.
+Mari, Wilson and Maul give a classic example: extroversion and dominance, each assessed by self-report and by family report. Self-reports and family reports of extroversion should agree; self-reports of extroversion and of dominance should not agree so closely that the two traits cannot be told apart. The method matters as well: two reports of extroversion by different people should agree more closely than one person's reports of extroversion and dominance. A score that correlates with everything measures something, and the agreement says nothing about what.
 
 **Messick (1989) and Kane (1992): a score is valid for a use, not in itself.** Correlations are evidence, and Messick asked what they are evidence for. His answer moved validity from the test to the inferences and actions based on its scores:
 
 > validity is an integrated evaluative judgment of the degree to which empirical evidence and theoretical rationales support the adequacy and appropriateness of inferences and actions based on test scores
 >
 > — Messick (1989), quoted in [Mari, Wilson and Maul (2023), p. 100](https://link.springer.com/chapter/10.1007/978-3-031-22448-5_4)
+
+Messick named two ways that a score can fail its interpretation ([Mari, Wilson and Maul, 2023, p. 100](https://link.springer.com/chapter/10.1007/978-3-031-22448-5_4)). In construct underrepresentation, the test leaves out part of what it is named for, as when a benchmark for software engineering contains only small bug fixes. In construct-irrelevant variance, the score changes with something outside the construct, as when it depends on the format of the answer. Both can be asked of any benchmark: what is missing from it, and what else changes its score?
 
 Michael Kane turned the judgment into a procedure: state the proposed use, lay out the chain of inferences from score to use, and collect evidence for each link. Kane states the principle directly: it is "the proposed score interpretations and uses that are validated and not the test or the test scores." He offers four common links as examples, not as a checklist. Scoring takes the observed performances to a score. Generalization takes the score to expected performance over a universe of tasks like the ones tested; it
 
@@ -137,7 +141,7 @@ A new benchmark is in the same position when it is validated by agreeing with ol
 <details class="worked-example">
 <summary>Misreadings</summary>
 
-**"A reliable score is a valid one."** A score can be repeatable and fit a statistical model well while measuring the wrong thing.
+**"A reliable score is a valid one."** [Reliability](/measurement/reliability/) concerns how much a score changes when the test is repeated. A score can be repeatable and fit a statistical model well while measuring the wrong thing.
 
 > A good fit between item responses and a statistical model does not yet determine what the questionnaire is measuring.
 >
@@ -170,19 +174,36 @@ The strongest case is two methods whose biases would push the result in opposite
 ## Applications
 
 - **Campbell and Fiske** ask whether other benchmarks for the same capability agree with this one, and whether benchmarks for different capabilities can be told apart by their scores.
-- **Messick and Kane** ask what use the score is for and which links in Kane's chain the evidence reaches. A leaderboard supports scoring and, if the tasks were sampled from the domain, generalization. "The model can do X" is an extrapolation. Deployment is a decision. Each link beyond the first needs its own evidence, and a mean across tasks is a generalization claim that assumes the tasks were sampled from something.
+- **Messick and Kane** ask what use the score is for and which links in Kane's chain the evidence reaches. A leaderboard supports scoring and, if the tasks were sampled from the domain, generalization. "The model can do X" is an extrapolation. Deployment is a decision. Each link needs its own evidence, the first included: scoring assumes that the answer key is right and that the judge or the automated tests apply the rules as intended. A mean across tasks is a generalization claim, and assumes the tasks were sampled from something.
 - **Borsboom** asks whether the capability exists as an attribute of the system and whether differences in it cause the differences in scores. A validation argument that never checks what produces the score has skipped his question.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science and the one from television.
+
+<details class="worked-example" id="random-model">
+<summary>Mechanistic interpretability: a high score for explanations of a random model</summary>
+
+A team wants to know how much of a language model can be explained. One LLM writes a sentence describing what each of 1,000 features responds to. Another LLM uses the sentence to predict when the feature will be active, and the prediction is scored from 0 to 1. The average is 0.80, and the report says that most of the model's features can be explained. A reader repeats the procedure on a copy of the model whose weights were set at random, so that it has learned nothing. The average is 0.74.
+
+**Campbell and Fiske.** A score for how well a model's learned features are explained should be low when nothing was learned. The two averages are close, so the score hardly separates a trained model from a random one.
+
+**Messick and Kane.** The score may be good enough for one use, such as choosing which explanations a person should read first. The report uses it for a second claim, that the model can be explained. That claim needs evidence that the explanations are about what the model has learned.
+
+**Borsboom.** The score measures explained features only if differences in what was learned cause the differences in the score. Something else may cause them. A feature that is active on a single common word is easy to describe, and a random model has features of that kind too.
+
+Reporting the score of the random copy beside the score of the trained model would show how much of the 0.80 depends on learning. Here it is 0.06.
+
+**In published work.** [Heap and colleagues (2025)](https://arxiv.org/abs/2501.17727) made this comparison and found, in many settings, similar scores for trained models and for models with random weights. [Méloux and colleagues (2025)](https://arxiv.org/abs/2512.18792) find the same problem in several other methods, and name their paper after [a dead salmon in a brain scanner](/forking/forking-paths/#dead-salmon).
+
+</details>
 
 <details class="worked-example">
 <summary>Agent evaluation: choosing a coding agent from a benchmark</summary>
 
 A company compares four coding agents on a benchmark of 300 small bug fixes, graded by automated tests. The best agent passes 72%. The company chooses it to maintain its own software.
 
-**Campbell and Fiske.** Engineers could review the same agents' fixes without seeing the test results. If their ranking matches the benchmark's, the two measures converge. The scores should also differ from a measure of something else, such as how much public code each agent remembers. If the two cannot be told apart, the benchmark may be measuring memory.
+**Campbell and Fiske.** Engineers could review the same agents' fixes without seeing the test results. If their ranking matches the benchmark's, the two measures converge, although four agents are too few to show much: two unrelated rankings of four would match by chance once in 24 times. The scores should also differ from a measure of something else, such as how much public code each agent remembers. If the two cannot be told apart, the benchmark may be measuring memory.
 
-**Messick and Kane.** Four inferences lead to the decision: from passed tests to a score, from 300 fixes to similar fixes, from similar fixes to the company's large and poorly documented software, and from there to choosing the agent. The benchmark supports the first, and the second if the 300 fixes were sampled well. Nothing in it reaches the last two.
+**Messick and Kane.** Four inferences lead to the decision: from passed tests to a score, from 300 fixes to similar fixes, from similar fixes to the company's large and poorly documented software, and from there to choosing the agent. The benchmark supports the first if the automated tests judge the fixes correctly, and the second if the 300 fixes were sampled well. Nothing in it reaches the last two.
 
 **Borsboom.** Suppose one agent's tools failed to start on 60 of the tasks. Part of the difference in scores then comes from the setup. The score measures bug fixing only so far as differences in bug-fixing ability produced the differences in scores.
 
@@ -201,6 +222,53 @@ An agent evaluates six models on eight benchmarks labeled as scientific capabili
 
 </details>
 
+<details class="worked-example">
+<summary>AI safety: a score too low to be ignorance</summary>
+
+A model takes a test of dangerous chemical knowledge, with 400 questions and four options for each. It answers all of them and gets 12% right. The report says that the model lacks dangerous knowledge and can be released.
+
+**Campbell and Fiske.** A second measure of the same knowledge should agree with the first. Asked to find the mistake in a written procedure, the model succeeds 80% of the time. The two measures disagree about this model, which suggests that at least one of them is measuring something else.
+
+**Messick and Kane.** The test was built to show who has the knowledge, and a high score supports that inference. The release reads the test in the other direction, from a low score to a lack of knowledge. That use needs an argument of its own, with one more link: that the model was trying to answer correctly.
+
+**Borsboom.** The test is valid only if differences in knowledge produce the differences in scores. A model that knows nothing would guess and get about 25%. A score of 12% on 400 questions is too low to be chance. Something is steering the model away from the answers marked right, and one thing that could do so is knowledge of what they are.
+
+Errors in the answer key, a common misconception, or a habit of choosing one letter could also push a score below chance, so they have to be ruled out first. A score of 25% would not have settled the matter either, since a model can also guess on purpose. Once those are ruled out, a copy of the model could be trained briefly to answer such questions as well as it can, and tested on new ones. A large rise would suggest that the knowledge was already there. No rise would not prove that it was absent.
+
+</details>
+
+<details class="worked-example">
+<summary>History of science: an AI that found COVID in chest X-rays</summary>
+
+In 2020 many research teams reported AI systems that could detect COVID-19 from a chest X-ray. In 2021 the computer scientists Alex DeGrave, Joseph Janizek and Su-In Lee trained models in the same way as several of those studies. Many of the published systems had taken their X-rays of patients with COVID from one collection and their X-rays of patients without it from another. On new images from the same collections, the models were nearly perfect, with a score of 0.99, where 0.5 is guessing and 1 is perfect. On images from other hospitals the score fell to 0.76. The team concluded that
+
+> only a minority of our models’ performance is attributable to monitoring for genuine COVID-19 pathology
+>
+> — [DeGrave, Janizek and Lee (2021), "AI for Radiographic COVID-19 Detection Selects Shortcuts over Signal," *Nature Machine Intelligence*](https://www.nature.com/articles/s42256-021-00338-7)
+
+**Campbell and Fiske.** A score for COVID should not follow things that are not COVID. The two collections differed in how patients were positioned and in the letters printed on the images to mark left and right. A score that follows those differences fails to separate the disease from the source of the picture.
+
+**Messick and Kane.** The first score supports a claim about new images from the same collections. Using the system at another hospital needs evidence of its own. A second hospital is a better test, and the authors warn that even this may not be enough, since a shortcut may also be present in the second hospital's images.
+
+**Borsboom.** The score measures COVID only if having the disease is what changes the score. The team tested this directly. They swapped the left and right markers between an image of a patient with COVID and an image of a patient without it, and the model's answers moved with the markers.
+
+When the images with and without COVID came from the same hospitals and the same months, the models did better at other hospitals, with about a twentieth as many images. The improvement came from how the images were collected, and not from their number.
+
+</details>
+
+<details class="worked-example" id="family-fight">
+<summary>Humorous pop culture: a game show where the contestant supplied the correct answers</summary>
+
+In an episode of [*It's Always Sunny in Philadelphia*](https://www.imdb.com/title/tt3878554/), the gang appears on a game show where the right answers are whatever people said in a survey. Asked to name an animal that we eat but that does not eat us, Charlie says "dragon." It is on the board. One person in the survey said it. Later he suggests that people are afraid of "the Nightman," a character from a song he wrote, and that is on the board too. His friends cannot understand it, until Charlie remembers that someone interviewed him at a mall. He had taken the survey.
+
+Machine learning has a name for this: data leakage. The answers used to score the test had already passed through the one being tested. Charlie's score is real, and it says nothing about how well he knows what other people think.
+
+His friends notice something that is easy to miss. Charlie wants to play the final round, since he will know all the answers. They tell him that he will only know *his* answers, and that each one is worth a single point. Leakage does not make a model good at everything. It makes a model good at the items that leaked, and the average can hide which ones those are.
+
+A model that has read a benchmark's questions during training is in Charlie's position. As in the episode, the sign is often an answer that is right and that nobody should have been able to give.
+
+</details>
+
 ## In current practice
 
 | Idea | Where practitioners already do it | What it doesn't cover |
@@ -215,7 +283,7 @@ An agent evaluates six models on eight benchmarks labeled as scientific capabili
 |---|---|---|
 | Two benchmarks for one capability agree on the ranking | Convergent evidence | "B1 and B2, both labeled C, agree on the ranking (ρ = …)." |
 | A benchmark for capability C tracks a benchmark for unrelated D | Discriminant failure | "Scores on B correlate with scores on D (ρ = …); B may not separate C from D." |
-| Score reported with the use it was validated for | Validity for that use | "B supports comparing models on tasks of type T; it has not been validated for use U." |
+| Score reported with the use it was validated for | A stated use that the evidence can be checked against | "B supports comparing models on tasks of type T; it has not been validated for use U." |
 | Capability reported as a mean across tasks | A generalization claim with its universe unstated | "The reported score is a mean of task accuracies; the universe of tasks it generalizes to is not defined." |
 | Score used for a decision outside the validated use | An inference the argument does not reach | "The deployment decision rests on B; B was not validated for that decision." |
 | Benchmark items may appear in the training data | Score not shown to be caused by the attribute | "Overlap between B and the training data was checked and found to be …" |
@@ -271,3 +339,4 @@ Mari, Wilson and Maul, *Measurement Across the Sciences* (Springer, 2nd ed., 202
 | [Lawlor, Tilling and Davey Smith, "Triangulation in aetiological epidemiology," *International Journal of Epidemiology* 45(6)](https://academic.oup.com/ije/article/45/6/1866/2930550) | 2016 | Epidemiology | **Triangulation**: agreement counts when the methods' biases are unrelated |
 | [Franklin and Perovic, "Experiment in Physics," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/physics-experiment/) | rev. 2023 | Philosophy of science | **The experimenters' regress** and Franklin's reply |
 | [Collins, *Changing Order: Replication and Induction in Scientific Practice*, Sage](https://press.uchicago.edu/ucp/books/book/chicago/C/bo3623576.html) | 1985 | Sociology of science | Original statement of the experimenters' regress |
+| [DeGrave, Janizek and Lee, "AI for Radiographic COVID-19 Detection Selects Shortcuts over Signal," *Nature Machine Intelligence* 3](https://www.nature.com/articles/s42256-021-00338-7) | 2021 | Medical imaging | **Shortcuts**: a score can follow the source of the images and not the disease |

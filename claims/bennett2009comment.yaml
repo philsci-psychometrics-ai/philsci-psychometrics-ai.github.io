@@ -1,0 +1,9 @@
+source:
+  citation: bennett2009comment
+  url: https://languagelog.ldc.upenn.edu/nll/?p=1746
+  local: sources/languagelog_2009_salmon.txt
+claims:
+  joke:
+    quotes:
+    - exact: The scanning was a bit of a joke, but the subsequent discussion is quite serious
+      section: Comment, 18 September 2009, 12:29 pm

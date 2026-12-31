@@ -1,0 +1,9 @@
+source:
+  citation: lazebnik2002
+  url: https://www.cmu.edu/biolphys/deserno/pdf/can_a_biologist_fix_a_radio.pdf
+  local: sources/lazebnik2002.txt
+claims:
+  mic:
+    quotes:
+    - exact: The object will be appropriately named the Most Important Component
+      section: text

@@ -5,15 +5,17 @@ description: "Should we study a fuzzy category as a whole, or split it? Boyd on 
 
 This page asks one question: **should we study a fuzzy category as a whole, or split it?**
 
-**Takeaway.** A category can have blurred edges and still be useful. Before splitting it or keeping it, say what it is for, and test whether a finding about some of its cases holds for the rest.
-
 A team builds a monitor for deception and tests it on conversations in which a model was told to lie. It performs well, and the report says that the model is now monitored for deception. Later the model hides a mistake in its own work, and the monitor does not flag it. The word "deception" covered both cases. The test covered one.
 
-A category can cause trouble for researchers in two ways: its edges are blurred, or it groups together things that behave differently. The two are easy to confuse. A biological species has blurred edges and is still useful, while "any output that contains a false statement" is exact and covers both a slip in arithmetic and a lie. "Hallucination," "reasoning" and "deception" are often criticized for the first problem, and the second is the one that led the report astray. This page covers three ideas from the philosophy of science about what makes a category worth keeping:
+A category can cause trouble for researchers in two ways: its edges are blurred, or it groups together things that behave differently. The two are easy to confuse. A biological species has blurred edges and is still useful, while "any output that contains a false statement" is exact and covers both a slip in arithmetic and a lie. "Hallucination," "reasoning" and "deception" are often criticized for having blurred edges, but the report went wrong because it grouped things that behave differently. This page covers three ideas from the philosophy of science about what makes a category worth keeping:
 
 1. **Property clusters: a category can be fuzzy at the edges and still support predictions.** Its members share many properties, imperfectly, because something causes those properties to occur together (Boyd, 1991).
 2. **Elimination: some familiar words cover things with too little in common.** A science may do better with several categories in place of one (Griffiths, 1997; Machery, 2009).
 3. **Pluralism: there can be more than one right way to divide the same things.** Which division to use depends on what it is for, and the world still limits which divisions work (Dupré, 1993).
+
+**Takeaway.** A category can have blurred edges and still be useful. Before splitting it or keeping it, say what it is for, and test whether a finding about some of its cases holds for the rest.
+
+In [psychometrics](/fields/psychometrics/), this is a question of *dimensionality*: whether one score can stand for the whole category, or several are needed.
 
 Choosing a category to study is different from choosing the unit of analysis, which is what counts as one data point. Whether two studies that share a name found the same thing is the question of [Names and Descriptions](/names/names-and-descriptions/). How to choose the parts of one system is the question of [Individuation](/mechanism/individuation/). What happens to a count when the rule for counting changes is the question of [Identity Criteria](/identity/identity-criteria/).
 
@@ -55,6 +57,8 @@ This is not the view that any division will do. The groupings Dupré defended re
 
 One category or several are not the only possibilities. The cases may also differ by degree. Patients can range from mild to severe on a single scale, with no point at which one group ends and another begins. Cutting such a scale into three groups gives groups that differ from one another, and a single measurement of severity would say as much or more. Evidence for several kinds has to do better than one scale does.
 
+When the evidence for splitting is a low correlation between two tests, the [reliability](/measurement/reliability/) of each test has to be known first. Suppose two tests measure exactly the same ability, each with a reliability of 0.5. Their scores will correlate at only about 0.5, because of the error in each. Repeating each test shows how much of the gap is error.
+
 Together, the three ideas replace "is it well defined?" with other questions: whether findings carry over within the category, whether something explains why its members are alike, and what the category is being used for.
 
 <details class="worked-example">
@@ -66,7 +70,7 @@ Together, the three ideas replace "is it well defined?" with other questions: wh
 
 **Craver (2009) on mechanisms.** A natural reply is to divide by cause: one mechanism, one category. The philosopher Carl Craver was skeptical that this removes the researcher's choices, since deciding when two mechanisms are of the same kind, and where one ends and another begins, partly depends on convention ([SEP, "Natural Kinds," §1.2.2](https://plato.stanford.edu/entries/natural-kinds/#NatuKindReal)).
 
-**Hacking (2007): drop the idea of a natural kind.** The philosopher Ian Hacking argued that the sciences classify in so many ways that "natural kind" does not name one thing itself ([SEP, §1.4](https://plato.stanford.edu/entries/natural-kinds/#NatuKindElim)). The test on this page does not need the term. It asks only whether findings carry over.
+**Hacking (2007): drop the idea of a natural kind.** The philosopher Ian Hacking argued that the sciences classify in so many ways that "natural kind" does not name one thing itself ([SEP, §1.4](https://plato.stanford.edu/entries/natural-kinds/#NatuKindElim)). The test on this page does not need the term, because it asks only whether findings carry over.
 
 </details>
 
@@ -89,7 +93,7 @@ Together, the three ideas replace "is it well defined?" with other questions: wh
 - **Griffiths and Machery** ask whether a finding about some members has been shown to hold for the others.
 - **Dupré** asks what the category is for, and whether another use would need another division.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>LLM evaluation: one score for hallucination</summary>
@@ -115,7 +119,7 @@ A team trains a model on mathematics problems. Its scores rise on mathematics an
 
 **Griffiths and Machery.** Planning did not improve. If that pattern holds for other training methods as well, "reasoning" covers at least two things that respond differently, and a claim about reasoning in general goes beyond the evidence. One training run cannot show this: planning may improve under another method, or the planning test may be too hard to register a gain.
 
-**Dupré.** A researcher studying how models improve may want tasks grouped by what training changes them together. A teacher choosing a tutoring model may want them grouped by school subject. Neither grouping is a mistake about the other.
+**Dupré.** A researcher studying how models improve may want tasks grouped by what training changes them together. A teacher choosing a tutoring model may want them grouped by school subject. Neither grouping is a mistake.
 
 </details>
 
@@ -158,6 +162,27 @@ An agent is given the records of 5,000 patients with one diagnosis. It runs a cl
 
 </details>
 
+<details class="worked-example" id="liquid-cats">
+<summary>Humorous history of science: is a cat a liquid?</summary>
+
+The 2017 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2017) in Physics (a parody of the Nobel Prize, given for real research that makes people laugh and then think) went to Marc-Antoine Fardin for asking whether a cat can be both a solid and a liquid. A common definition says that a liquid keeps its volume and takes the shape of its container. The internet has many photographs of cats doing this in bowls, vases and wine glasses. Fardin, who studies how materials flow, applied the tools of his field:
+
+> I propose here to check if the panda's claim that the cats are liquid is solid
+>
+> — [Fardin (2014), "On the Rheology of Cats," *Rheology Bulletin*](https://drgoulu.com/wp-content/uploads/2017/09/Rheology-of-cats.pdf). The panda is the website that published the photographs.
+
+The paper is a joke, and the physics in it is real. Whether something flows depends on how long it takes to change shape compared with how long you watch. Over a second, a cat is a solid that bounces. Over several minutes in a bowl, it is a liquid.
+
+**Boyd.** "Liquid" is useful because properties go together: something that takes the shape of its container can usually also be poured, mixed and boiled. The cat has one of the properties and few of the others. Calling it a liquid would support almost none of the usual predictions.
+
+**Griffiths and Machery.** One might drop the words "solid" and "liquid." The field that Fardin works in did something else and added a condition. It says that a material is solid or liquid on a given time scale.
+
+**Dupré.** The right division depends on what it is for. A person packing a cat into a carrier and a person studying glaciers both care about slow flow, and a person catching a falling cat does not.
+
+"Can this model reason?" may need the same treatment. Two teams can disagree because one gives the model a second and the other gives it an hour. Stating the conditions can settle a dispute that a more precise definition would not.
+
+</details>
+
 ## In current practice
 
 | Idea | Where practitioners already do it | What it doesn't cover |
@@ -179,7 +204,7 @@ An agent is given the records of 5,000 patients with one diagnosis. It runs a cl
 
 ## Limitations
 
-Boyd, Griffiths, Machery and Dupré wrote about kinds in biology and psychology. They did not write about the behavior of AI systems, and what a trained model does can change with the next round of training, so a category that holds for one generation of models may not hold for the next. Asking whether findings carry over is this page's way of bringing the three together; the authors also disagree about whether categories exist independently of the people who use them, which this page leaves aside. Whether a score measures the thing it is named for is covered in [Validity](/measurement/validity/).
+Boyd, Griffiths, Machery and Dupré wrote about kinds in biology and psychology. They did not write about the behavior of AI systems, and what a trained model does can change with the next round of training, so a category that holds for one generation of models may not hold for the next. Asking whether findings carry over is this page's way of bringing the three together; the authors also disagree about whether categories exist independently of the people who use them, which this page leaves aside. Whether a score measures the thing it is named for is covered in [Measurement](/measurement/measurement/).
 
 ## Open question
 
@@ -198,3 +223,4 @@ Boyd, Griffiths, Machery and Dupré wrote about kinds in biology and psychology.
 | [Scarantino and de Sousa, "Emotion," *Stanford Encyclopedia of Philosophy*, §1](https://plato.stanford.edu/entries/emotion/#DefiEmotWhatDesi) | 2018 | Philosophy of mind | How emotions differ from one another, and the debate over whether they form a kind |
 | [Margolis and Laurence, "Concepts," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/concepts/) | rev. 2019 | Philosophy of mind | Machery's argument for dropping "concept" |
 | [Nobel Assembly at Karolinska Institutet, press release: The Nobel Prize in Physiology or Medicine 2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) | 2020 | Medicine | **One diagnosis, several viruses** |
+| [Fardin, "On the Rheology of Cats," *Rheology Bulletin* 83(2)](https://drgoulu.com/wp-content/uploads/2017/09/Rheology-of-cats.pdf) | 2014 | Physics | **A category with a condition**: solid or liquid on a given time scale |

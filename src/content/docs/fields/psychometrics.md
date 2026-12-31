@@ -15,7 +15,7 @@ Fitting such a model scales the scores. Model fit alone does not establish what 
 >
 > — [Tal (2020), "Measurement in Science," SEP, §7.3](https://plato.stanford.edu/entries/measurement-science/#PsyModConVal)
 
-Three pages use psychometrics: [Measurement](/measurement/measurement/), for whether an attribute is a quantity; [Validity](/measurement/validity/), for what a score licenses; [Transfer and Scope](/transfer/transfer-and-scope/), for whether a test behaves alike across groups.
+Each chapter names the question in psychometrics or validity theory that is closest to its own. Four chapters use the field most: [Measurement](/measurement/measurement/), for whether an attribute is a quantity; [Reliability](/measurement/reliability/), for how much a score would change on a repeat of the test; [Validity](/measurement/validity/), for what a score licenses; and [Transfer and Scope](/transfer/transfer-and-scope/), for whether a test behaves alike across groups.
 
 This page sorts what the field does, names each part, and points to the textbook that teaches it.
 
@@ -23,21 +23,21 @@ This page sorts what the field does, names each part, and points to the textbook
 
 | Question | Name in the field | What it assumes | Read | On this site |
 |---|---|---|---|---|
-| Are scores consistent across items, raters or repetitions? | Reliability (classical test theory) | An observed score is a true score plus unsystematic error | Furr, *Psychometrics: An Introduction* | [Validity](/measurement/validity/) |
-| How much score variance comes from items, raters, settings or occasions? | Generalizability theory | Score variance decomposes across the facets of the design, estimated by analysis of variance | Brennan, *Generalizability Theory* | [Measurement](/measurement/measurement/) |
-| How hard is each item, and how able is each subject, on one scale? | Item response theory, Rasch models | The probability of a correct answer depends on latent ability and item parameters alone (monotonicity, local independence) | Embretson and Reise, *Item Response Theory for Psychologists* | [Measurement](/measurement/measurement/) |
-| How many latent dimensions account for the correlations among items? | Factor analysis (exploratory and confirmatory) | Covariation among items is produced by a smaller number of common factors | Furr, *Psychometrics: An Introduction* | [Validity](/measurement/validity/) |
+| Are scores consistent across items, raters or repetitions? | Reliability (classical test theory) | An observed score is a true score plus unsystematic error | Furr, *Psychometrics: An Introduction* | [Reliability](/measurement/reliability/) |
+| How much score variance comes from items, raters, settings or occasions? | Generalizability theory | Score variance decomposes across the facets of the design, estimated by analysis of variance | Brennan, *Generalizability Theory* | [Reliability](/measurement/reliability/) |
+| How hard is each item, and how able is each subject, on one scale? | Item response theory, Rasch models | The probability of a correct answer depends on latent ability and item parameters alone (one dimension, monotonicity, local independence) | Embretson and Reise, *Item Response Theory for Psychologists* | [Measurement](/measurement/measurement/) |
+| How many latent dimensions account for the correlations among items? | Factor analysis (exploratory and confirmatory) | Covariation among items is produced by a smaller number of common factors | Furr, *Psychometrics: An Introduction* | [Fuzzy Categories and Splitting](/categories/fuzzy-categories-and-splitting/), for one score or several |
 | Does the measure agree with other methods for the same trait and separate from different traits? | Convergent and discriminant validity (multitrait-multimethod matrix) | Trait variance can be separated from method variance by crossing several traits with several methods | Campbell and Fiske (1959); *Standards*, ch. 1 | [Validity](/measurement/validity/) |
-| Does the test behave the same way across groups or conditions? | Measurement invariance, differential item functioning | Item parameters are equal across groups once latent ability is matched | Furr, *Psychometrics: An Introduction* | [Transfer and Scope](/transfer/transfer-and-scope/) |
+| Does the test behave the same way across groups or conditions? | Measurement invariance, differential item functioning | Item parameters are equal across groups once latent ability is matched | Furr, *Psychometrics: An Introduction* | [Identity Across Systems](/identity/identity-across-systems/), [Transfer and Scope](/transfer/transfer-and-scope/) |
 | Does the evidence support the proposed interpretation and use of the score? | Construct validity, argument-based validation | A stated chain of inferences from observed performance to the target domain and the decision | *Standards*, ch. 1; Kane (2013) | [Validity](/measurement/validity/) |
 
 ## Disputes
 
-**Model fit is not validity.** A test can have high reliability and clean item-response fit while measuring the wrong construct, or a confound such as test-taking speed or overlap with the training material. Construct validation (Cronbach and Meehl, 1955) and argument-based validation (Messick, 1989; Kane, 2013) separate statistical scaling from what a score means ([Validity](/measurement/validity/)).
+**Model fit is not validity.** A test can have high reliability and clean item-response fit while measuring the wrong construct, or a confound such as test-taking speed or overlap with the training material. Construct validation (Cronbach and Meehl, 1955) and argument-based validation (Kane, 2013) separate statistical scaling from what a score means ([Validity](/measurement/validity/)).
 
 **Quantitative structure is a hypothesis.** Joel Michell (2000) argued that psychometricians assume, without testing, that the attributes they measure come in quantities. Denny Borsboom and Gideon Mellenbergh (2004) replied that item response theory supplies such tests ([Measurement](/measurement/measurement/)).
 
-**The same score can mean different things across groups or conditions.** Research on test bias showed that an item can be harder for one group for reasons unrelated to the target ability, which the field calls construct-irrelevant variance. Measurement invariance and differential item functioning check that the instrument operates identically before groups, or models evaluated under different prompts and tools, are compared ([Transfer and Scope](/transfer/transfer-and-scope/)).
+**The same score can mean different things across groups or conditions.** An item can be harder for one group than for another of equal ability, which the field calls differential item functioning. One possible cause is construct-irrelevant variance, any variation in scores that comes from outside the construct. Checks of measurement invariance and of differential item functioning ask whether the instrument operates in the same way before groups, or models evaluated under different prompts and tools, are compared ([Transfer and Scope](/transfer/transfer-and-scope/)).
 
 ## Textbooks
 

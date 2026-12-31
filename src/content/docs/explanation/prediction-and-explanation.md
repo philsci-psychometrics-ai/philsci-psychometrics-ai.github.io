@@ -11,6 +11,8 @@ AI systems for science are judged by how well they predict. This page covers thr
 2. **The Rashomon effect: many models fit equally well.** Models with the same accuracy can tell different stories about which inputs matter (Breiman, 2001).
 3. **Predictive and explanatory power are separate.** Explanatory power and predictive accuracy are different qualities, and a model has some level of each. The two should be assessed and reported separately (Shmueli, 2010).
 
+In [psychometrics](/fields/psychometrics/), this is a question of *criterion and construct validity*: a score can predict an outcome well while what it measures is unknown.
+
 ## From prediction to explanation
 
 **Bromberger (1966): explanation runs from cause to effect.** The philosopher of science Carl Hempel held that to explain an event is to show it was to be expected, given the laws of nature and the circumstances. On that view, explaining and predicting are the same calculation, done after or before the event. The flagpole is the best-known counterexample; the objection was made, with a slightly different example, by Sylvain Bromberger in 1966. A flagpole 10 meters tall, with the sun at 45 degrees, casts a shadow 10 meters long. The same trigonometry gives the shadow from the height and the angle, and the height from the shadow and the angle. Both derivations predict correctly. Only the first explains: the pole's height and the sun's position produce the shadow, and the shadow produces nothing about the pole, which is as tall as it was built.
@@ -38,6 +40,8 @@ His first example is three linear regressions on the same data, with about the s
 > — [Shmueli (2010), "To Explain or to Predict?", §1.4](https://arxiv.org/pdf/1101.0891#page=4)
 
 Her example runs the other way too: Ptolemaic astronomy predicted well enough to navigate by, long after its theory was known to be wrong.
+
+The psychologist Susan Embretson drew a similar line for tests. Nomothetic span is how a score relates to other measures, and construct representation is the processes, strategies and knowledge used to answer the questions ([Kane, 2013, pp. 40–41](https://onlinelibrary.wiley.com/doi/10.1111/jedm.12000)). A benchmark that predicts success at work has evidence of the first kind, and may have none of the second.
 
 <details class="worked-example">
 <summary>Objections and replies</summary>
@@ -129,6 +133,21 @@ An agent reviews 2,000 of its own runs on a coding benchmark to explain why it f
 
 </details>
 
+<details class="worked-example">
+<summary>AI safety: a proven cause that makes a poor alarm</summary>
+
+An agent that reads web pages can be hijacked: a page contains hidden instructions, and the agent follows them. A team gives an agent 10,000 test tasks. Half of them, chosen at random, let it open outside web pages. It is hijacked in 100 of the 5,000 tasks with outside pages, and in 5 of the 5,000 without them, through files and emails. The report says that outside pages cause hijacking, so the team will flag every session that opens one.
+
+**The flagpole.** The direction is right. Access to outside pages was assigned at random before the agent acted, so the hijacking cannot have produced it. The first half of the conclusion is supported.
+
+**Breiman.** The team trains three models to predict hijacking from the records of the tasks, and they predict about equally well. One relies on the number of pages opened, one on the kind of website, and one on whether the agent took a step that the user had not asked for. The third relies on an effect of the hijacking. The inputs that a model relies on are not a list of causes.
+
+**Shmueli.** Explanatory power does not imply predictive power. Here the explanation is sound and the prediction is poor. In real use the agent opens an outside page in 70% of its sessions. At the rates in the test, 100,000 sessions would give 70,000 flags, and 1,400 of them would be hijackings. The other 98% of the flags would be false, and the flag would miss about 30 more.
+
+The finding is still useful for prevention: the team can limit which pages the agent opens, and what it may do after reading one. An alarm needs its own test, on new sessions, that reports how many hijackings it catches and how many of its flags are false. A good alarm may rely on something that is not a cause at all, such as a step that the user did not request.
+
+</details>
+
 ## In current practice
 
 | Idea | Where practitioners already do it | What it doesn't cover |
@@ -144,7 +163,7 @@ An agent reviews 2,000 of its own runs on a coding benchmark to explain why it f
 | Model predicts from a variable produced by the outcome | Prediction without explanation | "The model predicts Y from Z, which Y produces; it does not explain Y." |
 | Several models reach similar accuracy with different important inputs | Multiplicity of accounts | "N models reach accuracy within X of each other; their input rankings differ." |
 | High accuracy reported with no causal analysis | Predictive performance only | "The model predicts Y; no claim is made about what causes Y." |
-| Strong in-sample fit, weak out-of-sample accuracy | Explanation not checked against new data | "The model fits the data in hand; its accuracy on new data is lower." |
+| Strong in-sample fit, weak out-of-sample accuracy | A fit that did not hold on new data | "The model fits the data in hand; its accuracy on new data is lower." |
 
 ## Limitations
 

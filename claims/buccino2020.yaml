@@ -1,0 +1,9 @@
+source:
+  citation: buccino2020
+  url: https://elifesciences.org/articles/61834
+  local: sources/buccino_2020_spikeinterface_elife.txt
+claims:
+  six_sorters:
+    quotes:
+    - exact: Of the 2031 total detected units, all six sorters agree on just 33 of the units
+      section: Results, Figure 1

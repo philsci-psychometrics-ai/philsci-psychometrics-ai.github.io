@@ -11,7 +11,9 @@ AI systems for science are compared by their scores on benchmarks named for capa
 2. **Epistemic iteration: concept and instrument are built together.** Each round of measurement corrects the concept, and the corrected concept supports a better instrument (Chang, 2004).
 3. **Model-dependent realism: a property can be real while its values depend on models.** A measurement result is jointly determined by the state of the world and by how the property, the measurand, the environment and the measurement process are modeled. A different model of the same property can give a different value (Mari, Wilson and Maul, 2023).
 
-What a score licenses you to infer and do once it is a measurement is the [Validity](/measurement/validity/) page's question.
+In [psychometrics](/fields/psychometrics/), this is a question of *construct validity*: whether the score measures the attribute it is named for.
+
+What a score licenses you to infer and do once it is a measurement is the [Validity](/measurement/validity/) page's question. How much the score would change on a repeat of the test is the question of [Reliability](/measurement/reliability/).
 
 ## From operations to models
 
@@ -60,7 +62,9 @@ The reply, from Borsboom and Mellenbergh (2004), is that psychometric models do 
 >
 > — [Tal (2020), "Measurement in Science," SEP, §7.3](https://plato.stanford.edu/entries/measurement-science/#PsyModConVal)
 
-A model that assumes the attribute is quantitative can fail to fit, and a fit is indirect evidence for the assumption. Michell's point survives as a demand: the test has to be run, and a fit to one model is not yet the structure. For benchmarks, the mean of accuracies across tasks assumes a quantity that nothing in the evaluation established.
+A model that assumes the attribute is quantitative can fail to fit, and a fit is indirect evidence for the assumption. Michell's point survives as a demand: the test has to be run, and a fit to one model is not yet the structure. For benchmarks, the mean of accuracies across tasks describes performance on those tasks. Reading it, or the gap between two means, as an amount of ability assumes a quantity that nothing in the evaluation established.
+
+Percent correct shows the difficulty. It counts the questions passed, and equal differences in it need not be equal differences in ability. A rise from 90% to 95% may mean passing much harder questions than a rise from 50% to 55% does, and adding easy questions changes both gaps. Item response models place the difficulty of the questions and the ability of the models on one scale, and that scale can be trusted only as far as the model fits the answers.
 
 **Mari, Wilson and Maul (2023) to Bridgman (1927).** The operationalist cannot say why a result should mean anything beyond the occasion of its measurement:
 
@@ -119,7 +123,22 @@ The reply is that transmission runs the wrong way. In communication an agent enc
 - **Chang** asks whether the capability and the benchmark are being refined together, each round checked against the last. A new version released because models saturated the old one is iteration only if it corrects something the old one got wrong; on [Lakatos](/testing/falsification-and-severe-testing/)'s account it is progress only if it predicts something the old version could not.
 - **Mari, Wilson and Maul** ask what the benchmark is taken to model: which behavior instantiates the capability, which items stand for the domain, which conditions are assumed neutral. A different defensible model of the same capability gives a different number, so the number should travel with its model.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from television.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: a reading of how sure the model is</summary>
+
+A team trains a probe, a small classifier that reads a language model's internal activity, to predict whether the model's next answer will be correct. On questions of general knowledge the probe is right 88% of the time. The team calls its output "the model's confidence." On a set of mathematics problems the probe gives an average of 40%, while the model writes that it is 90% sure.
+
+**Bridgman.** There are two operations here. One reads the activity and the other asks the model. They are two concepts until they are shown to agree, and on mathematics they do not. The name "confidence" covers both and hides the difference.
+
+**Chang.** Neither reading has to be taken as the standard. A third can be added, such as how often the model gives the same answer when it is asked again. Where the three disagree, the cases can be studied, and both the probe and the idea of confidence can be revised.
+
+**Mari, Wilson and Maul.** The value of 40% depends on the questions the probe was trained on, on how a correct answer was defined and on which part of the model it reads. Another probe of the same model could give 60%. The model may have some state that both reflect, and neither number can be read as that state without saying how it was obtained.
+
+The report could use a narrower name, such as "predicted correctness," and give the training questions beside it. Whether it deserves the name "confidence" is what the comparison with the other readings would show.
+
+</details>
 
 <details class="worked-example">
 <summary>AI safety: a score for honesty</summary>
@@ -143,9 +162,24 @@ An agent assembles a benchmark of "scientific reasoning" from graduate exam ques
 
 **Chang.** The benchmark is a first instrument, like an early thermoscope. It becomes better by being compared with other measures, such as expert judgments of models' work on real problems, and revised along with the concept.
 
-**Mari, Wilson and Maul.** The score rests on models the agent never stated: that exam questions instantiate scientific reasoning, that the prompt format is neutral, that these items represent the field. Open-ended problems, another prompt format or another sample of the field is an equally defensible model of the same capability, and it gives another number. The report should say which model produced this one.
+**Mari, Wilson and Maul.** The score rests on models the agent never stated: that exam questions instantiate scientific reasoning, that the prompt format is neutral, that these items represent the field. Open-ended problems, another prompt format or another sample of the field would be equally defensible, and could give different scores. The report should say which assumptions its benchmark scores rest on.
 
 **Cartwright and Runhardt.** "Scientific reasoning" may be several abilities. A single number may hide which one a model has.
+
+</details>
+
+<details class="worked-example" id="flowers-for-charlie">
+<summary>Humorous pop culture: an intelligence pill that increased only confidence</summary>
+
+In an episode of [*It's Always Sunny in Philadelphia*](https://www.imdb.com/title/tt2999352/), researchers give Charlie a pill that is supposed to make people much smarter. Soon he is learning Mandarin, listening to audiobooks and speaking in a new accent. Dennis tells him that it is a placebo effect. Charlie has considered that, he says, and does not think so. At a lecture he presents his great invention, a machine that lets spiders talk with cats.
+
+Dennis was right. The researchers report that his Mandarin is gibberish and that his mathematics makes no sense. What they measured was "a sharp uptick in arrogance."
+
+It is easy to see why Charlie believed it. Vocabulary, confidence and fluency do go with intelligence in many people, so they serve as a rough measure of it. The pill changed the signs and left alone the thing they usually go with. To find out whether his Mandarin was any good, someone who speaks it had to listen.
+
+There is also something Charlie got right. When Dennis says that he does not even know what "placebo" means, he answers that it is Latin for "I shall please," which is correct. He had heard it on tape that morning. A little real knowledge can make the rest more convincing.
+
+A language model can sound equally sure about what it knows and what it has made up. Judges who score its answers for quality may be scoring the accent. Asked whether he had been smart, the researcher tells Charlie no.
 
 </details>
 
@@ -199,6 +233,6 @@ Mari, Wilson and Maul, *Measurement Across the Sciences* (Springer, 2nd ed., 202
 | [Jacobs and Wallach, "Measurement and Fairness"](https://arxiv.org/abs/1912.05511) | 2021 | Machine learning | **Measurement modeling**: constructs in computational systems, and the mismatches between a construct and its operationalization |
 | Chang, *Inventing Temperature*, Oxford University Press (DOI [10.1093/0195171276.001.0001](https://academic.oup.com/book/5530)) | 2004 | History and philosophy of science | Original account of epistemic iteration |
 | [Bridgman, *The Logic of Modern Physics*, Macmillan](https://archive.org/details/logicofmodernphy00brid) | 1927 | Philosophy of physics | Original statement of operationalism |
-| [Michell, "Normal Science, Pathological Science and Psychometrics," *Theory & Psychology* 10(5)](https://journals.sagepub.com/doi/10.1177/0959354300105004) | 2000 | Psychology | Original statement of the quantity objection. DOI [10.1017/CBO9780511490040](https://www.cambridge.org/core/product/identifier/9780511490040/type/book) |
+| [Michell, "Normal Science, Pathological Science and Psychometrics," *Theory & Psychology* 10(5)](https://journals.sagepub.com/doi/10.1177/0959354300105004) | 2000 | Psychology | Original statement of the quantity objection. DOI [10.1177/0959354300105004](https://journals.sagepub.com/doi/10.1177/0959354300105004) |
 | [Cartwright and Runhardt, "Measurement," in Cartwright and Montuschi (eds.), *Philosophy of Social Science: A New Introduction*, Oxford University Press, pp. 265–287](https://global.oup.com/academic/product/philosophy-of-social-science-9780199645107) | 2014 | Philosophy of social science | Original statement that some concepts are too many-sided for one metric |
 | [JCGM, *Evaluation of Measurement Data: Guide to the Expression of Uncertainty in Measurement* (JCGM 100:2008)](https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf) | 2008 | Metrology | **Type A and Type B uncertainty**: repetition reveals only part of a measurement's uncertainty |

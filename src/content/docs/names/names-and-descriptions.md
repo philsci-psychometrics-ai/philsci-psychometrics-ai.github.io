@@ -5,13 +5,15 @@ description: "When do two results that share a name support each other? Frege on
 
 This page asks one question: **when do two results that share a name support each other?**
 
-**Takeaway.** Two studies that use one name may have found two different things. Before counting them as evidence for one result, check that they found the same thing, and that nobody is relying on there being only one.
-
 Research on AI is full of names: the circuit for addition, the deception feature, the reason the agent failed. Once a result has a name, other results are added to it. A second study that uses the name looks like more evidence for the first, and a review counts both. That is right only if the two studies found one thing. This page covers three ideas from the philosophy of language about what a name takes for granted:
 
-1. **Sense and reference: two descriptions can pick out one thing, and finding that out is a discovery** (Frege, 1892).
-2. **Uniqueness: "the" claims that there is exactly one** (Russell, 1905).
-3. **Denial: "it did not happen" can be true because there is no such thing** (Russell, 1905).
+1. **Sense and reference: two descriptions can pick out one thing, and finding that out is a discovery.** The morning star and the evening star are both the planet Venus, and it took astronomy to show it (Frege, 1892).
+2. **Uniqueness: "the" claims that there is exactly one.** "We found a cause" needs one cause; "we found the cause" also says that there is no other (Russell, 1905).
+3. **Denial: "it did not happen" can be true because there is no such thing.** "The King of France is not bald" is true in one sense because France has no king (Russell, 1905).
+
+**Takeaway.** Two studies that use one name may have found two different things. Before counting them as evidence for one result, check that they found the same thing, and that nobody is relying on there being only one.
+
+In [psychometrics](/fields/psychometrics/), this is a question of *convergent and discriminant validity*: whether two measures that share a name measure one thing.
 
 Whether a name covers one kind of thing or several is the question of [Fuzzy Categories and Splitting](/categories/fuzzy-categories-and-splitting/). How to choose the parts that get named is the question of [Individuation](/mechanism/individuation/). What changes when the rule for counting two cases as the same changes is the question of [Identity Criteria](/identity/identity-criteria/).
 
@@ -24,6 +26,8 @@ Whether a name covers one kind of thing or several is the question of [Fuzzy Cat
 > — [Frege (1892), "On Sense and Reference," trans. Black](https://en.wikisource.org/wiki/On_Sense_and_Reference)
 
 Two studies can be compared to two telescopes. Each gives a real but one-sided view, and describes what it finds in its own way: "the part the model needs," "the part the answer can be read from." Whether both are pointed at the same thing is a further question, and it needs its own evidence. If they are, the two results are two pieces of evidence about one thing. If they are not, there is one piece of evidence about each.
+
+Educational psychology has names for the two mistakes that can follow. The jingle fallacy treats two things as one because they share a name, and the jangle fallacy treats one thing as two because it has two names ([Kelley, 1927, pp. 62–65](https://catalog.hathitrust.org/Record/001280879)). Two studies of "the addition circuit" risk the first. One test is to use both methods on both groups of components, and see whether the results follow the group or the method.
 
 **Russell (1905): uniqueness.** The philosopher Bertrand Russell asked what the word "the" adds to a sentence. His example is "the father of Charles II was executed." On his analysis it says three things: someone was the father of Charles II, nobody else was, and that person was executed.
 
@@ -79,7 +83,7 @@ If the presupposition fails, the sentence is neither true nor false. For Russell
 - **Russell on "the"** asks whether anyone looked for a second, when a conclusion depends on there being only one.
 - **Russell on denial** asks whether a negative result means that the thing was absent, or that nothing fits its name.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: "the addition circuit"</summary>
@@ -92,7 +96,7 @@ A language model can add two-digit numbers. One team switches off groups of atte
 
 **Russell on denial.** The third team's sentence is true if there is one addition circuit and it was silent. It is also true if nothing fits the name, because the model has several such circuits or none. A further possibility concerns the instrument, and is not Russell's: a circuit was active, and the probe did not detect it.
 
-The review can say that one study found heads the model needs for addition, that another found heads the sum can be read from, and that whether they are the same heads was not tested.
+The review can say that one study found heads the model needs for addition, that another found heads from which the sum can be read, and that no one tested whether they are the same heads.
 
 </details>
 
@@ -152,6 +156,27 @@ An agent is asked to find the gene for height. It searches a large genetic datas
 
 </details>
 
+<details class="worked-example" id="herring">
+<summary>Humorous history of science: a suspected enemy submarine later identified as herring flatulence</summary>
+
+One of the winners of the 2004 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2004) in Biology (a parody of the Nobel Prize, given for real research that makes people laugh and then think) had helped to solve a military mystery. For more than a decade the Swedish navy recorded a sound under water near its bases and took it for Soviet submarines. In 1994 the prime minister wrote to the Russian president to complain. In 1996 the navy let the biologist Magnus Wahlberg hear the recordings. He had expected something like a propeller:
+
+> It really sounded like someone frying bacon
+>
+> — Magnus Wahlberg, quoted in [*Russia Beyond*](https://www.rbth.com/science-and-tech/326583-stinky-mystery-russia-sweden)
+
+He and a colleague bought a herring and listened to it under water. The sound was gas leaving the fish. The herring were farting.
+
+**Frege.** "The source of this sound" and "the Soviet submarine" are two descriptions. The navy had recordings that fit the first. That the two picked out one thing was a further claim, and the recordings alone could not support it.
+
+**Russell on uniqueness.** To speak of *the* submarine is to say that there was one. A real submarine had run aground in Sweden in 1981, which made the description easy to accept for the sounds that came later.
+
+**Russell on denial.** The Soviet Union denied that its submarine was there. The denial was true, and it could be heard in two ways: that the submarine was somewhere else, or that there was no submarine. Only the second would have sent anyone to look for a fish.
+
+A research team that names a pattern in a model "the deception feature" is in the navy's position. The pattern may be real and recorded many times, and the name may still describe something that is not there.
+
+</details>
+
 ## In current practice
 
 | Idea | Where practitioners already do it | What it doesn't cover |
@@ -191,3 +216,4 @@ Frege and Russell wrote about language and logic. Applying their distinctions to
 | [Russell, "On Denoting," *Mind* 14](https://en.wikisource.org/wiki/On_Denoting) | 1905 | Philosophy of language | **Descriptions**: "the F is G" claims that there is exactly one F; a denial can be read in two ways |
 | [Ludlow, "Descriptions," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/descriptions/) | rev. 2022 | Philosophy of language | Strawson's objection to Russell, and Donnellan's two uses of descriptions |
 | [Chen et al., "All Circuits Lead to Rome: Rethinking Functional Anisotropy in Circuit and Sheaf Discovery for LLMs"](https://arxiv.org/abs/2605.12671) | 2026 | Machine learning | **Two circuits, one task**: equal accuracy with 4.1% of connections in common |
+| ["The Stinky Mystery behind Russia–Sweden Tensions in the 1980s," *Russia Beyond*](https://www.rbth.com/science-and-tech/326583-stinky-mystery-russia-sweden) | 2017 | Journalism | **A description with nothing to fit it**: a submarine that was a shoal of fish |

@@ -11,6 +11,8 @@ AI systems for science report causes: a drug that lowers risk, a gene that drive
 2. **Counterfactual dependence: had the cause not occurred, the effect would not have occurred.** On this view causation is a chain of such dependences (Lewis, 1973).
 3. **Intervention: X causes Y when an intervention on X would change Y.** An intervention sets X and reaches Y only through X (Woodward, 2003; Pearl, 2000).
 
+In [psychometrics](/fields/psychometrics/) and psychology, this is a question of *internal validity*: whether the treatment, and not something else, caused the difference observed.
+
 ## From association to intervention
 
 **Hume (1739): constant conjunction.** The philosopher David Hume held that we never observe a necessary connection between cause and effect, only that events of one kind are followed by events of another. On the regularity theory that bears his name, *c* causes *e* when the two are close together, *c* comes first, and events like *c* are always followed by events like *e*. Nothing more is involved:
@@ -63,7 +65,7 @@ In a randomized experiment, chance decides who receives the treatment, so no oth
 
 **"Enough data turns association into causation."** Pearl's hierarchy says it does not, however big the data ([Models of Mechanisms](/mechanism/models-of-mechanisms/)). More data narrows the uncertainty around the association, not the gap between association and effect.
 
-**"A counterfactual is a prediction."** A prediction is about what will be observed. A counterfactual is about what would have happened under a change that did not occur, for the same individuals. Only one of the two outcomes is ever observed for any one individual, which is why counterfactual claims rest on assumptions about the ones not observed.
+**"A counterfactual is a prediction."** A prediction is about what will be observed. A counterfactual is about what would have happened under a change that did not occur, for the same individuals. Only one of the two outcomes is ever observed for any one individual, which is why counterfactual claims rest on assumptions about the outcome that was not observed.
 
 </details>
 
@@ -74,6 +76,23 @@ In a randomized experiment, chance decides who receives the treatment, so no oth
 - **Intervention** asks whether the evidence came from an intervention, and if not, which conditions turn the association into an effect and how they were argued.
 
 The examples are hypothetical.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: the word the model attends to</summary>
+
+A language model reads "Anna thanked Maria because she had helped" and is asked who had helped. In 90% of sentences like this one, the model attends most strongly to the correct name just before it answers. The report says that attending to the name causes the correct answer.
+
+**Regularity.** Strong attention to the correct name comes just before a correct answer in nearly every case. On the regularity theory that is most of what causation requires. It would also be true if the model had already settled on the name, and the attention were a result of that.
+
+**Counterfactual dependence.** The question is what the model would have answered, in this sentence, if it had not attended to "Maria." The record of what it did attend to cannot say.
+
+**Intervention.** The researcher blocks attention to the correct name at the last step and changes nothing else. Accuracy falls from 90% to 86%. Blocking it from the start, for every word after the name, brings accuracy down to 50%, which is chance. The name matters, and most of its effect passes through words the model read earlier.
+
+The strong attention at the last step was a sign of the answer more than a cause of it. An experiment that blocks one step at a time would show where the information about the name is used.
+
+**In published work.** [Jain and Wallace (2019)](https://arxiv.org/abs/1902.10186) argued that attention is often a poor explanation of a model's output, and [Wiegreffe and Pinter (2019)](https://arxiv.org/abs/1908.04626) replied that the answer depends on what counts as an explanation and on how it is tested.
+
+</details>
 
 <details class="worked-example">
 <summary>Machine learning: which change caused the gain</summary>
@@ -98,6 +117,38 @@ A team compares forty language models and finds that those trained on more human
 **Counterfactual dependence.** The claim is that the same model, trained on fewer ratings, would have flattered less. None of the forty was trained both ways, so the comparison uses different models in place of the one the claim is about.
 
 **Intervention.** The team can start from one model and train several copies that differ only in the number of ratings, repeating each with different random seeds. If flattery rises with the number of ratings, the ratings cause it, for this model and this way of training. A patient cannot be treated and also left untreated, but a model can be copied before training and trained both ways.
+
+</details>
+
+<details class="worked-example">
+<summary>Agent evaluation: agents that run the tests</summary>
+
+A coding agent makes 200 attempts to fix bugs. In 100 of them it runs the project's tests before submitting, and 80 of those succeed. In the other 100 it submits without running the tests, and 45 succeed. The report says that running the tests causes success, so the agent should always be told to run them.
+
+**Regularity.** The agent may run the tests only when it already has a fix that looks finished. Easy bugs would then produce both the test run and the success, as low pressure produces both the falling barometer and the rain.
+
+**Counterfactual dependence.** The claim is that some of the 80 attempts would have failed without the test run. The logs can partly check this. In 60 of the 80, the tests passed at once and the agent changed nothing afterward. If it would otherwise have submitted at that point, it would have submitted the same code. Those 60 would then have succeeded anyway, and at most 20 depended on the test run. A tempting reply is that an agent that had not run the tests would have been a more careless agent. That changes the agent as well as the test run. It reasons backward from the missing test run to its cause, which is the step Lewis ruled out.
+
+**Intervention.** The team can remove the test command from half of the attempts, chosen at random. Telling the agent to run the tests is a different intervention, since the instruction may change how the agent works from the first step. The instruction is what the report recommends, so it needs a group of its own.
+
+Counterfactuals are usually about what no one can observe. Here the logs go a long way toward answering the question for 60 of the 80 successes.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: does the judge like long answers?</summary>
+
+A model writes two answers to each of 1,000 questions, and an LLM judge picks the better one. If length did not matter, the longer answer would win about half the time. It wins 70% of the time, and the report says that length causes the judge to prefer an answer.
+
+**Regularity.** An answer may be longer because it covers more, and it may win because it covers more. The length and the win would then be two effects of one cause.
+
+**Counterfactual dependence.** The claim is that a winning answer would have lost had it been shorter. That is a claim about the same content in fewer words. An answer that is shorter because it says less is a different case.
+
+**Intervention.** Someone has to change the length and nothing else that matters to the judge, which is hard to do. Repeating sentences adds length and makes the answer tedious. Adding facts adds length and content. Suppose that each lengthened answer is compared with its own original, so that 50% would mean no effect. Answers with repeated sentences win 40% of the time, and answers rewritten in more words win 60%. Both experiments were careful, and they disagree about the direction of the effect.
+
+Length is easy to measure and hard to change by itself. "The effect of length" has no single value until the report says how the length was changed. The team could have each answer rewritten both longer and shorter, have people confirm that the facts are the same, and ask the judge again.
+
+Two kinds of validity are involved. Each experiment can be internally valid, so that the rewriting did cause the change in wins. Whether the rewriting changed length, and nothing else that the judge responds to, is a question of construct validity, asked here about the cause.
 
 </details>
 

@@ -1,0 +1,9 @@
+source:
+  citation: opera2012
+  url: https://arxiv.org/abs/1109.4897v4
+  local: sources/opera2012.txt
+claims:
+  cable:
+    quotes:
+    - exact: the difference originated from an optical cable not properly connected
+      section: '6.1'

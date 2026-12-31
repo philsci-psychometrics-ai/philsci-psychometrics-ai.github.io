@@ -1,0 +1,9 @@
+source:
+  citation: bennett2010
+  url: https://teenspecies.github.io/pdfs/NeuralCorrelates.pdf
+  local: sources/bennett_2010_salmon.txt
+claims:
+  not_alive:
+    quotes:
+    - exact: was not alive at the time of scanning
+      section: text

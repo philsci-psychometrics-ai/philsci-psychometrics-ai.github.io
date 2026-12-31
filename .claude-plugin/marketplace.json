@@ -1,0 +1,17 @@
+{
+  "name": "philsci-psychometrics-ai",
+  "owner": {
+    "name": "Elliot Tower"
+  },
+  "metadata": {
+    "description": "Philosophy of science and psychometrics for AI evaluation, AI safety and interpretability: the full text of the open textbook, with a skill that finds the relevant chapter for a research question.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "philsci-psychometrics-ai",
+      "source": "./",
+      "description": "Philosophy of science and psychometrics for AI evaluation, AI safety and interpretability: the full text of the open textbook, with a skill that finds the relevant chapter for a research question."
+    }
+  ]
+}

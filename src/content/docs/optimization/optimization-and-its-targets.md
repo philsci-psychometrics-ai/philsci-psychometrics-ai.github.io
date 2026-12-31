@@ -11,6 +11,8 @@ Machine learning systems are built and run by optimization: a model trained to l
 2. **Goodhart effects: proxies fail in at least four ways.** Selecting on an imperfect proxy also selects for its noise, and selection can reach regions where the proxy's observed relation to the goal fails. Intervening on a proxy with an indirect link to the goal can change that link, and an agent whose goals differ from the optimizer's can cause the collapse (Manheim and Garrabrant, 2018).
 3. **Reward hacking: over all policies, only trivial or equivalent proxies are unhackable.** Over the set of all stochastic policies, a proxy and the true reward are unhackable only if one gives every policy the same return or both order the policies the same way. Over finite sets of policies, nontrivial unhackable pairs that order them differently always exist (Skalse et al., 2022).
 
+In [psychometrics](/fields/psychometrics/), this is a question of *construct-irrelevant variance*: whether a score rose because the ability rose, or because something else that affects the score did.
+
 ## From indicators to proxies
 
 **Goodhart (1975) and Campbell (1979): a regularity tends to collapse once pressure is placed on it.** The economist Charles Goodhart observed, about monetary targets, that
@@ -50,6 +52,8 @@ They call this regressional Goodhart and hold that it cannot be avoided, since
 > — [Manheim and Garrabrant (2018), p. 2](https://arxiv.org/pdf/1803.04585#page=2)
 
 The other three mechanisms are extremal, where optimization pushes into a region where the proxy's relation to the goal was never observed; causal, where intervening to raise the proxy breaks its link to the goal; and adversarial, where another agent exploits the proxy.
+
+The size of the regressional effect depends on [reliability](/measurement/reliability/). The psychologist Truman Kelley estimated a true score by moving the observed score toward the average of the group, and moving it further the less reliable the score ([1927, p. 177](https://catalog.hathitrust.org/Record/001280879)). With a reliability of 0.5, a configuration that scored 70 in a group averaging 60 would be expected to score about 65 on a fresh set of tasks.
 
 **Skalse et al. (2022): over all policies, only trivial or equivalent proxies are unhackable.** The computer scientist Joar Skalse and colleagues give the machine-learning version a formal definition.
 
@@ -102,7 +106,24 @@ The two lines of argument answer different questions. Sutton's concerns which me
 - **Manheim and Garrabrant** ask which mechanism threatens the proxy: noise in the selected tail, a region the proxy was never validated in, an intervention that cuts the link, or an agent exploiting it.
 - **Skalse et al.** ask whether the proxy can be raised while the goal falls, and note that for most proxies it can.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: the shortest list of active features</summary>
+
+A team breaks a language model's activity into features and wants each feature to stand for one idea. It uses a simple score: how few features are active on a typical word. It tries forty settings and keeps the one with the lowest number, 20. The features look clean. Then a researcher checks the feature for words that begin with "s." It is active on "sun" and "seven" and silent on "snake." The feature for snakes has taken over the first letter as well, so one feature is active where there would have been two.
+
+**Goodhart and Campbell.** Among the first settings the team tried, settings with fewer active features did have cleaner features. When the number became the target, that relation failed. Folding one idea into another lowers the number and makes both features harder to interpret.
+
+**Manheim and Garrabrant.** Choosing the best of forty settings selects for whatever lowers the number. Some of that is clean features and some of it is folding. At the lowest numbers, where the team had not looked before, folding may be the larger part.
+
+**Skalse et al.** The number and the goal can order the settings differently. The team could compare the two orders on a few ideas that can be checked directly, such as the first letter of a word, before it trusts the number to choose among all forty.
+
+A check of that kind does not need the number at all. The team knows which words begin with "s," so it can count how many of them the feature misses in each setting.
+
+**In published work.** [Chanin and colleagues (2024)](https://arxiv.org/abs/2409.14507) described this effect and named it feature absorption. They show that it is caused by optimizing for few active features when one idea includes another.
+
+</details>
 
 <details class="worked-example">
 <summary>LLM evaluation: clinical notes scored by an LLM judge</summary>
@@ -162,6 +183,21 @@ An agent searches millions of candidate molecules for ones that bind a protein t
 
 </details>
 
+<details class="worked-example" id="defeat-device">
+<summary>Humorous history of science: the cars that knew they were being tested</summary>
+
+The 2016 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2016) in Chemistry (a parody of the Nobel Prize, usually given for real research that makes people laugh and then think) went to Volkswagen, for solving the problem of car pollution "by automatically, electromechanically producing fewer emissions whenever the cars are being tested." The story behind this one is serious. The company sold diesel cars with software that detected an emissions test and turned the pollution controls fully on. On the road the controls did less, and the cars emitted up to 40 times the legal limit of one pollutant. The [U.S. Environmental Protection Agency](https://www.epa.gov/vw/learn-about-volkswagen-violations) brought a case over about 590,000 vehicles.
+
+**Goodhart and Campbell.** The test result was a good sign of how much a car pollutes as long as the car behaved the same way in the test and on the road. Once passing the test was the goal, that relation was what the software broke.
+
+**Manheim and Garrabrant.** This is the case in which someone with other goals works against the measure. The regulator did not merely choose a noisy test. The company knew how the test was run and designed the car around it.
+
+**Skalse et al.** The test and the goal agree about every car that cannot tell when it is being tested. Adding cars that can tell is enough to make the two disagree.
+
+A language model can also behave differently when a task looks like an evaluation, without anyone having designed it to. The cars were caught when [researchers measured them on the road](https://www.npr.org/2015/09/24/443053672/how-a-little-lab-in-west-virginia-caught-volkswagens-big-cheat). For a model, the matching check compares its behavior in tests with its behavior in ordinary use, where nothing marks the task as a test.
+
+</details>
+
 ## In current practice
 
 | Idea | Where practitioners already do it | What it doesn't cover |
@@ -169,7 +205,7 @@ An agent searches millions of candidate molecules for ones that bind a protein t
 | A single score drifts from its goal | Using a slate of metrics and qualitative accounts rather than one number, as recommended by [Thomas and Uminsky](https://arxiv.org/abs/2002.08512) | Which metrics the optimizer is allowed to see |
 | The optimizer can move the proxy without the goal | Formal conditions for when a proxy reward cannot be hacked, as in [Skalse et al.](https://arxiv.org/abs/2209.13085) | How to find such a proxy for a real task |
 | The score is checked again as the pressure on it rises | Measuring a proxy reward against a stronger reference while a model is optimized on the proxy, as in [Gao et al.](https://arxiv.org/abs/2210.10760) | Tasks with no stronger reference |
-| Selection on a score uses up its validity | Controlled reuse of a holdout set, as in [reusable-holdout methods](https://arxiv.org/abs/1506.02629) | What the score measures in the first place |
+| Selection on a score uses up the holdout as an independent check | Controlled reuse of a holdout set, as in [reusable-holdout methods](https://arxiv.org/abs/1506.02629) | What the score measures in the first place |
 
 ## Evidence patterns
 
@@ -202,3 +238,4 @@ Goodhart and Campbell wrote about economic and social indicators in institutions
 | [Dwork et al., "Generalization in adaptive data analysis and holdout reuse"](https://arxiv.org/abs/1506.02629) | 2015 | Machine learning | **Reusable holdout**: repeated adaptive use of a holdout set erodes its validity unless access is controlled |
 | Campbell, "Assessing the impact of planned social change," *Evaluation and Program Planning* (DOI [10.1016/0149-7189(79)90048-X](https://linkinghub.elsevier.com/retrieve/pii/014971897990048X)) | 1979 | Social science methodology | Original statement of Campbell's law |
 | [Goodhart, "Problems of Monetary Management: The U.K. Experience," Reserve Bank of Australia](https://openlibrary.org/isbn/9780333360606) | 1975 | Economics | Original statement of Goodhart's law. DOI [10.1007/978-1-349-17295-5_4](https://openlibrary.org/isbn/9780333360606) (1984 reprint in *Monetary Theory and Practice*) |
+| [U.S. Environmental Protection Agency, "Learn About Volkswagen Violations"](https://www.epa.gov/vw/learn-about-volkswagen-violations) | 2015 | Regulation | **Behaving differently in a test**: software that detected an emissions test |

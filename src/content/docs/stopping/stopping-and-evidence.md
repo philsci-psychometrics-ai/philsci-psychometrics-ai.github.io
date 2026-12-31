@@ -11,6 +11,8 @@ An AI system can check its result after every batch of data, every training step
 2. **The likelihood principle: only the data observed count.** Two researchers with the same data have the same evidence, whatever each one planned (Birnbaum, 1962).
 3. **Anytime-valid inference: evidence can be made valid at any stopping time.** Some measures of evidence stay valid however often the data are checked (Ramdas et al., 2023).
 
+In [psychometrics](/fields/psychometrics/) and psychology, this is a question of *statistical conclusion validity*: whether the stated error rate holds when the data were checked along the way.
+
 ## From the stopping rule to anytime validity
 
 **Mayo (2018): the stopping rule changes the evidence.** On the error-statistical view of the philosopher Deborah Mayo, a result is evidence only if the procedure that produced it would rarely have produced it in error. A researcher who keeps testing until the result is significant has a procedure that almost always gets there:
@@ -68,6 +70,21 @@ The approach gives error control without depending on the stopping rule, which g
 The examples are hypothetical.
 
 <details class="worked-example">
+<summary>Mechanistic interpretability: adding prompts until the effect is significant</summary>
+
+A researcher switches off one component of a language model and compares accuracy with and without it. On the first 100 prompts accuracy is lower without the component, with p = 0.11. The researcher writes 100 more prompts and gets p = 0.07 for all 200. After another 100, p = 0.04 for all 300, and the researcher stops. The report says that the component has a significant effect.
+
+**Error statistics.** Someone who tests at 100, 200 and 300 prompts, and stops at the first p below 0.05, will report an effect about 11% of the time when there is none. The report gives the last p-value and does not mention the first two tests, so a reader will take the error rate to be 5%.
+
+**The likelihood principle.** The 300 results are the same whether the researcher planned 300 from the start or not. On this view they carry the same evidence, and the report should say how strongly they favor an effect of a stated size over none.
+
+**Anytime-valid inference.** The researcher could use a measure of evidence that allows a check after every batch. It would ask for stronger results before reporting an effect, and the researcher could stop at any point.
+
+New prompts cost almost nothing in this kind of study. Fixing the number at 2,000 before starting would avoid the problem and would also measure the size of the effect much better.
+
+</details>
+
+<details class="worked-example">
 <summary>AI safety: testing until the failure rate looks low</summary>
 
 A team may release a model if it gives harmful answers to fewer than 1% of test prompts. The team tests in batches of 100 and checks the rate after each batch. After the first batch the rate is 2%. After the fourth it is 3 in 400, or 0.75%. The team stops and reports a rate below 1%.
@@ -77,6 +94,36 @@ A team may release a model if it gives harmful answers to fewer than 1% of test 
 **The likelihood principle.** Three failures in 400 prompts are the same evidence about the failure rate whether the team planned 400 prompts or stopped there because the rate looked good. A Bayesian with a prior fixed before testing reaches the same conclusion in both cases. That conclusion may still be that a rate above 1% is quite possible.
 
 **Anytime-valid inference.** The team can compute a range for the failure rate that remains valid however often it is checked. It can look after every batch and stop once the whole range is below 1%. That will usually take far more than 400 prompts.
+
+</details>
+
+<details class="worked-example">
+<summary>Agent evaluation: when the time ran out</summary>
+
+An evaluator starts an agent on 500 tasks at once and lets them all run for six hours. When the time is up, 300 tasks have finished, and 240 of those succeeded. No one looked at the results before the end. The report gives a success rate of 80% and says that the stopping rule does no harm, because it was fixed in advance and had nothing to do with the results.
+
+**Error statistics.** The usual complaint does not apply, since there was one look and no one was waiting for a good number. The procedure can still err in one direction. Quick tasks finish first, and quick tasks may be easier. If 40% of the other 200 would have succeeded, the rate over all 500 is 64%.
+
+**The likelihood principle.** The principle says that the plan is irrelevant and that all the observed data count. "Still running after six hours" was observed for 200 tasks, and the report leaves it out. Leaving out data is not something the principle permits.
+
+**Anytime-valid inference.** These methods allow stopping for any reason. They also assume something about how results arrive, for instance that each new task is a fair draw from the tasks of interest. Here the results arrived in order of speed. A range computed from the first 300 would describe tasks that finish early, however carefully it allowed for the stopping time.
+
+The stop was fixed in advance and no one looked early, and the number can still be wrong. The report could say that 240 of the 500 tasks, or 48%, succeeded within six hours. A success rate without a time limit needs the other 200 to finish.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: the day a model took the lead</summary>
+
+A public website shows people two anonymous answers and asks which is better. After 10,000 votes between models A and B, model A has 5,100. The website had planned to count once, at 10,000 votes, and it reports that model A is significantly better, with p = 0.046. The company that makes model A had checked the count after every 100 votes, ready to announce a win on the first day that its model was significantly ahead. That day is today, and it announces the same result.
+
+**Error statistics.** The website's error rate is the one it states. The company's is not. If the two models were equal, a single count would show model A significantly ahead 2.5% of the time, and checking after every 100 votes would show it at some point about 20% of the time. The votes are the same, and the evidence differs.
+
+**The likelihood principle.** The plans are irrelevant, so the website and the company have the same evidence. That does not make the evidence strong, and how strong it is depends on the prior. Compare an exact tie with a view on which every possible share of the votes was equally likely beforehand. These votes are about 11 times more probable if the models are tied, although p is below 0.05. Compare a tie with a view that expected a close race, and the votes favor neither.
+
+**Anytime-valid inference.** The website could publish a range for model A's share that remains valid at every moment. It would then not matter who was watching the count, or why they chose today.
+
+Ignoring the company's repeated checks may sound lenient. With either of these priors, the position that ignores them finds the votes weaker than the p-value suggests. Collecting 10,000 new votes, with one count fixed in advance, would test the lead again.
 
 </details>
 
@@ -100,6 +147,7 @@ An agent compares two prompting strategies for a protein-function prediction tas
 | The stopping rule changes the evidence | [Preregistered](/testing/falsification-and-severe-testing/) sample sizes and stopping rules; clinical trials with interim analyses planned in advance and the error rate spent across them | Stopping that was not planned |
 | Only the data observed count | Bayesian analyses with priors that state beliefs held before the data | Default priors for composite nulls, and priors chosen in light of the data |
 | Evidence valid at any stopping time | Online experimentation platforms that report always-valid p-values for continuously monitored tests | Power: the tests can need larger samples |
+| Stopping when a score is precise enough | Adaptive tests, which choose each question from the answers so far and stop once the standard error of the ability estimate falls below a limit fixed in advance ([*AI Measurement Science*, §6.2](https://aimslab.stanford.edu/textbook/)) | Whether the score measures the right thing |
 
 ## Evidence patterns
 

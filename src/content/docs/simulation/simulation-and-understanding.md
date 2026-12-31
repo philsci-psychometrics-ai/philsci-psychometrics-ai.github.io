@@ -11,6 +11,8 @@ Explanation is supposed to produce understanding. Simulation enters science in t
 2. **Verification and validation: checking that the code solves the model and checking that the model fits the world cannot be cleanly separated** (Winsberg, 2010).
 3. **Understanding: a theory is intelligible when its consequences can be seen without exact calculation.** Understanding a phenomenon, unlike the feeling of understanding, requires an empirically adequate and consistent explanation based on an intelligible theory (de Regt, 2017).
 
+The closest idea in [psychometrics](/fields/psychometrics/) is *extrapolation*: whether performance on a simulated task says how the system will do on the real one.
+
 ## From calculation to knowledge
 
 **Humphreys (2004): epistemic opacity.** The philosopher Paul Humphreys argued that computer simulations are opaque in a way earlier mathematical models were not. A calculation done by hand can be followed step by step. A simulation has too many steps for anyone to check, and he gave the reason this costs understanding:
@@ -63,6 +65,8 @@ Understanding in this sense is relative to the scientists using a model, unlike 
 
 **"A simulation is just a calculation."** On the narrow definition it is a program that approximates the solution of a model's equations. In practice the model is chosen, tuned and calibrated alongside the code, and the result depends on all three.
 
+**"Validated means the same thing everywhere."** In simulation, validation asks whether the model represents the real system well enough for its purpose. In psychometrics, it asks whether the evidence supports what a score is taken to mean and how it is used. A simulated customer can pass the first check while the agent's score fails the second, for instance if agents that do better with simulated customers do no better with real ones.
+
 **"Machine learning is a kind of simulation."** The SEP entry separates them. Simulations are used where theory and causal structure can be assumed. Machine learning is often used where they are unknown. The two are now combined, with simulations generating training data and networks replacing expensive parts of simulations, and how to trust the combination is a new question.
 
 </details>
@@ -73,7 +77,24 @@ Understanding in this sense is relative to the scientists using a model, unlike 
 - **Verification and validation** ask which data the model was checked against, and whether those data were used in building it. A model validated on held-out data from the training source is validated for that source only.
 - **Understanding** asks whether the people using a model can say what it will do in a new case without running it, and which factors make the difference to its output. A model that can only be run, never anticipated, does not pass de Regt's test.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
+
+<details class="worked-example">
+<summary>Mechanistic interpretability: a copy that is easier to read</summary>
+
+A team builds a copy of a language model from parts that people can read, and the copy gives the same next word as the original on 82% of ordinary text. The team traces how the copy finishes a rhyming couplet, and finds that it chooses the rhyming word before it writes the line. The report says that the original model plans its rhymes.
+
+**Epistemic opacity.** The full trace has 5,000 links, and the report shows 20. The copy is easier to read than the original, and a person still has to decide which links matter without following them all.
+
+**Verification and validation.** The team checked that the copy computes what it was built to compute. Whether it fits the original is another question. An average of 82% does not say whether this couplet is among the cases that match, or whether the copy reaches the same word in the same way.
+
+**Understanding.** The explanation is easy to grasp, and it is about the copy. A test of whether it gives understanding of the original is to use it to predict something new. If the original plans its rhymes, then removing the planned word from its activity early in the line should change how the whole line is written.
+
+The team can make that change in the original model. If the line changes as predicted, the copy has led to a finding about the original. If it does not, the explanation describes the copy alone.
+
+**In published work.** [Lindsey and colleagues (2025)](https://transformer-circuits.pub/2025/attribution-graphs/biology.html) studied how a model rhymes by this method and then made the test in the original model. When they suppressed the planned word, the model rewrote the line to end in another one.
+
+</details>
 
 <details class="worked-example">
 <summary>Agent evaluation: testing with simulated customers</summary>
@@ -89,15 +110,45 @@ A company tests a support agent on 5,000 conversations in which a language model
 </details>
 
 <details class="worked-example">
+<summary>AI safety: an agent that never got out</summary>
+
+A team wants to know whether an agent could break out of a company's computer network. It builds a simulated network and runs the agent in it 500 times. The agent never gets out, and the report says that it cannot break out of a network like this one. In 130 of the runs the agent tried a command that the simulated network does not support, received an error message, and got no further.
+
+**Epistemic opacity.** Each run has thousands of steps, and no one has read them all. The simulation can still be checked from outside, against a case with a known answer. The team could simulate a network that experts once broke into, and see whether their method works there.
+
+**Verification and validation.** The missing command could be called a fault in the program, or a fault in its picture of a real network. Winsberg's point is that the two checks do not separate cleanly, and here they fail in the same place. In those 130 runs the agent met a gap in the simulation, and the error message says nothing about whether the attempt would have worked on a real network.
+
+**Understanding.** The team understands the result, in de Regt's sense, if it can say which protection stopped the agent, and roughly what would happen without it, before running the agent another 500 times.
+
+A command that is missing from the simulation can make the agent look safer than it is. Adding the command and repeating those 130 runs would show how many of the failures belonged to the agent.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent trusting a structure prediction</summary>
 
 An agent designing a drug candidate uses a protein structure predictor with a strong benchmark record to model its target, docks candidate molecules into the predicted pocket, and reports the best binder as likely to work.
 
 **Epistemic opacity.** No one can trace why the predictor placed the pocket where it did. Its benchmark record was set on proteins with known structures, most of them similar to proteins in its training data. Whether this target is like those proteins is the question the record cannot answer.
 
-**Verification and validation.** The benchmark validates the predictor against experimentally solved structures. The agent's use, the shape of a binding pocket in a protein with no close relatives, is a different purpose. Validation is for a purpose, and this one was not tested.
+**Verification and validation.** The benchmark validates the predictor against experimentally solved structures. The agent's use, the shape of a binding pocket in a protein with no close relatives, is a different purpose. Validation is for a purpose, and the predictor was not tested for this purpose.
 
 **Understanding.** The predicted structure gives the shape of the pocket, but not which residues make the difference to binding. Nobody can say from it how a change to the molecule would change the fit without docking it again. The report should say that the binding prediction rests on a predicted structure, and how close the target is to the predictor's validated range.
+
+</details>
+
+<details class="worked-example" id="random-promotion">
+<summary>Humorous history of science: promote people at random</summary>
+
+The 2010 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2010) in Management (a parody of the Nobel Prize, given for real research that makes people laugh and then think) went to three researchers who showed that an organization could become more efficient if it promoted people at random. The result came from a [simulation](https://arxiv.org/abs/0907.0455) of a company with 160 positions on six levels. It depends on one assumption, that being good at a job says nothing about being good at the next job up. If that is so, promoting the best person moves someone from a job they do well to a job they may do badly, and leaves them there. When the researchers assumed that skill mostly carries over, promoting the best person was the best policy.
+
+**Epistemic opacity.** This simulation is small enough to follow. The reason for the result can be stated in two sentences, and a reader who has understood them no longer needs the simulation to believe it.
+
+**Verification and validation.** The program did what it was built to do. Whether real companies are like it is a separate question, and the paper does not test one. What it shows is what would follow if skill did not carry over.
+
+**Understanding.** Someone who remembers only "promote people at random" has learned the wrong thing. Someone who has understood the result can predict when it fails: where the next job is much like the last one.
+
+Choosing an AI system for a new job on the basis of its score at another raises the same question. The simulation does not say that the choice should be random. It says that a good deal depends on whether the skill carries over, which can be measured.
 
 </details>
 
@@ -168,3 +219,4 @@ De Regt, *Understanding Scientific Understanding* (Oxford University Press, 2017
 | [De Regt, *Understanding Scientific Understanding*, Oxford University Press](https://academic.oup.com/book/36363) | 2017 | Philosophy of science | Understanding is not a feeling. DOI [10.1093/oso/9780190652913.001.0001](https://academic.oup.com/book/36363) |
 | [Elgin, *True Enough*, MIT Press](https://direct.mit.edu/books/book/3523) | 2017 | Philosophy | Understanding through felicitous falsehoods. DOI [10.7551/mitpress/9780262036535.001.0001](https://direct.mit.edu/books/book/3523) |
 | [Durán and Formanek, "Grounds for Trust: Essential Epistemic Opacity and Computational Reliabilism," *Minds and Machines* 28(4)](https://link.springer.com/article/10.1007/s11023-018-9481-6) | 2018 | Philosophy | Trust without transparency. DOI [10.1007/s11023-018-9481-6](https://link.springer.com/article/10.1007/s11023-018-9481-6) |
+| [Pluchino, Rapisarda and Garofalo, "The Peter Principle Revisited: A Computational Study," *Physica A* 389(3)](https://arxiv.org/abs/0907.0455) | 2010 | Complex systems | **A result that depends on an assumption**: random promotion when skill does not carry over |

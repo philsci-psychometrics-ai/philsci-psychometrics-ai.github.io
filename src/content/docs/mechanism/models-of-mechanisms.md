@@ -11,6 +11,8 @@ A model can fit a system's behavior perfectly and say nothing about its parts. A
 2. **Sketches and schemas: a schema has placeholders, and a sketch has gaps.** A schema describes a mechanism with placeholders that can be filled in with known parts and activities. A sketch is incomplete, and its gaps can be marked by black boxes or masked by terms that name an activity without saying how it is carried out (Craver and Darden, 2013).
 3. **How-possibly, how-plausibly, how-actually: models of a mechanism range from conjecture to established description.** Schemas range from how-possibly, a loosely constrained conjecture, through how-plausibly, consistent with the known evidence, to how-actually, a description of how the mechanism in fact works. Nonstandard tests, under which rival schemas diverge, are frequently what sorts them (Craver and Darden, 2013).
 
+The closest idea in [psychometrics](/fields/psychometrics/) is *construct representation*: whether a model describes the processes behind the answers, or only reproduces the answers.
+
 ## From a model that fits to a model of how it works
 
 **Craver and Kaplan (2020): phenomenal models.** A model can reproduce what a system does without describing how. Carl Craver and David Kaplan call this a phenomenal model:
@@ -78,7 +80,7 @@ Pearl's ladder is the one ML readers know, and he states its limit:
 
 A model fit to observational data with no causal assumptions, however large, is on the first rung of his ladder.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: a diagram of how a model reads reviews</summary>
@@ -94,6 +96,38 @@ A language model labels product reviews as positive or negative. A researcher wr
 </details>
 
 <details class="worked-example">
+<summary>AI safety: a formula for how often attacks succeed</summary>
+
+A team tests whether rewording a harmful request gets past a model's refusals. One rewording, chosen at random, succeeds 1% of the time. With 10 rewordings at least one succeeds 10% of the time, and with 100 at least one succeeds 63% of the time. The formula 1 − 0.99ⁿ takes the first number and predicts the other two. The report says that every attempt is a roll of the dice, so limiting the number of attempts will protect the model.
+
+**Phenomenal model.** The formula takes in a number of attempts and gives out a success rate. It fits well and describes nothing inside the model. "A roll of the dice" is an interpretation added to it.
+
+**Sketch.** "The attack gets past the refusals" is a filler phrase. It does not say what happens in the model when a rewording works.
+
+**How-possibly.** On a rival account, one rewording in a hundred always works and the other ninety-nine never do. Someone who draws rewordings at random from a large supply gets the same three numbers. More tests of this kind cannot separate the two. Sending each rewording 100 times can. If every attempt is a roll of the dice, most rewordings will work at least once. On the rival account, only about one rewording in a hundred ever works, and it works every time. The test needs several hundred rewordings, since so few would work on the rival account.
+
+The two accounts call for different defenses. If every attempt is a roll of the dice, limiting attempts lowers the risk, though at least one of ten attempts still succeeds 10% of the time. On the rival account, a person who has found a rewording that works needs one attempt and can share it, so the team also has to find those rewordings first. The truth may lie between the two, and the same test shows where.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: how a judge reaches its total</summary>
+
+A language model grades essays. It gives each essay 1 to 10 for accuracy, clarity and completeness, and then a total. In 97% of 2,000 essays the total is the rounded average of the three. The report says that the judge assesses the three qualities separately and combines them, so its accuracy score can be used alone to find essays with factual errors.
+
+**Phenomenal model.** The formula relates the numbers that the judge writes to each other. It is at most a phenomenal model of the last step, from three scores to a total. It does not say how an essay leads to any of the scores, which is what the report needs.
+
+**Sketch.** "Assesses" and "combines" are filler terms. How the judge goes from an essay to a 7 for accuracy is an empty box.
+
+**How-possibly.** On a rival account, the judge forms one overall impression, writes three numbers close to it, and averages them. Ordinary essays cannot separate the two accounts, because good essays tend to be good in all three ways. Unusual essays can. Take well-written essays, change three facts in each to false ones, and leave everything else alone. If the accuracy score falls and the clarity score does not, the report's account gains support. If both fall together, the judge may have one impression with three names.
+
+If neither score falls, the judge may not know the facts. The team should change only facts that the judge states correctly when asked directly.
+
+Psychologists call the rival account a halo effect: ratings of different qualities are pulled together by one general impression. [Campbell and Fiske (1959)](https://psycnet.apa.org/doi/10.1037/h0046016) discuss an example from the psychologist Edward Thorndike, in which ratings of teachers' intelligence and of their voices went together more closely than seemed reasonable. The altered essays are a test of discriminant validity: when only the facts change, only the accuracy score should fall.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent proposing a signaling pathway</summary>
 
 An agent is given single-cell expression data from a tissue before and after a drug. It fits a model that predicts each cell's post-treatment state from its pre-treatment state, then reads the model's largest weights as a pathway: the drug suppresses gene A, which releases gene B, which activates the response. It reports the pathway as the mechanism of the drug's effect.
@@ -103,6 +137,21 @@ An agent is given single-cell expression data from a tissue before and after a d
 **Sketch.** "Suppresses," "releases" and "activates" are filler terms. The report names three parts and no activity, so it is a sketch with three black boxes.
 
 **How-possibly.** Other pathways through the same genes, and pathways through different genes, would produce the same before-and-after data. Nothing in the report tests the proposed pathway under conditions where the alternatives predict something else, so it is a how-possibly schema, and the right statement is that one possible pathway is P.
+
+</details>
+
+<details class="worked-example" id="dinosaur-chickens">
+<summary>Humorous history of science: chickens with dinosaur tails</summary>
+
+The 2015 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2015) in Biology (a parody of the Nobel Prize, given for real research that makes people laugh and then think) went to a team that attached artificial tails to chickens to learn how dinosaurs walked. Birds descend from dinosaurs, but they walk in a crouch and swing the leg from the knee, while dinosaurs such as *Tyrannosaurus* are thought to have stood straighter and swung it from the hip. One proposed reason is the tail, which put a dinosaur's weight further back. Bruno Grossi and his colleagues raised four chicks to adulthood wearing a stick with a clay base where a tail would be. [The chickens](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088458) stood with straighter legs and moved them more from the hip.
+
+**Phenomenal model.** Dressing a chicken to look like a dinosaur would only reproduce an appearance. The tail was there to move the bird's weight backward, which is the cause that the explanation proposes.
+
+**Sketch.** "The tail changed the way they walked" leaves a gap, since a stick could also change the walk by being heavy or by getting in the way. A second group of chickens carried the same weight without a tail, and their walk did not change in this way. That filled part of the gap.
+
+**How-possibly.** The result shows that moving the weight can produce this kind of walk in an animal related to dinosaurs. It makes the explanation more plausible. That dinosaurs did walk this way, and for this reason, also needs evidence from bones and footprints.
+
+Researchers train small language models to study large ones for the same reason. The question to ask of the small model is the question to ask of the chicken: does it share the cause that is being studied, or does it only look similar?
 
 </details>
 
@@ -158,3 +207,4 @@ Pearl and Mackenzie, *The Book of Why* (Basic Books, 2018), chapter 1, "The Ladd
 | [Craver and Darden, *In Search of Mechanisms*, University of Chicago Press](https://openlibrary.org/isbn/9780226039794) | 2013 | Philosophy of biology | **Sketches, schemas and support**: the dimensions along which descriptions of mechanisms vary |
 | [Pearl, "The Seven Tools of Causal Inference, with Reflections on Machine Learning," *Communications of the ACM* 62(3)](https://ftp.cs.ucla.edu/pub/stat_ser/r481-reprint.pdf) | 2019 | Computer science | **Causal hierarchy**: association, intervention, counterfactual |
 | [Pearl and Mackenzie, *The Book of Why*, Basic Books](https://www.basicbooks.com/titles/judea-pearl/the-book-of-why/9780465097609/) | 2018 | Computer science | The causal hierarchy for a general reader |
+| [Grossi et al., "Walking Like Dinosaurs: Chickens with Artificial Tails Provide Clues about Non-Avian Theropod Locomotion," *PLoS ONE* 9(2)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0088458) | 2014 | Paleontology | **A model that shares the cause**: moving a chicken's weight to test an explanation |

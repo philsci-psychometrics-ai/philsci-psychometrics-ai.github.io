@@ -1,7 +1,7 @@
 {
   "name": "philsci-empirical-ai",
   "version": "1.0.0",
-  "description": "Philosophy of Science for Machine Learning Research",
+  "description": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

@@ -1,0 +1,24 @@
+source:
+  citation: borsboom2005
+  url: https://www.cambridge.org/core/product/identifier/9780511490026/type/book
+  local: sources/borsboom_2005_measuring_the_mind.pdf
+  extract_cmd: pdftotext {} -
+claims:
+  mr_brown:
+    quotes:
+    - exact: Suppose we ask an individual, Mr Brown, repeatedly whether he is in favour of the United
+        Nations; suppose further that after each question we ‘wash his brains’ and ask him the same question
+        again.
+      section: 2.2.1 The formal stance (Lazarsfeld 1959, quoted in Lord and Novick 1968)
+      page: 17
+  every_test_has_true_score:
+    quotes:
+    - exact: literally every test has a true score associated with it
+      section: 2.2.3 True scores as construct scores
+      page: 33
+  precision_vs_validity:
+    quotes:
+    - exact: reliability has to do with the precision of the measurement procedure, while validity involves
+        the question whether the intended attribute is indeed being measured
+      section: 2.2.3 True scores as construct scores
+      page: 32

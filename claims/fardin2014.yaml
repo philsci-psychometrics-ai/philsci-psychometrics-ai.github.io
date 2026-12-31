@@ -1,0 +1,9 @@
+source:
+  citation: fardin2014
+  url: https://drgoulu.com/wp-content/uploads/2017/09/Rheology-of-cats.pdf
+  local: sources/fardin2014.txt
+claims:
+  liquid_solid:
+    quotes:
+    - exact: I propose here to check if the panda’s claim that the cats are liquid is solid
+      section: text

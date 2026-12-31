@@ -1,4 +1,106 @@
 {
+  "/fields/psychometrics/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/causation/actual-causation/",
+      "title": "Actual Causation"
+    },
+    {
+      "slug": "/causation/causation-and-intervention/",
+      "title": "Causation and Intervention"
+    },
+    {
+      "slug": "/data/data-and-phenomena/",
+      "title": "Data and Phenomena"
+    },
+    {
+      "slug": "/explanation/prediction-and-explanation/",
+      "title": "Prediction and Explanation"
+    },
+    {
+      "slug": "/forking/forking-paths/",
+      "title": "Forking Paths"
+    },
+    {
+      "slug": "/identity/identity-across-systems/",
+      "title": "Identity Across Systems"
+    },
+    {
+      "slug": "/identity/identity-criteria/",
+      "title": "Identity Criteria"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/measurement/reliability/",
+      "title": "Reliability"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
+    },
+    {
+      "slug": "/mechanism/intervention-and-use/",
+      "title": "Intervention and Use"
+    },
+    {
+      "slug": "/mechanism/mechanism/",
+      "title": "Mechanism"
+    },
+    {
+      "slug": "/mechanism/models-of-mechanisms/",
+      "title": "Models of Mechanisms"
+    },
+    {
+      "slug": "/mechanism/parts-of-a-mechanism/",
+      "title": "Parts of a Mechanism"
+    },
+    {
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
+    },
+    {
+      "slug": "/optimization/optimization-and-its-targets/",
+      "title": "Optimization and Its Targets"
+    },
+    {
+      "slug": "/scope/scope-and-licensing/",
+      "title": "Scope and Licensing"
+    },
+    {
+      "slug": "/simulation/simulation-and-understanding/",
+      "title": "Simulation and Understanding"
+    },
+    {
+      "slug": "/stopping/stopping-and-evidence/",
+      "title": "Stopping and Evidence"
+    },
+    {
+      "slug": "/testing/falsification-and-severe-testing/",
+      "title": "Falsification and Severe Testing"
+    },
+    {
+      "slug": "/transfer/transfer-and-scope/",
+      "title": "Transfer and Scope"
+    },
+    {
+      "slug": "/values/values-and-evidence/",
+      "title": "Values and Evidence"
+    }
+  ],
   "/names/names-and-descriptions/": [
     {
       "slug": "/categories/fuzzy-categories-and-splitting/",
@@ -6,7 +108,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/individuation/",
@@ -24,7 +126,11 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/measurement/reliability/",
+      "title": "Reliability"
     },
     {
       "slug": "/mechanism/mechanism/",
@@ -46,7 +152,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/individuation/",
@@ -57,7 +163,37 @@
       "title": "Names and Descriptions"
     }
   ],
-  "/measurement/validity/": [
+  "/measurement/reliability/": [
+    {
+      "slug": "/categories/fuzzy-categories-and-splitting/",
+      "title": "Fuzzy Categories and Splitting"
+    },
+    {
+      "slug": "/data/data-and-phenomena/",
+      "title": "Data and Phenomena"
+    },
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/measurement/validity/",
+      "title": "Validity"
+    },
+    {
+      "slug": "/optimization/optimization-and-its-targets/",
+      "title": "Optimization and Its Targets"
+    }
+  ],
+  "/measurement/measurement/": [
     {
       "slug": "/categories/fuzzy-categories-and-splitting/",
       "title": "Fuzzy Categories and Splitting"
@@ -68,15 +204,15 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
-      "slug": "/measurement/measurement/",
-      "title": "Measurement"
+      "slug": "/measurement/reliability/",
+      "title": "Reliability"
     },
     {
-      "slug": "/scope/scope-and-licensing/",
-      "title": "Scope and Licensing"
+      "slug": "/measurement/validity/",
+      "title": "Validity"
     }
   ],
   "/causation/causation-and-intervention/": [
@@ -90,7 +226,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/validity/",
@@ -107,8 +243,12 @@
       "title": "Causation and Intervention"
     },
     {
+      "slug": "/claude-code-plugin/",
+      "title": "Claude Code Plugin"
+    },
+    {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/mechanism/",
@@ -130,7 +270,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/models-of-mechanisms/",
@@ -152,7 +292,29 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/mechanism/mechanism/",
+      "title": "Mechanism"
+    }
+  ],
+  "/mechanism/parts-of-a-mechanism/": [
+    {
+      "slug": "/claude-code-plugin/",
+      "title": "Claude Code Plugin"
+    },
+    {
+      "slug": "/fields/causal-inference/",
+      "title": "Causal Inference"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/mechanism/individuation/",
+      "title": "Individuation"
     },
     {
       "slug": "/mechanism/mechanism/",
@@ -174,7 +336,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/validity/",
@@ -192,7 +354,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/validity/",
@@ -203,24 +365,6 @@
       "title": "Simulation and Understanding"
     }
   ],
-  "/mechanism/parts-of-a-mechanism/": [
-    {
-      "slug": "/fields/causal-inference/",
-      "title": "Causal Inference"
-    },
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/mechanism/individuation/",
-      "title": "Individuation"
-    },
-    {
-      "slug": "/mechanism/mechanism/",
-      "title": "Mechanism"
-    }
-  ],
   "/causation/actual-causation/": [
     {
       "slug": "/fields/causal-inference/",
@@ -228,7 +372,7 @@
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/intervention-and-use/",
@@ -237,30 +381,64 @@
     {
       "slug": "/names/names-and-descriptions/",
       "title": "Names and Descriptions"
+    },
+    {
+      "slug": "/values/values-and-evidence/",
+      "title": "Values and Evidence"
     }
   ],
-  "/measurement/measurement/": [
+  "/measurement/validity/": [
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
+    {
+      "slug": "/forking/forking-paths/",
+      "title": "Forking Paths"
+    },
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/measurement/measurement/",
+      "title": "Measurement"
+    },
+    {
+      "slug": "/measurement/reliability/",
+      "title": "Reliability"
+    },
+    {
+      "slug": "/scope/scope-and-licensing/",
+      "title": "Scope and Licensing"
+    }
+  ],
+  "/categories/fuzzy-categories-and-splitting/": [
     {
       "slug": "/fields/psychometrics/",
       "title": "Psychometrics"
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
+      "slug": "/names/names-and-descriptions/",
+      "title": "Names and Descriptions"
     }
   ],
   "/identity/identity-across-systems/": [
+    {
+      "slug": "/fields/psychometrics/",
+      "title": "Psychometrics"
+    },
     {
       "slug": "/identity/identity-criteria/",
       "title": "Identity Criteria"
     },
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/mechanism/individuation/",
@@ -275,20 +453,10 @@
       "title": "Transfer and Scope"
     }
   ],
-  "/optimization/optimization-and-its-targets/": [
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/testing/falsification-and-severe-testing/",
-      "title": "Falsification and Severe Testing"
-    }
-  ],
   "/testing/falsification-and-severe-testing/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/measurement/",
@@ -302,7 +470,7 @@
   "/forking/forking-paths/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/validity/",
@@ -317,30 +485,40 @@
       "title": "Falsification and Severe Testing"
     }
   ],
+  "/claude-code-plugin/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    }
+  ],
+  "/optimization/optimization-and-its-targets/": [
+    {
+      "slug": "/index/",
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/testing/falsification-and-severe-testing/",
+      "title": "Falsification and Severe Testing"
+    }
+  ],
   "/stopping/stopping-and-evidence/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
+    },
+    {
+      "slug": "/measurement/reliability/",
+      "title": "Reliability"
     },
     {
       "slug": "/measurement/validity/",
       "title": "Validity"
     }
   ],
-  "/categories/fuzzy-categories-and-splitting/": [
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/names/names-and-descriptions/",
-      "title": "Names and Descriptions"
-    }
-  ],
   "/scope/scope-and-licensing/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     },
     {
       "slug": "/measurement/validity/",
@@ -350,49 +528,31 @@
   "/explanation/prediction-and-explanation/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     }
   ],
   "/data/data-and-phenomena/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     }
   ],
   "/simulation/simulation-and-understanding/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     }
   ],
   "/values/values-and-evidence/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    }
-  ],
-  "/fields/psychometrics/": [
-    {
-      "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
-    },
-    {
-      "slug": "/measurement/measurement/",
-      "title": "Measurement"
-    },
-    {
-      "slug": "/measurement/validity/",
-      "title": "Validity"
-    },
-    {
-      "slug": "/scope/scope-and-licensing/",
-      "title": "Scope and Licensing"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     }
   ],
   "/mailto:elliot@elliottower.ai/": [
     {
       "slug": "/index/",
-      "title": "Philosophy of Science for Machine Learning Research"
+      "title": "Philosophy of Science and Psychometrics for Empirical AI Research and Applications"
     }
   ]
 }

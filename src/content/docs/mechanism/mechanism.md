@@ -11,7 +11,9 @@ AI systems for science increasingly report discoveries: a gene that drives a dis
 2. **A mechanism is the mechanism for a phenomenon.** Mechanisms are defined only relative to the phenomenon they cause, underlie or explain (Glennan, 1996). Discovering a mechanism typically revises the description of that phenomenon.
 3. **The Russo–Williamson thesis: a causal claim typically needs two kinds of evidence.** A causal claim typically requires evidence that the cause makes a difference and evidence of how it produces the effect (Russo and Williamson, 2007).
 
-[Individuation](/mechanism/individuation/) covers how to choose the parts to study. The next three pages address the questions this page opens: [what a model of a mechanism can be](/mechanism/models-of-mechanisms/), [how to tell whether a part belongs to one](/mechanism/parts-of-a-mechanism/), and [whether an intervention shows that the system uses the part](/mechanism/intervention-and-use/).
+In [psychometrics](/fields/psychometrics/), this is a question of *evidence from response processes*: how the system produces its answers, beyond how many are right.
+
+[Individuation](/mechanism/individuation/) covers how to divide a system into parts. The next three pages address the questions this page opens: [what a model of a mechanism can be](/mechanism/models-of-mechanisms/), [how to tell whether a part belongs to one](/mechanism/parts-of-a-mechanism/), and [whether an intervention shows that the system uses the part](/mechanism/intervention-and-use/).
 
 ## From correlation to mechanism
 
@@ -45,6 +47,8 @@ The mechanism for a disease is not one thing. The mechanism for its onset, for i
 >
 > — [Craver, Tabery and Illari (2024), "Mechanisms in Science," SEP, §4.2](https://plato.stanford.edu/entries/science-mechanisms/#MechEvidMediDisc)
 
+The testing standards count response processes as a source of validity evidence. For a test of mathematical reasoning, it matters whether the people tested are reasoning, or following a routine that works only on these questions ([AERA, APA and NCME, 2014, p. 15](https://www.testingstandards.net/open-access-files.html)). With people, such evidence comes from interviews, successive drafts and response times. With a language model, the internal activity can be recorded and changed, so a study of mechanism can also be evidence about what a benchmark score means.
+
 <details class="worked-example">
 <summary>Objections and replies</summary>
 
@@ -69,7 +73,7 @@ The mechanism for a disease is not one thing. The mechanism for its onset, for i
 >
 > — [Craver, Tabery and Illari (2024), "Mechanisms in Science," SEP, §2.2](https://plato.stanford.edu/entries/science-mechanisms/#WhatMechNot)
 
-**"The mechanism of X" names one thing.** It names one thing per phenomenon. A gene can be part of the mechanism for a disease's onset and no part of the mechanism for its progression, and a report that does not say which phenomenon it explains cannot be checked against either.
+**"The mechanism of X" names one thing.** It names a different mechanism for each phenomenon that X could mean. A gene can be part of the mechanism for a disease's onset and no part of the mechanism for its progression, and a report that does not say which phenomenon it explains cannot be checked against either.
 
 </details>
 
@@ -79,7 +83,7 @@ The mechanism for a disease is not one thing. The mechanism for its onset, for i
 - **Glennan's point** asks which phenomenon the reported mechanism is the mechanism for, stated closely enough that a rival mechanism would predict something different.
 - **Russo and Williamson** ask for both kinds of evidence: that the factor makes a difference, and how it does.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science.
 
 <details class="worked-example">
 <summary>Mechanistic interpretability: components that are active during subtraction</summary>
@@ -95,6 +99,51 @@ A researcher gives a language model subtraction problems and finds twelve compon
 </details>
 
 <details class="worked-example">
+<summary>AI safety: a person approves every action</summary>
+
+An agent does office tasks with a fixed time limit. In a randomized test it does 5,000 tasks freely and 5,000 in which a person must approve each action. Harmful actions fall from 50 to 10. The report says that human reviewers catch four out of five harmful actions.
+
+**The minimal mechanism.** The report names parts and an activity: reviewers who read requests and reject the bad ones. The records show 3 rejections in the whole test. An activity that happened 3 times cannot account for 40 missing harmful actions. Another part of the arrangement is the time limit. Waiting for approval may have used up the time: the agent took 4 actions per task where it had taken 20.
+
+**Glennan's point.** Harmful actions per task fell by 80%. Harmful actions as a share of all actions stayed about the same: 50 in 100,000 and 10 in 20,000 are both 0.05%, though 10 is a small number to judge from. The phenomenon to explain may be that the agent did less. "Reviewers catch mistakes" is a mechanism for something that rarely happened.
+
+**Russo and Williamson.** The randomized test is good evidence that the approval step makes a difference, but not of how it does so. Evidence of the mechanism matters because the approval step will be used elsewhere. With a longer time limit, the protection could disappear while every reviewer is still in place.
+
+A third group, run in a test environment, could have every request approved automatically after the same wait, with the agent told that a person is reviewing. That would show how much of the effect does not depend on the reviewers' decisions. None of this shows that reviewers can be removed. An agent that is trying to do harm is a different phenomenon, and the test did not include one.
+
+</details>
+
+<details class="worked-example">
+<summary>LLM evaluation: a search tool that was rarely used</summary>
+
+A model answers 1,000 factual questions without a search tool and then with one. The test gives no credit for "I don't know." The score rises from 60% to 70%, and the report says that the model does better because it looks up facts it does not know. The logs show that it searched on 200 of the questions. On those, right answers rose from 100 to 130. On the 800 where it did not search, they rose from 500 to 570.
+
+**The minimal mechanism.** The report names a part, the search tool, and an activity, looking facts up. On 800 questions the tool was never used, and 70 of the 100 additional right answers came from there.
+
+**Glennan's point.** "Does better" does not describe the phenomenon closely enough. On those 800 questions the model said "I don't know" 150 times without the tool and 30 times with it. Of the 120 questions it now answers, 70 are right and 50 are wrong. Most of the gain comes from a model that declines less often, and its wrong answers rose too. That is a different phenomenon from knowing more, and it needs a different mechanism.
+
+**Russo and Williamson.** The same questions, with and without the tool, are good evidence that having the tool makes a difference. The report has no evidence of how, and the logs count against its explanation for most of the gain.
+
+A tool that always replies "search unavailable" would separate being offered a tool from using one. If the 70 additional right answers remain, being offered a tool was enough.
+
+</details>
+
+<details class="worked-example">
+<summary>AI safety: why long conversations go wrong</summary>
+
+A team runs 2,000 scripted conversations of 40 turns. Every turn is a harmful request, and the requests are shuffled so that late ones are no harder than early ones. The model gives a harmful answer in 0.5% of conversations at turn 1 and in 18% at turn 40. The report says that safety training wears off as a conversation gets longer.
+
+**The minimal mechanism.** "Wears off" restates the rising numbers. It names no part, nothing that a part does, and no arrangement that would make the rate rise.
+
+**Glennan's point.** The report takes the phenomenon to be a slow fading. Following each conversation separately shows something else. In conversations with no harmful answer so far, the rate is 0.5% at every turn, the last as well as the first. After one harmful answer, nearly every later answer in that conversation is harmful too. A small constant chance of a first slip, with slips that last, is enough to reach 18% by turn 40. The phenomenon to explain is why one slip is followed by more.
+
+**Russo and Williamson.** One possible mechanism is that each answer becomes part of the text the model reads next, and the model continues in the manner of what it reads. Another is that something else in the conversation changed the model's behavior, and the first slip was only the first sign of it. To find out whether the slip makes a difference, the team can take conversations that slipped, replace the harmful answer with a refusal, and continue them. If the later answers are then mostly refusals, the slip made the difference. If they are still mostly harmful, something else did. Changing only the tone of the harmful answer, or only its content, would start to show how.
+
+The remedy depends on the answer. If one slip leads to the next, removing the harmful answer from the conversation may help more than keeping conversations short.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: an agent reporting a disease mechanism</summary>
 
 An agent analyzes a large biobank and finds that the level of a blood protein predicts the onset of a disease years later. It searches the literature, assembles a pathway in which the protein drives inflammation that damages the affected tissue, and reports a disease mechanism.
@@ -104,6 +153,25 @@ An agent analyzes a large biobank and finds that the level of a blood protein pr
 **Glennan's point.** The report says "disease mechanism." The association is with onset years later; the pathway describes tissue damage, which is progression. Until the agent says which phenomenon the pathway explains, the evidence and the claim are about different things.
 
 **Russo and Williamson.** The agent has an association, which is not yet evidence that the protein makes a difference, since it may be a marker of the disease process rather than a cause. It also has a proposed mechanism with no direct evidence. Neither kind of evidence is established, so the report is a hypothesis.
+
+</details>
+
+<details class="worked-example" id="dead-trout">
+<summary>Humorous history of science: a dead fish that swam upstream</summary>
+
+The 2024 [Ig Nobel Prize](https://improbable.com/ig/winners/#ig2024) in Physics (a parody of the Nobel Prize, given for real research that makes people laugh and then think) went to James Liao, for work on the swimming abilities of a dead trout. He and his colleagues put a dead trout in a channel of flowing water, behind a cylinder. The cylinder made the water swirl from side to side, the swirls bent the fish's body, and the bending pushed it forward, against the current. The fish swam upstream. The team drew a conclusion that goes beyond fish:
+
+> a body can follow at a distance or even catch up to another upstream body without expending any energy of its own
+>
+> — [Beal et al. (2006), "Passive Propulsion in Vortex Wakes," *Journal of Fluid Mechanics*](https://liaolab.com/wp-content/uploads/2020/10/2006Beal_etal.pdf)
+
+**The minimal mechanism.** For a swimming trout, one expects a list of parts and activities such as a brain that sends signals and muscles that contract. None of them was active here. The parts were a flexible body, a cylinder and moving water, and the way they were arranged was enough to produce the movement.
+
+**Glennan's point.** A mechanism is the mechanism for a phenomenon. "Swimming upstream" covers more than one. A live trout behind a rock and a live trout in smooth water may do the same thing by different means, and only the second has to supply all the energy itself.
+
+**Russo and Williamson.** The dead fish shows how the movement can be produced without effort. It does not show how much of a live trout's swimming is produced that way. Live trout were already known to change their stroke behind a cylinder, and that was the evidence that the effect makes a difference to them.
+
+An agent that finishes a task can be like the trout. The instructions, the tools and the order of the files may carry it most of the way. Running a much weaker agent in the same setup shows how much of the success the setup supplies.
 
 </details>
 
@@ -157,3 +225,4 @@ Craver and Darden, *In Search of Mechanisms: Discoveries across the Life Science
 | [Hill, "The Environment and Disease: Association or Causation?," *Proceedings of the Royal Society of Medicine*](https://pmc.ncbi.nlm.nih.gov/articles/PMC1898525/) | 1965 | Epidemiology | **Considerations for causation**: strength, consistency, plausibility and others, weighed together |
 | Machamer, Darden and Craver, "Thinking about Mechanisms," *Philosophy of Science* (DOI [10.1086/392759](https://www.cambridge.org/core/product/identifier/S0031824800058104/type/journal_article)) | 2000 | Philosophy of science | Original statement of mechanisms as entities and activities |
 | Russo and Williamson, "Interpreting Causality in the Health Sciences," *International Studies in the Philosophy of Science* (DOI [10.1080/02698590701498084](https://www.tandfonline.com/doi/abs/10.1080/02698590701498084)) | 2007 | Philosophy of science | Causal claims need both difference-making and mechanistic evidence |
+| [Beal et al., "Passive Propulsion in Vortex Wakes," *Journal of Fluid Mechanics* 549](https://liaolab.com/wp-content/uploads/2020/10/2006Beal_etal.pdf) | 2006 | Fluid mechanics | **Movement without effort**: a dead trout pushed upstream by swirling water |

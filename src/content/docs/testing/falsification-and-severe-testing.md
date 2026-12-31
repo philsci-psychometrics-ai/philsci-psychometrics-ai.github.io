@@ -11,6 +11,8 @@ A researcher, or an AI system, reports that a result supports a hypothesis. This
 2. **Progressive research programs: the revisions predict something new.** Changing a hypothesis after the results is normal; the change counts as progress only when it predicts something new that is then found (Lakatos, 1970).
 3. **Severe testing: the procedure could have found the flaw.** Agreement with a claim is bad evidence when the method was practically guaranteed to find it and had little or no capability of finding the claim's flaws (Mayo, 2018). Reporting results selectively can make a method that way.
 
+In [psychometrics](/fields/psychometrics/), this is a question of *construct validation*: whether an interpretation has survived serious attempts to show what is wrong with it.
+
 ## From falsification to severity
 
 **Popper (1959): the prediction could have failed.** The philosopher of science Karl Popper held that evidence for almost any theory is easy to find, so agreement counts only when it comes from a prediction that might have been false. His example was Einstein's prediction that light passing the sun would bend, which Newtonian physics made improbable and which the 1919 eclipse observations could have refuted. He contrasted it with psychoanalysis as he saw it, a theory that could explain any behavior and so could not be refuted by any. He also held that what counts as a refutation has to be decided before the test:
@@ -32,6 +34,8 @@ A researcher, or an AI system, reports that a result supports a hypothesis. This
 > — [Mayo (2018), *Statistical Inference as Severe Testing*, §1.1, p. 5](https://errorstatistics.com/wp-content/uploads/2018/09/0-ex1-ti_sist_mayo_share.pdf#page=3)
 
 Her example is the Texas marksman, who fires at a barn and then paints bull's-eyes where the holes cluster. Trying many candidates against the same dataset or benchmark does the same thing. Every dataset has random noise, and every benchmark has a gap between what its items score and the capability it is meant to measure. A single test checks whether a hypothesis or model clears the bar; testing dozens of variations and reporting the winner selects for the noise in the data and the quirks in the benchmark (see [Forking Paths](/forking/forking-paths/) and [Optimization and Its Targets](/optimization/optimization-and-its-targets/)). She also argues that replication is not a severe test when every study shares the same bias, and uses hormone replacement therapy as the example. Observational studies reproducibly found that the therapy protected against heart disease, but the women taking it were healthier, better educated and less obese than those who were not, and the studies had little capacity to detect that bias. When a large randomized trial was finally run, it found increased risks of heart disease and breast cancer.
+
+The same rule has been stated for test scores. The psychologist Lee Cronbach held that the job of validation is to look for what might be wrong with an interpretation, and that an interpretation earns trust by surviving serious attempts to refute it ([Kane, 2013, p. 17](https://onlinelibrary.wiley.com/doi/10.1111/jedm.12000)). A benchmark whose authors report only the correlations they hoped for has not yet been tested in this sense.
 
 <details class="worked-example">
 <summary>Objections and replies</summary>
@@ -95,7 +99,7 @@ A researcher or an AI system that tries many analyses, revises a hypothesis betw
 - **Lakatos** asks whether the revisions predicted anything new, or only fit what had already been seen.
 - **Mayo** asks whether, counting every analysis tried, the procedure could have found the flaw. On her account the unreported runs are part of the evidence; on the likelihood principle they are not.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from the history of science and the one from television.
 
 <details class="worked-example">
 <summary>Machine learning: a training change that helps</summary>
@@ -120,6 +124,8 @@ A researcher finds a direction in a language model's activity and wants to know 
 **Lakatos.** Passages with middling activity turn out to include recipes and safety instructions. The researcher revises the label to "statements of what must be done." The revision is progressive if it predicts something new, such as activity on the rules of a game, and that prediction holds. A label that is widened after each surprise and predicts nothing degenerates.
 
 **Mayo.** Twenty passages chosen for high activity will nearly always share some theme, so the procedure was likely to produce a label whether or not the label is right. A more severe test has someone who sees only the label predict the activity on new passages, drawn from every level of activity and including legal ones, and compares the errors with those of a simple guess.
+
+**In published work.** [Bolukbasi and colleagues (2021)](https://arxiv.org/abs/2104.07143) showed that a unit can seem to stand for one simple idea in one collection of text when it is responding to something more complex.
 
 </details>
 
@@ -159,6 +165,40 @@ An agent is given a public gene-expression dataset and asked whether gene G pred
 **Lakatos.** Narrowing to patients over sixty adjusts an auxiliary assumption to save the core claim. On Lakatos's account the narrowing is theoretically progressive if it predicts something new, such as the same subgroup effect in a second dataset the agent has not seen, and empirically progressive once that prediction is checked and holds.
 
 **Mayo.** The procedure was forty analyses followed by selection. If the forty were independent, the chance that at least one reaches significance at the 5% level with no real effect would be about 87%. The reported result passed a test of low severity, and its weight depends on the thirty-nine analyses not reported.
+
+</details>
+
+<details class="worked-example" id="neptune-vulcan">
+<summary>History of science: two planets that no one had seen</summary>
+
+In the 1840s the planet Uranus was not where Newton's theory said it should be. The astronomer Urbain Le Verrier kept the theory and proposed that an unknown planet was pulling on Uranus. He calculated where the planet had to be and wrote to the astronomer Johann Galle in Berlin. Galle looked on the day the letter arrived, in September 1846, and found Neptune less than one degree from the predicted position. He wrote back:
+
+> The Planet whose position you indicated really exists.
+>
+> — Johann Galle (1846), quoted in the [*Dictionary of Scientific Biography*](https://mathshistory.st-andrews.ac.uk/DSB/Le_Verrier.pdf)
+
+In 1859 Le Verrier showed that the orbit of Mercury also departed from the theory, by a very small amount each century. He proposed the same kind of explanation, one or more unknown planets close to the Sun. Astronomers [searched for a long time](https://arxiv.org/abs/1803.06896) for a planet they called Vulcan, and some believed that they had seen it. It was never confirmed. General relativity, which Einstein completed in 1915, accounts for Mercury's orbit without another planet.
+
+**Popper.** Both proposals said where to look, so both could have failed. The first passed its test and the second did not.
+
+**Lakatos.** On the day each was proposed, the two revisions were alike. What separates them came later. The first led to a new fact, and the predictions of the second were not borne out. Le Verrier had good reason to propose Vulcan, since the same move had worked before.
+
+**Mayo.** Galle had a new and detailed map of the stars, so an object missing from the map stood out. His search could have shown that nothing was there. A planet close to the Sun is hard to see, so an early search that found no Vulcan was weaker evidence that there was none.
+
+A researcher who removes a component of a model, sees no change and proposes a backup component is in Le Verrier's position. Searching for the backup, and stating in advance what it should look like, shows which kind of proposal it was.
+
+</details>
+
+<details class="worked-example" id="missing-link">
+<summary>Humorous pop culture: the missing link that is always missing</summary>
+
+In an episode of [*Futurama*](https://www.imdb.com/title/tt1630898/), Professor Farnsworth debates evolution with Dr. Banjo, an orangutan who believes in what he calls the "undisprovable science of Creatureism." Banjo asks why no one has found the missing link between apes and humans. The Professor names one. Banjo says that this proves his point, since no one has found the link between apes and *that*. Hours later there are 19 species on the screen, and one gap is left. The Professor digs up the last fossil and gives it to the museum. Banjo unveils it, and announces that it has disproven evolution. The Professor says, "I don't want to live on this planet anymore."
+
+It is fair to ask for a missing piece of evidence. What Popper asked for is that someone say in advance what would count against their view. Banjo never does, and each fossil makes two gaps where there was one, so more evidence gives him more to ask for. By calling his science undisprovable he means to praise it.
+
+The Professor has a harder question to face as well. He is sure the last fossil exists before he has found it, and says so. What makes his search different is that it could have failed: he said what he was looking for, and where.
+
+A developer who believes that a model is safe, and meets each failure by saying that the prompt was unusual, is in Banjo's position. So is a critic who meets each passed test by asking for another. Either of them can get out of it by stating which result would change their mind.
 
 </details>
 
@@ -221,3 +261,4 @@ Godfrey-Smith, *Theory and Reality: An Introduction to the Philosophy of Science
 | [Barnes, "Prediction versus Accommodation," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/prediction-accommodation/) | rev. 2022 | Philosophy of science | **Predictivism**: whether a prediction counts for more than a fit, and the overfitting argument that it does |
 | [Lin, "Bayesian Epistemology," *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/epistemology-bayesian/) | 2022 | Philosophy of science | **Conditionalization**: evidence rules out the possibilities incompatible with it, and the remaining credences are rescaled |
 | [Achinstein, "Concepts of Evidence," *Mind* 87, pp. 22–45; reprinted as ch. 1 of *Evidence, Explanation, and Realism*, Oxford University Press, 2010 (free publisher preview)](https://api.pageplace.de/preview/DT0400.9780199755738_A23609439/preview-9780199755738_A23609439.pdf) | 1978 | Philosophy of science | **Raised probability is not evidence**: a result can raise a hypothesis's probability and leave it improbable; evidence must make the hypothesis probable. Developed further in *The Book of Evidence* (Oxford University Press, 2001) |
+| ["Le Verrier," *Dictionary of Scientific Biography*](https://mathshistory.st-andrews.ac.uk/DSB/Le_Verrier.pdf) | 2008 | History of astronomy | **Neptune and Mercury**: one kind of proposal, confirmed once and not the second time |

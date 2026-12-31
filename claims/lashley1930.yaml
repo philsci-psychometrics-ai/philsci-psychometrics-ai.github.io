@@ -1,0 +1,10 @@
+source:
+  citation: lashley1930
+  url: https://www.yorku.ca/pclassic/Lashley/neural.htm
+  local: sources/lashley1930.txt
+claims:
+  regardless_of_locus:
+    quotes:
+    - exact: equal amounts of destruction produce equal amounts of loss, regardless of locus within the
+        cortex
+      section: p. 13

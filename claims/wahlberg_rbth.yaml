@@ -1,0 +1,9 @@
+source:
+  citation: wahlberg_rbth
+  url: https://www.rbth.com/science-and-tech/326583-stinky-mystery-russia-sweden
+  local: sources/wahlberg_rbth.txt
+claims:
+  bacon:
+    quotes:
+    - exact: It really sounded like someone frying bacon
+      section: text

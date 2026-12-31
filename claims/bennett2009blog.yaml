@@ -1,0 +1,10 @@
+source:
+  citation: bennett2009blog
+  url: https://prefrontal.org/blog/2009/09/the-story-behind-the-atlantic-salmon/
+  local: sources/bennett_2009_story_behind_salmon.txt
+claims:
+  story:
+    quotes:
+    - exact: If they would have been anywhere else the salmon would have been just a curious anecdote,
+        but now we had a story
+      section: text

@@ -1,0 +1,21 @@
+source:
+  citation: aera2014standards
+  url: https://www.testingstandards.net/open-access-files.html
+  local: sources/aera_apa_ncme_2014_standards.pdf
+  extract_cmd: pdftotext {} -
+claims:
+  consistency_definition:
+    quotes:
+    - exact: the consistency of scores across replications of a testing procedure
+      section: 2 Background
+      page: 33
+  interrater_not_enough:
+    quotes:
+    - exact: interrater agreement does not guarantee high reliability of examinee scores
+      section: Standard 2.7, comment
+      page: 44
+  systematic_error:
+    quotes:
+    - exact: systematic errors constitute construct-irrelevant factors that reduce validity but not reliability/precision
+      section: 2 Background
+      page: 36

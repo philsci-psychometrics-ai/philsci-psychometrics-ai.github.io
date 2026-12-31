@@ -1,0 +1,10 @@
+source:
+  citation: freedman1999
+  url: https://www.stat.berkeley.edu/~census/549.pdf
+  local: sources/freedman1999.txt
+claims:
+  fallacy:
+    quotes:
+    - exact: The ecological fallacy consists in thinking that relationships observed for groups necessarily
+        hold for individuals
+      section: Introduction

@@ -1,0 +1,10 @@
+source:
+  citation: ig_winners
+  url: https://improbable.com/ig/winners/
+  local: sources/ig_winners.txt
+claims:
+  volkswagen:
+    quotes:
+    - exact: by automatically, electromechanically producing fewer emissions whenever the cars are being
+        tested
+      section: text

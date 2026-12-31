@@ -1,0 +1,9 @@
+source:
+  citation: fda2021_cavazzoni
+  url: https://www.fda.gov/drugs/news-events-human-drugs/fdas-decision-approve-new-treatment-alzheimers-disease
+  local: sources/fda_2021_cavazzoni_statement.txt
+claims:
+  reasonably_likely:
+    quotes:
+    - exact: This reduction in plaques is reasonably likely to result in clinical benefit
+      section: What the Data Show

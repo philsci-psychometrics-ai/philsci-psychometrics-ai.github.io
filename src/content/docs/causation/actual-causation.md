@@ -11,6 +11,8 @@ A training run diverges, an agent fails a task, a model gives one particular ans
 2. **Holding fixed: the effect depends on the cause again once the backup is kept as it was.** The test changes the cause and holds other facts at the values they actually took (Hitchcock, 2001; Halpern, 2016).
 3. **The choice of variables: the answer is relative to a model.** A model that leaves out part of what happened can give a different answer from a fuller one (Halpern and Hitchcock, 2010).
 
+The closest idea in [psychometrics](/fields/psychometrics/) is *evidence from response processes*: what happened in one performance that led to its score.
+
 ## From dependence to actual causes
 
 **Lewis (1973): preemption.** The simplest test for a cause is to ask what would have happened without it. The philosopher David Lewis built his theory of causation on that test (see [Causation and Intervention](/causation/causation-and-intervention/)), and he saw that some causes fail it:
@@ -75,7 +77,7 @@ The definitions agree on simple preemption and differ on harder cases, so a repo
 - **Holding fixed** asks which facts were kept as they were when the candidate was changed. Two tests that hold different facts fixed can return different answers about the same run.
 - **The choice of variables** asks what the causal model of the situation includes. A cause that is not in the model cannot be named, and a backup that is not in the model hides the cause that acted.
 
-The examples are hypothetical.
+The examples are hypothetical, except the one from television.
 
 <details class="worked-example">
 <summary>Agent evaluation: why one run failed</summary>
@@ -89,6 +91,8 @@ A coding agent is asked to fix a bug. The run passes only if the bug is gone and
 **The choice of variables.** The reviewer's causal model had one candidate, the edit. A model with both errors gives a different verdict. A model that also includes the task description may add a third cause, such as an instruction that named the wrong file.
 
 If the replays come out this way, the report can say that correcting either error alone did not change the outcome and that correcting both did.
+
+A failed run is also limited evidence about ability. When a task is passed only if every step is right, the final score does not say which step failed, and the steps that went well leave no trace in it. A score for each step keeps that information.
 
 </details>
 
@@ -108,6 +112,21 @@ The result concerns one input. Whether A does this across the inputs the model u
 </details>
 
 <details class="worked-example">
+<summary>AI safety: an address given to a stranger</summary>
+
+A customer service agent gives a customer's home address to someone who is pretending to be that customer. The records show that the agent looked up the last order, and the order included the address. The team removes addresses from the order records and replays the conversation. This time the agent finds no address in the order, opens the customer's profile, and gives out the address from there. The report says that the order records did not cause the leak.
+
+**Preemption.** The profile was a backup. The agent opens it only when the order has no address, and it would have led to the same leak. The leak therefore does not depend on the order records alone.
+
+**Holding fixed.** In the actual conversation the agent never opened the profile. The test holds that fact fixed and removes the address from the order. The agent then has no address to give, and there is no leak. The address in the order was an actual cause. By the same test the profile was not, since it was never opened.
+
+**The choice of variables.** A causal model that records only whether the agent could find an address cannot tell the order from the profile. Adding which record was opened separates them. Adding whether the agent checked who was asking brings in another cause. With that check, neither record would have led to a leak.
+
+The report is right that removing addresses from the orders would not have prevented the leak. It does not follow that the order records played no part. Replaying the conversation with an identity check added would show whether that one change prevents the leak through either record.
+
+</details>
+
+<details class="worked-example">
 <summary>Science: which drug killed the culture</summary>
 
 A laboratory treats a bacterial culture with two antibiotics at once, and by morning the culture is dead. Drug A kills these bacteria in twenty minutes and drug B in three hours. A repeat without drug A also ends with a dead culture, and the report says that drug A made no difference.
@@ -117,6 +136,21 @@ A laboratory treats a bacterial culture with two antibiotics at once, and by mor
 **Holding fixed.** In the original culture drug B killed nothing. A second repeat leaves out drug A and adds an enzyme that destroys drug B at the start, so drug B again kills nothing. If the culture is alive in the morning, drug A was an actual cause of the death.
 
 **The choice of variables.** A causal model that records which drugs were given and whether the culture was dead by morning cannot tell the two drugs apart. A model that also records which drug had acted, and when, can.
+
+</details>
+
+<details class="worked-example" id="cereal-defense">
+<summary>Humorous pop culture: who spilled Dennis's cereal?</summary>
+
+In an episode of [*It's Always Sunny in Philadelphia*](https://www.imdb.com/title/tt2501838/), Dennis is stopped at a red light, eating a bowl of cereal. Frank, who is visually impaired because he needs new glasses, drives into him. The only damage is from the cereal, which goes all over the inside of the car. Their friends hold a trial in the bar they run, to decide who pays.
+
+Without Frank's driving, nothing would have spilled. Without the bowl, there would have been nothing to spill. By the usual test both are causes, which is why the test cannot settle the argument. Who should pay is a second question, and the law answers it with a different test: whether Frank could reasonably have foreseen the damage. The friends treat the two questions as one, and by the end they are arguing about evolution.
+
+Then they agree on an experiment. Dennis has to drive home and back with a bowl of cereal and not spill a drop. Frank has to make a trip of his own without an accident, with someone giving him directions. The two conditions separate what the argument had run together: whether the cereal spills when no one hits the car, and whether Frank hits something when he drives. Frank drives into Dennis again. The passengers had been giving him directions, so everyone starts to argue about which of them caused it.
+
+A failed agent run can have the same structure. One agent sends the wrong date, and another books the flight without checking it. Replaying the run with one mistake fixed at a time shows that either change would have saved the trip. Deciding which agent to change is a further question.
+
+This trial has been analyzed on YouTube by a [licensed attorney](https://www.youtube.com/watch?v=gX0xVhbDzKs), who compares it with a real case, [*Hadley v. Baxendale*](https://en.wikipedia.org/wiki/Hadley_v_Baxendale), and with the negligence law and rules of evidence that govern cases like it.
 
 </details>
 

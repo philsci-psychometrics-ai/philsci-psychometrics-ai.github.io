@@ -1,6 +1,5 @@
 source:
   citation: dsm_iii1980
-  doi: 10.1176/appi.books.9780890420188
   local: sources/dsm_iii_1980_frontmatter.txt
   sha256: a9f0c8437b73ff5a53aad5645c9750101031e7737dcce9ce12cbfdcc3914742a
   extract_cmd: cat {}

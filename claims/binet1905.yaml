@@ -1,0 +1,9 @@
+source:
+  citation: binet1905
+  url: https://psychclassics.yorku.ca/Binet/binet1.htm
+  local: sources/binet1905.txt
+claims:
+  no_prognosis:
+    quotes:
+    - exact: we do not attempt to establish or prepare a prognosis
+      section: Opening
