@@ -139,13 +139,16 @@ This textbook is adapted from [*AI for Science × Philosophy of Science*](https:
 
 **Citation**
 
-Tower, E. (2026). *Philosophy of Science and Psychometrics for Empirical AI Research and Applications*.
+Tower, E. (2026). *Philosophy of Science and Psychometrics for Empirical AI Research and Applications*. Zenodo. https://zenodo.org/records/25825732
 
 ```bibtex
 @book{tower2026philscipsych,
   author    = {Tower, Elliot},
   title     = {Philosophy of Science and Psychometrics for Empirical AI Research and Applications},
-  year      = {2026}
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25825732},
+  url       = {https://philsci-psychometrics-ai.github.io}
 }
 ```
 
